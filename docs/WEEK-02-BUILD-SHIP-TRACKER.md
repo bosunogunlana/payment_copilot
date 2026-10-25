@@ -6,11 +6,11 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 
 ## Current status
 
-- Overall status: In progress
+- Overall status: Done
 - Current phase: Phase 6
-- Last evidence update: 2026-10-18
-- Main blocker: Working-source checks pass; committed HEAD lacks the recovery runner and learning note. Fresh dependency installation remains unverified.
-- Next action: Commit intended Week 2 recovery and handoff artifacts, then verify the complete committed source.
+- Last evidence update: 2026-10-25
+- Main blocker: None for local implementation. Fresh dependency installation remains an explicit unverified limitation.
+- Next action: Week 3 orientation and Required readings; inspect browser progress separately before implementation.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -23,7 +23,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 3 | [Manual tool lifecycle](#phase-3) | Done | All 96 tests pass, including 18 offline loop methods |
 | 4 | [Bounded recovery and replay](#phase-4) | Done | 114 tests pass, including 18 recovery/replay methods |
 | 5 | [Tool selection and recovery evaluation](#phase-5) | Done | Selection 38/40; recovery 17/17; 165 tests pass; lifecycle note reviewed |
-| 6 | [Local ship and learning handoff](#phase-6) | In progress | Working source: 165 tests and recovery 17/17; committed HEAD: 160 tests, incomplete artifacts |
+| 6 | [Local ship and learning handoff](#phase-6) | Done | Committed snapshot: 176 tests, recovery 17/17, selection 38/40; saved live five-turn result reviewed |
 
 ## Phase checklist
 
@@ -147,22 +147,22 @@ Next action: Phase 6 clean-source reproducibility and local handoff
 ### Phase 6 — Local ship and learning handoff
 
 - [x] Document setup and exact offline/test/eval commands from the project root.
-- [ ] Verify the slice from a clean source checkout and record dependency/environment limitations.
+- [x] Verify the slice from a clean source checkout and record dependency/environment limitations.
 - [x] Complete the deliverable inventory and curriculum exit-criteria evidence below.
 - [x] Write the engineering note with a deliberate failure, measured tradeoff, limitations and next smallest action.
 
 Evidence / notes:
 
 ```text
-Status: In progress
-Files or links: docs/WEEK-02-LOCAL-GUIDE.md; README.md; evals/reports/week2-local-verification.json
-Command / review procedure: Fresh temporary source exports of committed HEAD and nonignored working source; existing Python 3.13 virtualenv; offline unit tests, collector dry-run and recovery runner
-Dataset / prompt / model / policy versions (where relevant): No model requests; frozen Week 2 fixtures and default recovery policy; exact source hashes in verification artifact
-Observed result / metrics: HEAD: 160 tests and zero-request dry-run pass, but recovery runner/note absent. Working source: 165 tests pass, zero requests, recovery 17/17.
-What this proves: Source-independent execution with existing dependencies; setup and exact commands documented; inventory and exit evidence reviewed; measured tradeoff and limitations documented
-Limitations / unverified behavior: Fresh pip installation and transitive resolution not verified; complete Week 2 working artifacts are not yet all committed; browser progress separate
-Open question / blocker: Commit intended working artifacts before verifying a complete committed handoff
-Next action: User-owned scoped packaging commit, then clean committed-source verification
+Status: Done
+Files or links: docs/WEEK-02-LOCAL-GUIDE.md; evals/README.md; evals/reports/week2-final-verification.json; evals/reports/week2-multi-turn-01.json
+Command / review procedure: git archive of committed source d34caca352757746162c2e36d73fe99c112f6421; offline full suite, collector dry-run, walkthrough dry-run, recovery runner, saved selection scorer; live artifact inspection
+Dataset / prompt / model / policy versions (where relevant): Frozen Week 2 fixtures and selection dataset; requested gpt-6-luna; existing Python 3.13 virtualenv; no new API requests
+Observed result / metrics: 176 tests pass; recovery 17/17; selection 38/40; saved live walkthrough 5 turns / 4 successful reads, 4,022 input and 282 output tokens
+What this proves: Complete committed implementation executes outside the workspace; commands, inventory, measured failures and limitations documented; local phase gate satisfied
+Limitations / unverified behavior: Fresh dependency install and locked transitive resolution not verified; live artifact lacks raw SDK request history; exact replay tested offline; no production or repeatability claim
+Open question / blocker: None for local Week 2 scope; browser curriculum progress remains separate
+Next action: Week 3 orientation/readings; do not infer browser completion
 ```
 
 ## Deliverable inventory
@@ -237,13 +237,15 @@ Append verified work without rewriting earlier evidence.
 
 | 2026-10-18 | Phase 6 | Build / verification | Local guide and engineering handoff prepared; source-copy checks executed | Working source 165 tests and 17/17 recovery; HEAD 160 tests and missing latest artifacts | Commit intended artifacts and reverify committed source |
 
+| 2026-10-25 | Phase 6 | Final verification | Phase 6 and Week 2 local implementation Done | Committed source 176 tests, recovery 17/17, selection 38/40; live five-turn artifact reviewed | Week 3 orientation and browser progress check |
+
 ## Definition of done
 
-- [ ] All six phase checklists and exit gates have reviewed evidence.
-- [ ] Every curriculum deliverable is present and its purpose verified.
-- [ ] Every curriculum exit criterion above is supported by evidence.
-- [ ] Required failure cases and experiments have saved results, including misses and limitations.
-- [ ] Setup, commands and environment assumptions are documented and verified from clean source.
-- [ ] The engineering note explains the primitive, deliberate failure, measurements and tradeoff.
-- [ ] The next smallest action and remaining gaps are recorded.
-- [ ] Supported browser checkpoints are identified; no browser completion or production readiness is inferred.
+- [x] All six phase checklists and exit gates have reviewed evidence.
+- [x] Every curriculum deliverable is present and its purpose verified.
+- [x] Every curriculum exit criterion above is supported by evidence.
+- [x] Required failure cases and experiments have saved results, including misses and limitations.
+- [x] Setup, commands and environment assumptions are documented and verified from clean source.
+- [x] The engineering note explains the primitive, deliberate failure, measurements and tradeoff.
+- [x] The next smallest action and remaining gaps are recorded.
+- [x] Supported browser checkpoints are identified; no browser completion or production readiness is inferred.
