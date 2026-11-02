@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "label_policy_sha256": "ba040386980161e2d3d9795ea10ecd0ef0f3ca63132b2ec984716b4572c1d172",
+  "template_families_sha256": "5f4dc2692d8d323003a686e36e540a40f6ec0eedc78f811e3770709894d51591",
+  "assignment_method": "explicit family mapping; no row-level random split",
+  "family_to_split": {
+    "checkout_notice": "train",
+    "customer_chat": "train",
+    "support_email": "train",
+    "operator_ticket": "train",
+    "merchant_dashboard": "train",
+    "incident_update": "train",
+    "mobile_notification": "train",
+    "call_transcript": "validation",
+    "reconciliation_note": "test",
+    "followup_request": "test"
+  }
+}

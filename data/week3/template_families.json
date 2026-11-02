@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "grouping_rule": "A family includes every label realization, paraphrase, punctuation variant and identifier substitution derived from its base wording. Tone alone does not establish independence: merge near-duplicate wording into the same family. The prose guides below are design slots; Phase 2 must review the actual templates for related wording.",
+  "families": [
+    {
+      "family_id": "checkout_notice",
+      "description": "Short checkout failure banner with an explicit reported reason.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "checkout_notice-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "customer_chat",
+      "description": "Conversational customer message asking for help with one stated issue.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "customer_chat-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "support_email",
+      "description": "Email-style support request with greeting and issue description.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "support_email-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "operator_ticket",
+      "description": "Structured operator ticket describing the reported symptom.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "operator_ticket-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "merchant_dashboard",
+      "description": "Merchant summary of a customer-reported payment problem.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "merchant_dashboard-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "incident_update",
+      "description": "Operational update describing a specific observed failure or intent.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "incident_update-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "mobile_notification",
+      "description": "Compact mobile notification and a follow-up support question.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "mobile_notification-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "call_transcript",
+      "description": "Spoken-style customer explanation recorded by a support agent.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "call_transcript-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "reconciliation_note",
+      "description": "Back-office review note asking about a reported payment issue.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "reconciliation_note-{label}-{variant:04d}"
+    },
+    {
+      "family_id": "followup_request",
+      "description": "Follow-up on a previously reported issue without introducing a new primary intent.",
+      "labels": [
+        "provider_timeout",
+        "insufficient_funds",
+        "authorization_failure",
+        "duplicate_payment",
+        "network_error",
+        "refund",
+        "unknown"
+      ],
+      "row_id_pattern": "followup_request-{label}-{variant:04d}"
+    }
+  ]
+}

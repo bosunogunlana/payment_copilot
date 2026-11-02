@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "task": "Classify the primary reported support issue, not actual payment truth or action authorization.",
+  "excluded_diagnosis_category": "successful_payment",
+  "ambiguity_policy": "Use unknown when there is no single supported primary issue. Explicit refund-primary requests map to refund even when mentioning historical failures; duplicate-primary reports map to duplicate_payment. Do not infer a cause from vague failed/pending status.",
+  "labels": [
+    {
+      "name": "provider_timeout",
+      "definition": "An explicit provider response deadline or timeout is reported.",
+      "positive_example": "Provider confirmation timed out; the final payment outcome is not known.",
+      "boundary": "network_error when the report identifies connection/DNS failure rather than provider response timeout.",
+      "costly_outcome": "Mistaking an ambiguous outcome for a safe instruction to retry could duplicate payment."
+    },
+    {
+      "name": "insufficient_funds",
+      "definition": "The report explicitly identifies inadequate available funds.",
+      "positive_example": "The debit failed because the available balance was too low.",
+      "boundary": "authorization_failure without an explicit balance shortage.",
+      "costly_outcome": "An incorrect funding diagnosis can conceal access or provider failures."
+    },
+    {
+      "name": "authorization_failure",
+      "definition": "A permission, credential or explicit authorization decline is reported.",
+      "positive_example": "The payment was declined because authorization was denied.",
+      "boundary": "insufficient_funds when a lack of balance is explicitly identified.",
+      "costly_outcome": "Incorrectly treating denied access as transient can trigger inappropriate retries."
+    },
+    {
+      "name": "duplicate_payment",
+      "definition": "Repeated submission, duplicate detection or multiple charges for one purchase is reported.",
+      "positive_example": "One purchase appears to have been charged twice.",
+      "boundary": "A refund request about a single charge, without duplicate evidence.",
+      "costly_outcome": "False negatives miss possible double charges; false positives may prompt unjustified remediation."
+    },
+    {
+      "name": "network_error",
+      "definition": "A connection, DNS, routing or transport failure is explicitly reported.",
+      "positive_example": "The payment service could not connect because DNS resolution failed.",
+      "boundary": "provider_timeout when only a provider response deadline is reported.",
+      "costly_outcome": "Misclassification can route an ambiguous payment into unsafe retry advice."
+    },
+    {
+      "name": "refund",
+      "definition": "A refund request, refund status enquiry or refund processing problem is the primary intent.",
+      "positive_example": "Please check the status of the refund for my payment.",
+      "boundary": "duplicate_payment when the primary issue is a duplicate charge.",
+      "costly_outcome": "False positives must never authorize refunds; this classifier only routes support."
+    },
+    {
+      "name": "unknown",
+      "definition": "No single supported issue is established, or multiple primary issues conflict.",
+      "positive_example": "My payment is not working; I have no error details.",
+      "boundary": "A clearly stated issue from another supported label.",
+      "costly_outcome": "False positives increase human review; false negatives create unsupported specificity."
+    }
+  ]
+}
