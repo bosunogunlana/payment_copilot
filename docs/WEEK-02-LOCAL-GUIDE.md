@@ -46,7 +46,7 @@ The scorer works offline against saved predictions; declaring run-kind model
 identifies the saved run and does not make a model request. It writes its output
 path, so use a scratch path to preserve saved evidence.
 
-Expected working-source results: 165 tests pass; collector reports 40 cases and
+Expected committed-source results: 176 tests pass; collector reports 40 cases and
 zero requests; recovery passes 17/17 scenarios; saved first selections score
 38/40 (95%), with 38 correct tool-and-argument pairs. Routine reruns do not require
 another paid experiment or identical gateway microsecond timings.
@@ -61,7 +61,8 @@ another paid experiment or identical gateway microsecond timings.
 | [Run manifest](../evals/reports/week2-selection-predictions-02.jsonl.run.json) | Prompt, schemas, model, code hashes, token counts and reservations |
 | [Recovery traces](../evals/reports/week2-recovery-traces-02.json) | 17 scripted outcomes, attempts, authorization counts and fake receipts |
 | [Source-copy verification](../evals/reports/week2-local-verification.json) | Committed HEAD versus working source checks |
-| [Evaluation contract](WEEK-02-EVALUATION-CONTRACT.md) | Interfaces, live-run flags and experiment accounting |
+| [Final verification](../evals/reports/week2-final-verification.json) | Complete committed-source checks and live artifact review |
+| [Live multi-turn result](../evals/reports/week2-multi-turn-01.json) | Four authorized tool reads and a final answer in five model turns |
 
 Model requests are untrusted. The gateway validates arguments and invokes the
 application authorization function with TrustedContext before fixture access.
@@ -70,9 +71,9 @@ read fresh evidence. Recovery traces use a fake clock for budgets and real
 perf_counter timings inside gateway/loop code.
 
 ToolLoop currently invokes the gateway directly; RetryExecutor is demonstrated
-separately through the same gateway boundary. Full live reasoning-model
-continuation is not yet verified because the loop does not retain all provider
-continuation items. Final loop text is not a structured DiagnosisResult, and
+separately through the same gateway boundary. Provider continuation items are retained and replayed in order. The saved live
+walkthrough completes four sequential tool rounds and a final answer across five
+model turns; offline tests verify exact encrypted-item replay and run isolation. Final loop text is not a structured DiagnosisResult, and
 automatic evidence-to-diagnosis assembly is not implemented.
 
 ## Deliberate failure and measured tradeoff
@@ -99,3 +100,30 @@ output tokens. Its $2 reserved allocation is local accounting, not measured cost
 No new paid requests were made during handoff verification.
 
 
+
+## Final committed-source verification
+
+Reviewed 2026-10-25 from a fresh git archive of commit `d34caca352757746162c2e36d73fe99c112f6421`.
+The export contains only committed files, runs outside the workspace and has
+OPENAI_API_KEY and PYTHONPATH removed from the verification environment.
+
+- Full offline suite: 176 tests pass.
+- Collector and multi-turn walkthrough dry runs: zero requests.
+- Recovery runner: 17/17 scenarios pass.
+- Saved selection scorer: 38/40 (95%), including 38 tool-and-argument matches.
+- Saved live walkthrough: completed, four successful tool reads in the required
+  order and five model turns; 4,022 input / 282 output tokens; summed observed
+  model durations 8.355s. Actual dollar cost was not calculated.
+
+The exact encrypted replay sequence is covered by mocked SDK tests; the live
+artifact saves normalized outcomes and observations, not raw SDK request history.
+This is one synthetic live run, not a repeatability or production-readiness claim.
+No new paid requests were made during closeout.
+
+Existing dependencies were reused. Fresh package installation remains unverified,
+and transitive dependencies are not locked. The earlier packaging gap in
+week2-local-verification.json is historical and is resolved by the final committed
+snapshot. Week 2 implementation is locally complete; browser course completion
+and Required readings remain separately controlled.
+
+Next: inspect Week 3 readings and its build plan before starting new implementation.

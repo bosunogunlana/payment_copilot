@@ -110,9 +110,12 @@ run 02 is the complete quality evaluation. Recovery uses the actual gateway, loo
 retry executor and fake effect store, with scripted inputs and a fake clock.
 
 Recovery is currently exercised separately from ToolLoop. Timeouts are cooperative,
-idempotency is serial and in-memory, and full live reasoning-model continuation
-is not verified. Phase 5 evaluation is complete; Phase 6 packaging verification
-is tracked separately. These results do not establish production readiness.
+idempotency is serial and in-memory. The saved live walkthrough completes four
+tool rounds and a final answer across five model turns. Exact reasoning-item
+replay is covered offline. All 176 tests and 17 recovery scenarios pass from the
+complete committed snapshot; see the [final verification](reports/week2-final-verification.json).
+Week 2 implementation is locally complete. Fresh dependency installation remains
+unverified, and these results do not establish production readiness.
 
 ## New live experiments
 

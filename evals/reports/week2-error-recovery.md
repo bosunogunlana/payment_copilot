@@ -118,3 +118,17 @@ before changing descriptions or instructions and version any follow-up experimen
 One run does not measure repeatability. Retry deadlines are cooperative; known
 success survives time overruns. Idempotency evidence covers serial in-memory fake
 effects, without durable/concurrent or live-provider guarantees.
+
+## Continuation and final handoff review — 2026-10-25
+
+The saved [live walkthrough](week2-multi-turn-01.json) reports completed status
+with four successful tools in order (payment, events, ledger, provider status),
+then final text: five model turns, four steps, 4,022 input / 282 output tokens
+and summed observed model duration 8.355s. The review recomputed these conditions
+rather than relying only on multi_turn_verified. Raw SDK request history is not
+included; exact encrypted-item replay is verified by offline integration tests.
+
+[Final verification](week2-final-verification.json) checks the complete committed
+source: 176 tests pass, recovery 17/17 and saved selection 38/40. The existing
+virtualenv was reused, so clean dependency installation is not established.
+No additional paid requests were made during this review.
