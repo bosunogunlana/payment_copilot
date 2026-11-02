@@ -9,8 +9,8 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 - Overall status: In progress
 - Current phase: Phase 2
 - Last evidence update: 2026-11-01
-- Main blocker: None for Phase 1. Actual templates, dataset generation and leakage review remain in Phase 2.
-- Next action: Phase 2 — generate roughly 1,000 messages with family provenance, validate leakage and reserve a shared held-out subset.
+- Main blocker: Dataset generation and leakage checks pass; budget fit for the reserved 70-case comparison is not yet established.
+- Next action: Confirm the later LLM experiment allocation covers the reserved 70 test cases, or freeze a smaller common subset before evaluation.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -19,7 +19,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | Phase | Focus | Status | Evidence |
 | --- | --- | --- | --- |
 | 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
-| 2 | [Synthetic dataset and leakage checks](#phase-2) | Not started | — |
+| 2 | [Synthetic dataset and leakage checks](#phase-2) | In progress | 1,050 rows; 70 templates; 195 tests pass; shared test subset reserved, budget pending |
 | 3 | [Classical baseline](#phase-3) | Not started | — |
 | 4 | [Structured LLM classifier](#phase-4) | Not started | — |
 | 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
@@ -54,23 +54,23 @@ Next action: Phase 2 synthetic dataset, leakage validation and common held-out s
 
 ### Phase 2 — Synthetic dataset and leakage checks
 
-- [ ] Generate roughly 1,000 labelled synthetic messages into payment_issues.csv.
-- [ ] Validate counts, labels and template-family provenance.
-- [ ] Assert related templates never span train and test.
+- [x] Generate roughly 1,000 labelled synthetic messages into payment_issues.csv.
+- [x] Validate counts, labels and template-family provenance.
+- [x] Assert related templates never span train and test.
 - [ ] Reserve one common held-out subset for both classifiers within the model budget.
 
 Evidence / notes:
 
 ```text
-Status: Not started
-Files or links:
-Command / review procedure:
-Dataset / prompt / model / policy versions (where relevant):
-Observed result / metrics:
-What this proves:
-Limitations / unverified behavior:
-Open question / blocker:
-Next action:
+Status: In progress
+Files or links: data/payment_issues.csv; data/week3/message_templates.json; row_splits.json; comparison_subset.json; dataset_audit.json; data/week3/README.md; evals/generate_payment_issues.py; tests/test_week3_dataset.py
+Command / review procedure: ../.venv/bin/python -m evals.generate_payment_issues; ../.venv/bin/python -m unittest discover -s tests -q; base-wording and source review
+Dataset / prompt / model / policy versions (where relevant): Dataset/template v1; unchanged Phase 1 policy and split manifest; deterministic IDs and byte hashes
+Observed result / metrics: 1,050 rows, 150 per label, 70 base templates; train 735 / validation 105 / test 210; 70 shared test IDs; 195 tests pass; zero cross-split exact-text/base-template duplicates and zero character-similarity candidates >=0.85
+What this proves: Reproducible generation with family provenance, isolated template lineage and stable shared comparison IDs; no classifier training or API requests
+Limitations / unverified behavior: Only 70 independent base wordings; identifier variants do not add linguistic independence; character similarity does not prove semantic isolation; later LLM budget is unallocated
+Open question / blocker: The common subset is reserved but affordability of 70 live classification requests remains unverified
+Next action: Confirm experiment allowance and reserve against bounded requests, or freeze a smaller shared subset before model evaluation
 ```
 
 <a id="phase-3"></a>
@@ -173,7 +173,7 @@ Paths below are relative to the project root; they are target artifacts, not cla
 | --- | --- | --- | --- |
 | `experiments/classical_classifier.py` | 3 | Not started | — |
 | `experiments/llm_classifier.py` | 4 | Not started | — |
-| `data/payment_issues.csv` | 2 | Not started | — |
+| `data/payment_issues.csv` | 2 | Done | 1,050 validated rows; dataset hash and template/row provenance saved |
 | `docs/learning-notes/classifier-comparison.md` | 5 | Not started | — |
 
 ## Failure and experiment coverage
@@ -213,6 +213,8 @@ Append verified work without rewriting earlier evidence.
 | — | — | — | — | — | — |
 
 | 2026-11-01 | Phase 1 | Review | Label and split contract verified; Phase 1 Done | 189 tests pass; policy hashes and family coverage verified; no model requests | Phase 2 dataset generation and leakage checks |
+
+| 2026-11-01 | Phase 2 | Data generation | Synthetic dataset and leakage evidence generated; phase remains In progress | 1,050 rows, 70 templates, 195 tests; reserved 70 test IDs | Confirm comparison budget fit before closing Phase 2 |
 
 ## Definition of done
 
