@@ -6,11 +6,11 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 
 ## Current status
 
-- Overall status: Not started
-- Current phase: Phase 1
-- Last evidence update: —
-- Main blocker: Not assessed
-- Next action: Read the Week 3 prerequisites and plan; define one coherent Phase 1 batch.
+- Overall status: In progress
+- Current phase: Phase 2
+- Last evidence update: 2026-11-01
+- Main blocker: None for Phase 1. Actual templates, dataset generation and leakage review remain in Phase 2.
+- Next action: Phase 2 — generate roughly 1,000 messages with family provenance, validate leakage and reserve a shared held-out subset.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -18,7 +18,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
 | Phase | Focus | Status | Evidence |
 | --- | --- | --- | --- |
-| 1 | [Label and split contract](#phase-1) | Not started | — |
+| 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
 | 2 | [Synthetic dataset and leakage checks](#phase-2) | Not started | — |
 | 3 | [Classical baseline](#phase-3) | Not started | — |
 | 4 | [Structured LLM classifier](#phase-4) | Not started | — |
@@ -31,23 +31,23 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
 ### Phase 1 — Label and split contract
 
-- [ ] Define seven payment-support labels and costly false-positive outcomes.
-- [ ] Design varied synthetic template families and stable row IDs.
-- [ ] Specify train, validation and test splits grouped by template family.
-- [ ] Freeze the split manifest before fitting features or prompts.
+- [x] Define seven payment-support labels and costly false-positive outcomes.
+- [x] Design varied synthetic template families and stable row IDs.
+- [x] Specify train, validation and test splits grouped by template family.
+- [x] Freeze the split manifest before fitting features or prompts.
 
 Evidence / notes:
 
 ```text
-Status: Not started
-Files or links:
-Command / review procedure:
-Dataset / prompt / model / policy versions (where relevant):
-Observed result / metrics:
-What this proves:
-Limitations / unverified behavior:
-Open question / blocker:
-Next action:
+Status: Done
+Files or links: experiments/classification_contract.py; data/week3/label_policy.json; data/week3/template_families.json; data/week3/split_manifest.json; tests/test_classification_contract.py; tests/test_week3_policy.py; docs/WEEK-03-CLASSIFICATION-BUILD.md
+Command / review procedure: ../.venv/bin/python -m unittest discover -s tests -q; source/policy review; git diff --check
+Dataset / prompt / model / policy versions (where relevant): Label/family/manifest v1; seven labels; ten family design slots mapped 7 train / 1 validation / 2 test; policy byte hashes match
+Observed result / metrics: 189 tests pass, including ten classification contract methods and three policy checks; no model requests or training
+What this proves: Strict row/manifest validation; exact family coverage and split coverage; duplicate-ID and normalized-text leakage rejection; stable partition ordering
+Limitations / unverified behavior: Actual template wording, semantic near-duplicate review and generated row balance belong to Phase 2; exact-text checks alone do not prove independence; Required readings/browser completion not inferred
+Open question / blocker: None for Phase 1
+Next action: Phase 2 synthetic dataset, leakage validation and common held-out subset
 ```
 
 <a id="phase-2"></a>
@@ -211,6 +211,8 @@ Append verified work without rewriting earlier evidence.
 | Date | Phase | Timebox | Completed / reviewed | Evidence | Next action |
 | --- | --- | --- | --- | --- | --- |
 | — | — | — | — | — | — |
+
+| 2026-11-01 | Phase 1 | Review | Label and split contract verified; Phase 1 Done | 189 tests pass; policy hashes and family coverage verified; no model requests | Phase 2 dataset generation and leakage checks |
 
 ## Definition of done
 
