@@ -41,4 +41,4 @@ node --test tests/progress.test.cjs
 ```
 
 Read [CURRICULUM.md](CURRICULUM.md) for the consolidated learner-facing syllabus. `CURRICULUM-UPDATE-20260911.md` records the additive changes and verification, while `CURRICULUM-REVIEW.md` records the earlier review. The frozen test fixture captures the actual pre-update syllabus and protects every legacy resource and checkpoint from accidental renumbering.
-Use [LEARNING-ASSISTANT-PROMPT.md](LEARNING-ASSISTANT-PROMPT.md) as a reusable prompt for a coaching assistant that walks through the course without resetting progress.
+Use [LEARNING-ASSISTANT-PROMPT.md](../LEARNING-ASSISTANT-PROMPT.md) as a reusable prompt for a coaching assistant that walks through the course without resetting progress.

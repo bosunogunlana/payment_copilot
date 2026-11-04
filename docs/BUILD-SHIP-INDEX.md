@@ -18,37 +18,37 @@ Plan = what to build and where to stop. Tracker = what the evidence supports. Br
 
 | Week | Build / ship plan | Evidence tracker |
 | --- | --- | --- |
-| 01 — Models, prompting & structured output | [Plan](WEEK-01-BUILD-SHIP.md) | [Tracker](WEEK-01-BUILD-SHIP-TRACKER.md) |
-| 02 — Function calling & tool design | [Plan](WEEK-02-BUILD-SHIP.md) | [Tracker](WEEK-02-BUILD-SHIP-TRACKER.md) |
-| 03 — Practical machine-learning foundations | [Plan](WEEK-03-BUILD-SHIP.md) | [Tracker](WEEK-03-BUILD-SHIP-TRACKER.md) |
-| 04 — Evaluation-driven development | [Plan](WEEK-04-BUILD-SHIP.md) | [Tracker](WEEK-04-BUILD-SHIP-TRACKER.md) |
+| 01 — Models, prompting & structured output | [Plan](week-01/build-ship.md) | [Tracker](week-01/build-ship-tracker.md) |
+| 02 — Function calling & tool design | [Plan](week-02/build-ship.md) | [Tracker](week-02/build-ship-tracker.md) |
+| 03 — Practical machine-learning foundations | [Plan](week-03/build-ship.md) | [Tracker](week-03/build-ship-tracker.md) |
+| 04 — Evaluation-driven development | [Plan](week-04/build-ship.md) | [Tracker](week-04/build-ship-tracker.md) |
 
 ### Month 2 — Grounding & RAG
 
 | Week | Build / ship plan | Evidence tracker |
 | --- | --- | --- |
-| 05 — Embeddings & semantic retrieval | [Plan](WEEK-05-BUILD-SHIP.md) | [Tracker](WEEK-05-BUILD-SHIP-TRACKER.md) |
-| 06 — Build RAG manually | [Plan](WEEK-06-BUILD-SHIP.md) | [Tracker](WEEK-06-BUILD-SHIP-TRACKER.md) |
-| 07 — Retrieval evaluation | [Plan](WEEK-07-BUILD-SHIP.md) | [Tracker](WEEK-07-BUILD-SHIP-TRACKER.md) |
-| 08 — Production RAG & multi-tenancy | [Plan](WEEK-08-BUILD-SHIP.md) | [Tracker](WEEK-08-BUILD-SHIP-TRACKER.md) |
+| 05 — Embeddings & semantic retrieval | [Plan](week-05/build-ship.md) | [Tracker](week-05/build-ship-tracker.md) |
+| 06 — Build RAG manually | [Plan](week-06/build-ship.md) | [Tracker](week-06/build-ship-tracker.md) |
+| 07 — Retrieval evaluation | [Plan](week-07/build-ship.md) | [Tracker](week-07/build-ship-tracker.md) |
+| 08 — Production RAG & multi-tenancy | [Plan](week-08/build-ship.md) | [Tracker](week-08/build-ship-tracker.md) |
 
 ### Month 3 — Agentic systems
 
 | Week | Build / ship plan | Evidence tracker |
 | --- | --- | --- |
-| 09 — Build an agent yourself | [Plan](WEEK-09-BUILD-SHIP.md) | [Tracker](WEEK-09-BUILD-SHIP-TRACKER.md) |
-| 10 — Incident investigation agent | [Plan](WEEK-10-BUILD-SHIP.md) | [Tracker](WEEK-10-BUILD-SHIP-TRACKER.md) |
-| 11 — LangGraph & durable workflows | [Plan](WEEK-11-BUILD-SHIP.md) | [Tracker](WEEK-11-BUILD-SHIP-TRACKER.md) |
-| 12 — MCP + Go | [Plan](WEEK-12-BUILD-SHIP.md) | [Tracker](WEEK-12-BUILD-SHIP-TRACKER.md) |
+| 09 — Build an agent yourself | [Plan](week-09/build-ship.md) | [Tracker](week-09/build-ship-tracker.md) |
+| 10 — Incident investigation agent | [Plan](week-10/build-ship.md) | [Tracker](week-10/build-ship-tracker.md) |
+| 11 — LangGraph & durable workflows | [Plan](week-11/build-ship.md) | [Tracker](week-11/build-ship-tracker.md) |
+| 12 — MCP + Go | [Plan](week-12/build-ship.md) | [Tracker](week-12/build-ship-tracker.md) |
 
 ### Month 4 — Production AI
 
 | Week | Build / ship plan | Evidence tracker |
 | --- | --- | --- |
-| 13 — Serious evals | [Plan](WEEK-13-BUILD-SHIP.md) | [Tracker](WEEK-13-BUILD-SHIP-TRACKER.md) |
-| 14 — AI observability | [Plan](WEEK-14-BUILD-SHIP.md) | [Tracker](WEEK-14-BUILD-SHIP-TRACKER.md) |
-| 15 — AI security & reliability | [Plan](WEEK-15-BUILD-SHIP.md) | [Tracker](WEEK-15-BUILD-SHIP-TRACKER.md) |
-| 16 — Ship the Payment Reliability Copilot | [Plan](WEEK-16-BUILD-SHIP.md) | [Tracker](WEEK-16-BUILD-SHIP-TRACKER.md) |
+| 13 — Serious evals | [Plan](week-13/build-ship.md) | [Tracker](week-13/build-ship-tracker.md) |
+| 14 — AI observability | [Plan](week-14/build-ship.md) | [Tracker](week-14/build-ship-tracker.md) |
+| 15 — AI security & reliability | [Plan](week-15/build-ship.md) | [Tracker](week-15/build-ship-tracker.md) |
+| 16 — Ship the Payment Reliability Copilot | [Plan](week-16/build-ship.md) | [Tracker](week-16/build-ship-tracker.md) |
 
 ## Learning rhythm and boundaries
 
@@ -56,4 +56,4 @@ Budget 8–10 hours per week: about 2 reading, 4–5 building, 1–2 deliberate 
 
 Reuse one evolving project. Manual tool loops, cosine search, RAG and agent state come before their framework abstractions. Keep payment data synthetic and actions simulated. Live model comparisons need a spending allowance; a dry run or stub test does not prove live model quality. The capstone finish is a reproducible simulator demo, with any live production rollout handled separately.
 
-All assignment paths in weekly documents resolve from the project root. The zero-padded filenames preserve the learning assistant’s `WEEK-{NN}` lookup. [Week 1 local guide](WEEK-01-LOCAL-GUIDE.md) remains available for its shipped diagnosis commands.
+All assignment paths in weekly documents resolve from the project root. The zero-padded weekly folders preserve the learning assistant’s `week-{NN}/` lookup. [Week 1 local guide](week-01/local-guide.md) remains available for its shipped diagnosis commands.

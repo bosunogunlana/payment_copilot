@@ -10,8 +10,8 @@ export COPILOT_PYTHON="$PWD/../.venv/bin/python"
 ```
 
 For a project-local environment, use `$PWD/.venv/bin/python` instead. Setup and
-dependency limitations are in the [Week 1 guide](../docs/WEEK-01-LOCAL-GUIDE.md)
-and [Week 2 guide](../docs/WEEK-02-LOCAL-GUIDE.md).
+dependency limitations are in the [Week 1 guide](../docs/week-01/local-guide.md)
+and [Week 2 guide](../docs/week-02/local-guide.md).
 
 ## Week 1 — Payment diagnosis
 
@@ -102,7 +102,7 @@ Evidence:
 - [Selection and recovery report](reports/week2-error-recovery.md)
 - [Recovery traces](reports/week2-recovery-traces-02.json)
 - [Lifecycle learning note](../docs/learning-notes/week2.md)
-- [Local handoff and source verification](../docs/WEEK-02-LOCAL-GUIDE.md)
+- [Local handoff and source verification](../docs/week-02/local-guide.md)
 
 The first selection run attempted one case and skipped 39 because its per-request
 reservation equaled its total budget. It remains saved as budget-control evidence;

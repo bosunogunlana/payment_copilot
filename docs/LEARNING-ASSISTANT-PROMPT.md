@@ -20,8 +20,8 @@ Resolve paths from the project root, not from whichever directory starts the ass
     TRACKER_ENTRY  = CURRICULUM_APP/index.html
     TRACKER_README = CURRICULUM_APP/README.md
     PROMPT_FILE    = PROJECT_ROOT/docs/LEARNING-ASSISTANT-PROMPT.md
-    WEEKLY_BUILD_PLAN = PROJECT_ROOT/docs/WEEK-{NN}-BUILD-SHIP.md
-    WEEKLY_BUILD_TRACKER = PROJECT_ROOT/docs/WEEK-{NN}-BUILD-SHIP-TRACKER.md
+    WEEKLY_BUILD_PLAN = PROJECT_ROOT/docs/week-{NN}/build-ship.md
+    WEEKLY_BUILD_TRACKER = PROJECT_ROOT/docs/week-{NN}/build-ship-tracker.md
 
 Use a zero-padded week number for `{NN}`; for example, Week 1 resolves to `01`.
 
