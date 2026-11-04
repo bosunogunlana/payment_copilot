@@ -1,0 +1,69 @@
+{
+  "rows": 1050,
+  "templates": 70,
+  "families": 10,
+  "label_counts": {
+    "network_error": 150,
+    "duplicate_payment": 150,
+    "unknown": 150,
+    "authorization_failure": 150,
+    "provider_timeout": 150,
+    "refund": 150,
+    "insufficient_funds": 150
+  },
+  "split_counts": {
+    "train": 735,
+    "validation": 105,
+    "test": 210
+  },
+  "split_label_counts": {
+    "train": {
+      "unknown": 105,
+      "network_error": 105,
+      "duplicate_payment": 105,
+      "authorization_failure": 105,
+      "provider_timeout": 105,
+      "refund": 105,
+      "insufficient_funds": 105
+    },
+    "validation": {
+      "network_error": 15,
+      "duplicate_payment": 15,
+      "provider_timeout": 15,
+      "refund": 15,
+      "insufficient_funds": 15,
+      "unknown": 15,
+      "authorization_failure": 15
+    },
+    "test": {
+      "duplicate_payment": 30,
+      "insufficient_funds": 30,
+      "unknown": 30,
+      "refund": 30,
+      "provider_timeout": 30,
+      "authorization_failure": 30,
+      "network_error": 30
+    }
+  },
+  "duplicate_ids": 0,
+  "cross_split_normalized_duplicates": 0,
+  "cross_split_exact_template_duplicates": 0,
+  "cross_split_similarity_candidates_at_0_85": [],
+  "comparison_rows": 70,
+  "limitations": [
+    "15 identifier substitutions per template are not 15 independent linguistic examples.",
+    "Family lineage is isolated; semantic issue concepts necessarily recur across labels/splits.",
+    "Character similarity is only a review aid, not a semantic leakage guarantee.",
+    "Comparison IDs reserve the same 70 test cases for both models; paid execution controls belong to the later LLM experiment."
+  ],
+  "version": 1,
+  "synthetic": true,
+  "dataset_sha256": "d5571e71fae41998939145ab57db47d69a0710bf8c85613c4c0c15870473e621",
+  "input_sha256": {
+    "label_policy.json": "ba040386980161e2d3d9795ea10ecd0ef0f3ca63132b2ec984716b4572c1d172",
+    "template_families.json": "5f4dc2692d8d323003a686e36e540a40f6ec0eedc78f811e3770709894d51591",
+    "split_manifest.json": "f88d15dbe1674ccf1376b9a586f3c2b72e80856509bb184cc036f19db0916637",
+    "message_templates.json": "e4fc8b0d9613c092d3bdb8da0a9fed88db211f0ed65e2dc61863f86804a947e9"
+  },
+  "generator_sha256": "f5d9b299dfd3e35b1556de6a65a994605549b7546c0b391b695805bcd4bbb3ac"
+}

@@ -1,0 +1,1051 @@
+message_id,text,label,family_id
+call_transcript-network_error-0011,Agent note on pay-0040c18bc773: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+call_transcript-duplicate_payment-0003,"Agent note on pay-00a3a8a14773: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+checkout_notice-unknown-0009,"Checkout pay-00c2398bd787: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+operator_ticket-network_error-0009,Ticket pay-00c938ef7171 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+merchant_dashboard-duplicate_payment-0013,Merchant alert for pay-00f4cd66dab2: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+merchant_dashboard-authorization_failure-0011,Merchant alert for pay-01e189352981: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+customer_chat-unknown-0009,I cannot tell what happened to pay-02195c285e5d. The screen is confusing and I have no error message.,unknown,customer_chat
+followup_request-duplicate_payment-0007,Following up on pay-0245375d00ff: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+call_transcript-provider_timeout-0002,"Agent note on pay-024688370fd0: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+incident_update-provider_timeout-0003,Incident update pay-0260c0157ebb: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+call_transcript-refund-0010,Agent note on pay-0261170f0312: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+operator_ticket-duplicate_payment-0012,Ticket pay-0287346722eb / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+customer_chat-duplicate_payment-0003,I bought one item using pay-0298123b9dcb and now see two charges for that single order.,duplicate_payment,customer_chat
+followup_request-insufficient_funds-0005,Following up on pay-035d7f6dc4ce: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+operator_ticket-authorization_failure-0006,Ticket pay-039fc83e0ebc / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+incident_update-duplicate_payment-0007,Incident update pay-040f7a9c0333: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+merchant_dashboard-unknown-0003,"Merchant alert for pay-044259f361bd: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+support_email-unknown-0014,"Hello support, please investigate pay-055978a1e088. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+support_email-refund-0009,"Hello support, please update me on the refund processing for pay-0589a897b00e. The original purchase is not the issue I am asking about.",refund,support_email
+support_email-provider_timeout-0015,"Hello support, regarding pay-0597012d887c, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+operator_ticket-provider_timeout-0003,Ticket pay-05c7fa8e9268 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+checkout_notice-duplicate_payment-0009,Checkout pay-05ca8800b00d: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+followup_request-insufficient_funds-0003,Following up on pay-060b58ee3f29: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+call_transcript-provider_timeout-0011,"Agent note on pay-064f0309f152: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+mobile_notification-refund-0015,Payment pay-06a6bb6c25e7: refund pending. Please check where the refund has reached.,refund,mobile_notification
+support_email-authorization_failure-0007,"Hello support, the credentials used for pay-06d248685386 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+checkout_notice-authorization_failure-0002,Checkout pay-06dc2f7f842c: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+reconciliation_note-unknown-0004,Review pay-07b702f28956: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+mobile_notification-unknown-0002,Payment pay-086d400178a4: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+mobile_notification-refund-0005,Payment pay-089893004ef3: refund pending. Please check where the refund has reached.,refund,mobile_notification
+checkout_notice-duplicate_payment-0015,Checkout pay-08dd90eef02c: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+call_transcript-insufficient_funds-0010,Agent note on pay-08e00c3d3e19: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+support_email-refund-0004,"Hello support, please update me on the refund processing for pay-097e783a0c65. The original purchase is not the issue I am asking about.",refund,support_email
+call_transcript-insufficient_funds-0007,Agent note on pay-098a6328285c: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+call_transcript-network_error-0001,Agent note on pay-09a5acba32cb: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+operator_ticket-insufficient_funds-0005,Ticket pay-09aaf6d1aede / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-refund-0013,"Following up on pay-09bb0257efe6: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+reconciliation_note-insufficient_funds-0012,"Review pay-09c86abcc06a: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+call_transcript-provider_timeout-0009,"Agent note on pay-0ae35e99e873: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+call_transcript-refund-0012,Agent note on pay-0b657cbf0c6a: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+followup_request-provider_timeout-0007,Following up on pay-0ba84bf65879: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+checkout_notice-authorization_failure-0008,Checkout pay-0bbd617e2539: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+reconciliation_note-provider_timeout-0010,Review pay-0bc628024756: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+support_email-refund-0013,"Hello support, please update me on the refund processing for pay-0be1b0e01f4d. The original purchase is not the issue I am asking about.",refund,support_email
+checkout_notice-refund-0013,Checkout pay-0c0b7f21bf0b: customer requests a refund of this completed purchase.,refund,checkout_notice
+checkout_notice-duplicate_payment-0010,Checkout pay-0c268810ec01: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+followup_request-insufficient_funds-0011,Following up on pay-0cec647e49fe: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+checkout_notice-insufficient_funds-0014,Checkout pay-0d33d8067f5d: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+merchant_dashboard-authorization_failure-0005,Merchant alert for pay-0d85b640d566: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+merchant_dashboard-insufficient_funds-0013,Merchant alert for pay-0dbfa7f3945f: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+call_transcript-provider_timeout-0013,"Agent note on pay-0dd594fb286c: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+mobile_notification-network_error-0015,Payment pay-0e2ca53bc0e5: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+reconciliation_note-authorization_failure-0015,Review pay-0e58e61a06c1: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+followup_request-network_error-0012,Following up on pay-0e70c5c100f7: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+incident_update-unknown-0005,Incident update pay-0eaa565545d3: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+checkout_notice-network_error-0007,Checkout pay-0f02f5d282b5: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+support_email-network_error-0004,"Hello support, we cannot establish a transport connection to the payment service for pay-0f1646ec57b5; the TLS handshake failed.",network_error,support_email
+reconciliation_note-network_error-0012,"Review pay-0f169f9823f6: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+mobile_notification-unknown-0008,Payment pay-0f93c22d737d: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+followup_request-insufficient_funds-0010,Following up on pay-0fafc0e8a016: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+call_transcript-insufficient_funds-0004,Agent note on pay-0feb4f5a9264: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+reconciliation_note-insufficient_funds-0004,"Review pay-1008ee6e7ba7: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+merchant_dashboard-authorization_failure-0010,Merchant alert for pay-10295695d474: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+mobile_notification-refund-0013,Payment pay-109b9a4efad8: refund pending. Please check where the refund has reached.,refund,mobile_notification
+merchant_dashboard-provider_timeout-0011,Merchant alert for pay-10b29fb263bb: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+merchant_dashboard-duplicate_payment-0001,Merchant alert for pay-117e92e1ea41: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+operator_ticket-authorization_failure-0009,Ticket pay-1199d4aba2ee / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+incident_update-duplicate_payment-0002,Incident update pay-11b1a9064be1: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+call_transcript-duplicate_payment-0008,"Agent note on pay-11c36e5c55ed: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+support_email-refund-0001,"Hello support, please update me on the refund processing for pay-11cfbae18cbb. The original purchase is not the issue I am asking about.",refund,support_email
+mobile_notification-insufficient_funds-0002,Payment pay-11e57cefb09e: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+incident_update-duplicate_payment-0012,Incident update pay-12028e6b1de8: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+operator_ticket-unknown-0011,Ticket pay-120b237c4436 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+customer_chat-authorization_failure-0002,My payment pay-1243f1a57c3f was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+followup_request-insufficient_funds-0004,Following up on pay-1245360fdef0: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+reconciliation_note-unknown-0007,Review pay-12af29e4fab4: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+customer_chat-refund-0015,I would like the money from purchase pay-12c3fdcb648e returned. Can you start a refund support enquiry?,refund,customer_chat
+checkout_notice-network_error-0003,Checkout pay-12db7d447976: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+merchant_dashboard-provider_timeout-0006,Merchant alert for pay-130bb0208723: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+mobile_notification-unknown-0005,Payment pay-132ac974440c: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+checkout_notice-duplicate_payment-0008,Checkout pay-132d408f5b3a: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+mobile_notification-unknown-0012,Payment pay-132f95aaa62f: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+merchant_dashboard-insufficient_funds-0005,Merchant alert for pay-13590dd23057: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+customer_chat-insufficient_funds-0015,"I tried paying with pay-1367d44f0f06, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+incident_update-duplicate_payment-0006,Incident update pay-13a5a41a3cbe: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+checkout_notice-unknown-0004,"Checkout pay-13a7879a043a: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+mobile_notification-insufficient_funds-0006,Payment pay-13f14f591bd5: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+reconciliation_note-provider_timeout-0003,Review pay-14325be23a00: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+operator_ticket-refund-0013,Ticket pay-14c49d4138ba / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+operator_ticket-insufficient_funds-0003,Ticket pay-14da95774bae / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+customer_chat-insufficient_funds-0011,"I tried paying with pay-14ed3568dee0, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+operator_ticket-network_error-0015,Ticket pay-15e0e0df0ea2 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+checkout_notice-duplicate_payment-0013,Checkout pay-15e4d9f4826a: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+checkout_notice-provider_timeout-0007,Checkout pay-15e5141c2fc0: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+checkout_notice-authorization_failure-0009,Checkout pay-1601a3421b8a: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+customer_chat-unknown-0010,I cannot tell what happened to pay-1687e9d47b16. The screen is confusing and I have no error message.,unknown,customer_chat
+incident_update-network_error-0014,Incident update pay-16a0c43d86f9: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+call_transcript-unknown-0010,Agent note on pay-16ac736b10fc: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+merchant_dashboard-unknown-0010,"Merchant alert for pay-16d50c0bda2f: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+followup_request-authorization_failure-0012,Following up on pay-16f82671349c: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+merchant_dashboard-authorization_failure-0012,Merchant alert for pay-1711453eec6e: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+operator_ticket-network_error-0001,Ticket pay-172f964b45a9 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+followup_request-authorization_failure-0013,Following up on pay-1742ef66eea2: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+customer_chat-authorization_failure-0006,My payment pay-177868d5f4a3 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+reconciliation_note-network_error-0015,"Review pay-189c7fbdc932: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+customer_chat-refund-0005,I would like the money from purchase pay-18b869359066 returned. Can you start a refund support enquiry?,refund,customer_chat
+support_email-refund-0002,"Hello support, please update me on the refund processing for pay-18c2de903553. The original purchase is not the issue I am asking about.",refund,support_email
+customer_chat-insufficient_funds-0002,"I tried paying with pay-18e4e44a67ef, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+followup_request-duplicate_payment-0006,Following up on pay-1959208ffa61: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+call_transcript-duplicate_payment-0006,"Agent note on pay-19645fd5a8d3: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+customer_chat-duplicate_payment-0004,I bought one item using pay-196bd7eb0d44 and now see two charges for that single order.,duplicate_payment,customer_chat
+call_transcript-insufficient_funds-0001,Agent note on pay-196ee536e6d2: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+operator_ticket-network_error-0004,Ticket pay-197242aa1ae4 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+incident_update-provider_timeout-0014,Incident update pay-19baaa8a5c91: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+operator_ticket-unknown-0010,Ticket pay-19c7dab5b167 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+followup_request-refund-0007,"Following up on pay-19d2d6a261c6: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+support_email-provider_timeout-0006,"Hello support, regarding pay-19f85190fad5, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+support_email-provider_timeout-0001,"Hello support, regarding pay-19fa3c4e7ba7, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+incident_update-authorization_failure-0014,Incident update pay-1a77e42826de: payment credentials failed the authorization check.,authorization_failure,incident_update
+customer_chat-duplicate_payment-0014,I bought one item using pay-1ab9ba06766f and now see two charges for that single order.,duplicate_payment,customer_chat
+support_email-duplicate_payment-0011,"Hello support, our customer was billed repeatedly for one purchase associated with pay-1b042270e6b4. Please investigate the duplicate billing.",duplicate_payment,support_email
+operator_ticket-authorization_failure-0003,Ticket pay-1b223e1585d0 / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+mobile_notification-network_error-0012,Payment pay-1b422976284b: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+incident_update-refund-0005,"Incident update pay-1b7dd5780aad: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+incident_update-network_error-0003,Incident update pay-1bdb18002ffb: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+checkout_notice-provider_timeout-0015,Checkout pay-1bdbada29d26: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+operator_ticket-unknown-0006,Ticket pay-1be170ed4f5d / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+merchant_dashboard-duplicate_payment-0007,Merchant alert for pay-1bef0e14d453: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+merchant_dashboard-network_error-0011,Merchant alert for pay-1c3600fc6b3b: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+call_transcript-unknown-0011,Agent note on pay-1c8c55295cc5: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+customer_chat-insufficient_funds-0003,"I tried paying with pay-1d1f34ee28cf, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+merchant_dashboard-provider_timeout-0008,Merchant alert for pay-1d3b510549ca: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+customer_chat-provider_timeout-0006,Can you help with pay-1d603474a8df? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+incident_update-insufficient_funds-0013,Incident update pay-1d7312b8944c: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+call_transcript-duplicate_payment-0001,"Agent note on pay-1dbee3ce3158: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+mobile_notification-unknown-0006,Payment pay-1ddf2a57c8e3: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+customer_chat-network_error-0003,"When I send pay-1e1b7f6576e2, I get a connection-refused error from the payment host.",network_error,customer_chat
+incident_update-network_error-0012,Incident update pay-1e1f5e1350d6: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+operator_ticket-unknown-0012,Ticket pay-1e5f8a90cfe9 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+incident_update-provider_timeout-0008,Incident update pay-1e61df945d2a: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+customer_chat-unknown-0003,I cannot tell what happened to pay-1e71b435c4dd. The screen is confusing and I have no error message.,unknown,customer_chat
+reconciliation_note-authorization_failure-0005,Review pay-1efa2bf8c8d0: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+reconciliation_note-unknown-0012,Review pay-1f7ed9cd843b: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+call_transcript-refund-0009,Agent note on pay-1fcdd34ca4ba: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+merchant_dashboard-insufficient_funds-0004,Merchant alert for pay-209cc0b1f7a9: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+customer_chat-insufficient_funds-0005,"I tried paying with pay-20b99f39fa6b, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+call_transcript-network_error-0009,Agent note on pay-2100a89bb4b6: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+incident_update-authorization_failure-0015,Incident update pay-214bdec5063b: payment credentials failed the authorization check.,authorization_failure,incident_update
+incident_update-duplicate_payment-0008,Incident update pay-220b6ca93f6b: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+operator_ticket-provider_timeout-0004,Ticket pay-224bbf15d5f5 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+support_email-authorization_failure-0008,"Hello support, the credentials used for pay-22b9115a909f were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+merchant_dashboard-refund-0008,Merchant alert for pay-22c093b6d82c: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+merchant_dashboard-provider_timeout-0013,Merchant alert for pay-22d07404f66d: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+mobile_notification-insufficient_funds-0012,Payment pay-2306f77252ec: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+operator_ticket-authorization_failure-0001,Ticket pay-233585089dfc / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+merchant_dashboard-unknown-0002,"Merchant alert for pay-234ad20969b5: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+incident_update-insufficient_funds-0015,Incident update pay-23621eb76d6c: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+incident_update-refund-0009,"Incident update pay-2389dc3fbd7f: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+followup_request-refund-0002,"Following up on pay-23983f0d2310: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+followup_request-network_error-0005,Following up on pay-23c8413e06fc: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+support_email-network_error-0002,"Hello support, we cannot establish a transport connection to the payment service for pay-23fb5de1620c; the TLS handshake failed.",network_error,support_email
+merchant_dashboard-provider_timeout-0004,Merchant alert for pay-2400b097731b: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+followup_request-insufficient_funds-0013,Following up on pay-24792b20c18d: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+checkout_notice-duplicate_payment-0004,Checkout pay-2494dec151c7: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+operator_ticket-authorization_failure-0002,Ticket pay-24e95a8e5e7d / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+reconciliation_note-provider_timeout-0011,Review pay-250b46c839df: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+operator_ticket-unknown-0007,Ticket pay-250ef36a4c5d / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+customer_chat-refund-0006,I would like the money from purchase pay-252a00598001 returned. Can you start a refund support enquiry?,refund,customer_chat
+followup_request-insufficient_funds-0012,Following up on pay-252b7f1c7b80: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+mobile_notification-authorization_failure-0008,Payment pay-2542282bea9b: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+call_transcript-authorization_failure-0012,Agent note on pay-256bd45843bf: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+support_email-refund-0010,"Hello support, please update me on the refund processing for pay-258c404d7928. The original purchase is not the issue I am asking about.",refund,support_email
+call_transcript-provider_timeout-0007,"Agent note on pay-25ffaf7ead12: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+followup_request-provider_timeout-0005,Following up on pay-2617bf6b2b63: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+reconciliation_note-provider_timeout-0014,Review pay-2626550965d6: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+call_transcript-network_error-0006,Agent note on pay-264d88d15d03: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+followup_request-provider_timeout-0013,Following up on pay-26cfc02343b1: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+mobile_notification-duplicate_payment-0012,Payment pay-26ee0ac81bb9: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+support_email-unknown-0009,"Hello support, please investigate pay-271379da94cc. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+merchant_dashboard-authorization_failure-0014,Merchant alert for pay-277bb02d7cc9: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+incident_update-duplicate_payment-0004,Incident update pay-27c33a9d6e87: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+checkout_notice-duplicate_payment-0014,Checkout pay-27ef0d909634: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+operator_ticket-refund-0015,Ticket pay-27fa09973894 / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+incident_update-insufficient_funds-0003,Incident update pay-2805786f8321: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+customer_chat-insufficient_funds-0013,"I tried paying with pay-2861aff452e2, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+support_email-provider_timeout-0007,"Hello support, regarding pay-2871bf514314, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+support_email-unknown-0003,"Hello support, please investigate pay-28bce0d63759. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+support_email-unknown-0002,"Hello support, please investigate pay-28cdebcca15a. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+customer_chat-network_error-0004,"When I send pay-2922de1595c2, I get a connection-refused error from the payment host.",network_error,customer_chat
+mobile_notification-network_error-0014,Payment pay-2951f7d14599: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+support_email-duplicate_payment-0013,"Hello support, our customer was billed repeatedly for one purchase associated with pay-2996a8f35ad5. Please investigate the duplicate billing.",duplicate_payment,support_email
+checkout_notice-authorization_failure-0004,Checkout pay-29a1dfa9c40a: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+merchant_dashboard-refund-0015,Merchant alert for pay-29cb4dfb513b: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+followup_request-authorization_failure-0015,Following up on pay-29d8a7cddbc6: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+checkout_notice-unknown-0008,"Checkout pay-2a11e70c7d8d: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+operator_ticket-provider_timeout-0011,Ticket pay-2a1280d0894c / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+checkout_notice-refund-0003,Checkout pay-2a3756137401: customer requests a refund of this completed purchase.,refund,checkout_notice
+support_email-refund-0005,"Hello support, please update me on the refund processing for pay-2afaa3f77fae. The original purchase is not the issue I am asking about.",refund,support_email
+customer_chat-provider_timeout-0007,Can you help with pay-2bc1119766b2? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+reconciliation_note-provider_timeout-0007,Review pay-2c4ff9571455: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+customer_chat-insufficient_funds-0007,"I tried paying with pay-2c9c9a8cf58d, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+mobile_notification-provider_timeout-0013,Payment pay-2ccf391bd4ec: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+reconciliation_note-unknown-0005,Review pay-2cf568eb7e60: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+support_email-authorization_failure-0004,"Hello support, the credentials used for pay-2d01931dda40 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+incident_update-provider_timeout-0013,Incident update pay-2d107af91d0f: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+customer_chat-provider_timeout-0008,Can you help with pay-2d6d22343a85? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+checkout_notice-network_error-0009,Checkout pay-2dc48bdd03a0: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+call_transcript-network_error-0005,Agent note on pay-2e354222da33: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+incident_update-provider_timeout-0007,Incident update pay-2e457149995d: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+incident_update-insufficient_funds-0011,Incident update pay-2e4fcb370457: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+operator_ticket-provider_timeout-0007,Ticket pay-2e60eff4f916 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+checkout_notice-network_error-0011,Checkout pay-2e6b15eba514: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+mobile_notification-unknown-0001,Payment pay-2eb7df0333e3: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+call_transcript-network_error-0004,Agent note on pay-2f234d4092d0: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+merchant_dashboard-provider_timeout-0010,Merchant alert for pay-2f5676f5b7f6: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+customer_chat-refund-0010,I would like the money from purchase pay-3016717caa5c returned. Can you start a refund support enquiry?,refund,customer_chat
+call_transcript-insufficient_funds-0015,Agent note on pay-3077024ae713: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+call_transcript-authorization_failure-0004,Agent note on pay-30abc101c287: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+customer_chat-unknown-0001,I cannot tell what happened to pay-30f49a093707. The screen is confusing and I have no error message.,unknown,customer_chat
+mobile_notification-provider_timeout-0003,Payment pay-3141472554ec: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+support_email-insufficient_funds-0012,"Hello support, transaction pay-31c49dcc75c2 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+followup_request-unknown-0007,Following up on pay-31e81886ef1b: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+followup_request-provider_timeout-0014,Following up on pay-320d31af5448: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+merchant_dashboard-refund-0007,Merchant alert for pay-321f75b44cd5: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+support_email-provider_timeout-0011,"Hello support, regarding pay-32410f8c36d2, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+merchant_dashboard-authorization_failure-0006,Merchant alert for pay-3248282b2bcd: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+operator_ticket-insufficient_funds-0011,Ticket pay-325ea36de7af / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-authorization_failure-0010,Following up on pay-3262d8247742: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+customer_chat-network_error-0008,"When I send pay-3279eb773f21, I get a connection-refused error from the payment host.",network_error,customer_chat
+merchant_dashboard-duplicate_payment-0005,Merchant alert for pay-32c0c53bd49d: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+customer_chat-unknown-0007,I cannot tell what happened to pay-32c2fc64a2f1. The screen is confusing and I have no error message.,unknown,customer_chat
+customer_chat-provider_timeout-0002,Can you help with pay-3307bcc6c33c? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+operator_ticket-duplicate_payment-0014,Ticket pay-3324ea789a77 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+incident_update-refund-0002,"Incident update pay-3329198be5f7: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+support_email-network_error-0005,"Hello support, we cannot establish a transport connection to the payment service for pay-333633d9ceea; the TLS handshake failed.",network_error,support_email
+call_transcript-refund-0008,Agent note on pay-3358caa24af6: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+reconciliation_note-authorization_failure-0013,Review pay-33c3656e8090: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+call_transcript-unknown-0004,Agent note on pay-340f0f742664: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+mobile_notification-network_error-0009,Payment pay-340f67a5e4ff: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+checkout_notice-provider_timeout-0014,Checkout pay-34732629f888: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+reconciliation_note-refund-0002,Review pay-34b063114b56: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+customer_chat-refund-0008,I would like the money from purchase pay-34d098f748bf returned. Can you start a refund support enquiry?,refund,customer_chat
+reconciliation_note-network_error-0005,"Review pay-34ff5ce114a8: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+call_transcript-authorization_failure-0015,Agent note on pay-35073c1eb8e6: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+mobile_notification-authorization_failure-0012,Payment pay-35a4a6c3b0d2: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+customer_chat-provider_timeout-0013,Can you help with pay-35c1bddc89ab? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+merchant_dashboard-provider_timeout-0014,Merchant alert for pay-35c4e5ce84b1: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+mobile_notification-refund-0006,Payment pay-35e269b20e43: refund pending. Please check where the refund has reached.,refund,mobile_notification
+support_email-refund-0015,"Hello support, please update me on the refund processing for pay-3619a23dc11e. The original purchase is not the issue I am asking about.",refund,support_email
+call_transcript-duplicate_payment-0014,"Agent note on pay-3647723c1fd9: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+checkout_notice-unknown-0003,"Checkout pay-36c71ee088c1: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+incident_update-refund-0004,"Incident update pay-37420ff2d725: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+checkout_notice-provider_timeout-0002,Checkout pay-37447c6693bc: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+support_email-duplicate_payment-0005,"Hello support, our customer was billed repeatedly for one purchase associated with pay-374ddbc2963d. Please investigate the duplicate billing.",duplicate_payment,support_email
+incident_update-insufficient_funds-0010,Incident update pay-37bd49dd4d2e: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+call_transcript-duplicate_payment-0009,"Agent note on pay-37bde9cab41c: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+support_email-insufficient_funds-0003,"Hello support, transaction pay-37fbc8c1c8e5 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+incident_update-unknown-0006,Incident update pay-385ce0b707fc: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+checkout_notice-authorization_failure-0015,Checkout pay-38a633b384bf: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+incident_update-network_error-0004,Incident update pay-38b2b03639e9: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+operator_ticket-duplicate_payment-0010,Ticket pay-392027d0b650 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+merchant_dashboard-provider_timeout-0012,Merchant alert for pay-39707e733fc6: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+call_transcript-unknown-0003,Agent note on pay-39a82e4d52c0: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+reconciliation_note-unknown-0013,Review pay-3a107bca61a3: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+call_transcript-authorization_failure-0005,Agent note on pay-3a65518398e0: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+reconciliation_note-refund-0010,Review pay-3a656522c3a9: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+customer_chat-refund-0011,I would like the money from purchase pay-3a9f00b9c48f returned. Can you start a refund support enquiry?,refund,customer_chat
+customer_chat-duplicate_payment-0007,I bought one item using pay-3b035514c891 and now see two charges for that single order.,duplicate_payment,customer_chat
+mobile_notification-refund-0011,Payment pay-3b0a31477100: refund pending. Please check where the refund has reached.,refund,mobile_notification
+merchant_dashboard-refund-0014,Merchant alert for pay-3b6fd1a16bcf: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+reconciliation_note-duplicate_payment-0001,Review pay-3b87f2759176: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+call_transcript-provider_timeout-0015,"Agent note on pay-3bff192deca7: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+call_transcript-unknown-0008,Agent note on pay-3c0b3eaa5ca6: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+checkout_notice-unknown-0001,"Checkout pay-3c19bcce992f: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+customer_chat-insufficient_funds-0006,"I tried paying with pay-3c247bfcf7a5, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+reconciliation_note-insufficient_funds-0001,"Review pay-3c525e7318ad: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+followup_request-insufficient_funds-0006,Following up on pay-3c5f449630f0: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+followup_request-insufficient_funds-0001,Following up on pay-3cd8414884bb: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+mobile_notification-provider_timeout-0004,Payment pay-3cf5c81a2e52: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+support_email-network_error-0003,"Hello support, we cannot establish a transport connection to the payment service for pay-3d0b4f8af200; the TLS handshake failed.",network_error,support_email
+incident_update-authorization_failure-0004,Incident update pay-3d406668dd81: payment credentials failed the authorization check.,authorization_failure,incident_update
+support_email-duplicate_payment-0001,"Hello support, our customer was billed repeatedly for one purchase associated with pay-3d4e12d6072c. Please investigate the duplicate billing.",duplicate_payment,support_email
+customer_chat-authorization_failure-0013,My payment pay-3deac53ddfc4 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+incident_update-duplicate_payment-0009,Incident update pay-3e0ec61ca6ad: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+mobile_notification-authorization_failure-0010,Payment pay-3e63b9a94600: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+incident_update-network_error-0009,Incident update pay-3e97e9f3a131: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+incident_update-duplicate_payment-0010,Incident update pay-3eb24223d395: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+merchant_dashboard-duplicate_payment-0010,Merchant alert for pay-3fb41b3d0429: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+mobile_notification-duplicate_payment-0015,Payment pay-3fe718d991c9: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+customer_chat-refund-0003,I would like the money from purchase pay-4060e7b3c7ae returned. Can you start a refund support enquiry?,refund,customer_chat
+followup_request-authorization_failure-0002,Following up on pay-4072692c317f: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+followup_request-authorization_failure-0007,Following up on pay-407d4c2bbdfb: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+support_email-network_error-0008,"Hello support, we cannot establish a transport connection to the payment service for pay-411f9030ca5a; the TLS handshake failed.",network_error,support_email
+reconciliation_note-duplicate_payment-0012,Review pay-4170bdcc2dac: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+support_email-duplicate_payment-0002,"Hello support, our customer was billed repeatedly for one purchase associated with pay-41952f73e3d3. Please investigate the duplicate billing.",duplicate_payment,support_email
+support_email-duplicate_payment-0007,"Hello support, our customer was billed repeatedly for one purchase associated with pay-41bc833bd557. Please investigate the duplicate billing.",duplicate_payment,support_email
+incident_update-authorization_failure-0002,Incident update pay-41c1f1636252: payment credentials failed the authorization check.,authorization_failure,incident_update
+customer_chat-refund-0002,I would like the money from purchase pay-41c96fc1fc74 returned. Can you start a refund support enquiry?,refund,customer_chat
+mobile_notification-unknown-0003,Payment pay-420cbe2683e0: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+operator_ticket-authorization_failure-0015,Ticket pay-421560f98513 / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+incident_update-duplicate_payment-0005,Incident update pay-421a5bb73264: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+incident_update-network_error-0015,Incident update pay-4292791ce03d: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+mobile_notification-authorization_failure-0007,Payment pay-42e2f5850bed: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+merchant_dashboard-unknown-0006,"Merchant alert for pay-42fce5cf6f0c: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+checkout_notice-refund-0010,Checkout pay-438777f54a04: customer requests a refund of this completed purchase.,refund,checkout_notice
+reconciliation_note-refund-0008,Review pay-438bddd1a36d: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+merchant_dashboard-duplicate_payment-0015,Merchant alert for pay-43d802ab666a: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+incident_update-insufficient_funds-0007,Incident update pay-447191658bf9: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+merchant_dashboard-refund-0002,Merchant alert for pay-44f7777280b9: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+followup_request-authorization_failure-0004,Following up on pay-454cefd1cb76: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+mobile_notification-provider_timeout-0001,Payment pay-455b8dc43ff9: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+reconciliation_note-authorization_failure-0008,Review pay-45c40b7e9555: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+support_email-duplicate_payment-0006,"Hello support, our customer was billed repeatedly for one purchase associated with pay-4633ff056f25. Please investigate the duplicate billing.",duplicate_payment,support_email
+operator_ticket-duplicate_payment-0004,Ticket pay-4769e76462f9 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+followup_request-duplicate_payment-0008,Following up on pay-479ee7115008: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+incident_update-duplicate_payment-0013,Incident update pay-47eb644f0ffa: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+mobile_notification-duplicate_payment-0009,Payment pay-484021cfba8c: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+operator_ticket-provider_timeout-0008,Ticket pay-486d20500847 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+reconciliation_note-insufficient_funds-0013,"Review pay-48acda7c98c9: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+support_email-provider_timeout-0014,"Hello support, regarding pay-48eecd7eceba, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+followup_request-unknown-0001,Following up on pay-491f6cb311bd: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+mobile_notification-authorization_failure-0011,Payment pay-4940b05925de: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+reconciliation_note-network_error-0013,"Review pay-49b03e12e251: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+merchant_dashboard-refund-0005,Merchant alert for pay-49c5f088e58e: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+call_transcript-authorization_failure-0014,Agent note on pay-49e986234f3e: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+operator_ticket-duplicate_payment-0001,Ticket pay-4a0a9415a88f / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+reconciliation_note-provider_timeout-0001,Review pay-4a23e2d86787: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+reconciliation_note-authorization_failure-0004,Review pay-4a59bea37313: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+operator_ticket-insufficient_funds-0015,Ticket pay-4afe335bf135 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+support_email-duplicate_payment-0003,"Hello support, our customer was billed repeatedly for one purchase associated with pay-4b07de755792. Please investigate the duplicate billing.",duplicate_payment,support_email
+operator_ticket-provider_timeout-0002,Ticket pay-4b70a91f3b9d / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+followup_request-network_error-0013,Following up on pay-4b91fb43b205: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+mobile_notification-refund-0012,Payment pay-4be1f0fb5d6b: refund pending. Please check where the refund has reached.,refund,mobile_notification
+reconciliation_note-insufficient_funds-0007,"Review pay-4c7a5d21c354: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+incident_update-refund-0011,"Incident update pay-4cef8e232397: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+support_email-authorization_failure-0015,"Hello support, the credentials used for pay-4cf78ddf6085 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+incident_update-provider_timeout-0006,Incident update pay-4d57d18802f3: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+followup_request-network_error-0015,Following up on pay-4d5f536d768b: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+reconciliation_note-unknown-0009,Review pay-4d9149f793fa: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+followup_request-duplicate_payment-0003,Following up on pay-4e68fa3aa376: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+support_email-insufficient_funds-0006,"Hello support, transaction pay-4e6bd69c07dc was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+incident_update-insufficient_funds-0004,Incident update pay-4f07fa82d9de: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+checkout_notice-duplicate_payment-0002,Checkout pay-4f22e5f64837: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+call_transcript-insufficient_funds-0003,Agent note on pay-4ff7ca27239b: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+merchant_dashboard-authorization_failure-0007,Merchant alert for pay-506b4e487194: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+reconciliation_note-network_error-0011,"Review pay-510190342fc2: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+incident_update-insufficient_funds-0014,Incident update pay-5109a7854a72: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+call_transcript-refund-0006,Agent note on pay-512e7969878f: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+merchant_dashboard-provider_timeout-0005,Merchant alert for pay-51adfef43def: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+incident_update-authorization_failure-0001,Incident update pay-52183e786d5d: payment credentials failed the authorization check.,authorization_failure,incident_update
+customer_chat-authorization_failure-0005,My payment pay-5286d99393de was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+merchant_dashboard-unknown-0004,"Merchant alert for pay-53141ae418cc: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+mobile_notification-duplicate_payment-0010,Payment pay-531baf21a59b: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+mobile_notification-network_error-0005,Payment pay-533207c96c56: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+reconciliation_note-duplicate_payment-0011,Review pay-5334ea601321: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+call_transcript-network_error-0015,Agent note on pay-533a38c94ca3: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+incident_update-refund-0008,"Incident update pay-53589daec38b: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+checkout_notice-provider_timeout-0003,Checkout pay-536c2b137095: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+operator_ticket-authorization_failure-0005,Ticket pay-5375e2d2559e / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+followup_request-unknown-0015,Following up on pay-53d8ae9bc687: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+support_email-refund-0006,"Hello support, please update me on the refund processing for pay-548c7698a0e3. The original purchase is not the issue I am asking about.",refund,support_email
+customer_chat-network_error-0007,"When I send pay-54b937bae07a, I get a connection-refused error from the payment host.",network_error,customer_chat
+customer_chat-refund-0013,I would like the money from purchase pay-54cc4df574a5 returned. Can you start a refund support enquiry?,refund,customer_chat
+call_transcript-network_error-0012,Agent note on pay-54fc903350cc: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+followup_request-provider_timeout-0015,Following up on pay-556b391490d3: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+checkout_notice-provider_timeout-0008,Checkout pay-557bdf91543a: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+reconciliation_note-network_error-0002,"Review pay-5593bd0191bd: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+merchant_dashboard-insufficient_funds-0012,Merchant alert for pay-562356926e7c: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+mobile_notification-refund-0003,Payment pay-566e95aa1c03: refund pending. Please check where the refund has reached.,refund,mobile_notification
+operator_ticket-authorization_failure-0008,Ticket pay-56ab5461ce78 / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+operator_ticket-refund-0014,Ticket pay-57167e9e9881 / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+checkout_notice-insufficient_funds-0015,Checkout pay-573807ff1761: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+support_email-duplicate_payment-0008,"Hello support, our customer was billed repeatedly for one purchase associated with pay-57419becf1a5. Please investigate the duplicate billing.",duplicate_payment,support_email
+followup_request-provider_timeout-0008,Following up on pay-5752a2cea49c: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+support_email-insufficient_funds-0010,"Hello support, transaction pay-57767f98b2bc was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+reconciliation_note-duplicate_payment-0006,Review pay-578dd9fddda9: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+merchant_dashboard-duplicate_payment-0012,Merchant alert for pay-57c2f80c2280: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+followup_request-refund-0015,"Following up on pay-585c0c7071a0: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+incident_update-authorization_failure-0012,Incident update pay-588f921c3e6c: payment credentials failed the authorization check.,authorization_failure,incident_update
+followup_request-unknown-0006,Following up on pay-58a599b5250f: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+operator_ticket-duplicate_payment-0013,Ticket pay-58c00b7c9e89 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+followup_request-duplicate_payment-0015,Following up on pay-58c842b2e450: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+operator_ticket-refund-0005,Ticket pay-58f4651a9a5b / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+followup_request-duplicate_payment-0013,Following up on pay-5905d272fcf8: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+incident_update-refund-0001,"Incident update pay-591a6a96a24a: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+merchant_dashboard-insufficient_funds-0014,Merchant alert for pay-59d52cb8d050: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+call_transcript-network_error-0003,Agent note on pay-59ee596134f5: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+operator_ticket-duplicate_payment-0011,Ticket pay-5a4888dec7ac / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+merchant_dashboard-insufficient_funds-0010,Merchant alert for pay-5a59a46041c5: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+reconciliation_note-duplicate_payment-0009,Review pay-5a982483a661: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+support_email-provider_timeout-0008,"Hello support, regarding pay-5ab4ab978ff6, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+mobile_notification-provider_timeout-0011,Payment pay-5adf8785919d: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+followup_request-authorization_failure-0011,Following up on pay-5b1cd1a9a7fc: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+checkout_notice-unknown-0002,"Checkout pay-5b2341ee2950: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+call_transcript-provider_timeout-0012,"Agent note on pay-5b897dc0881b: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+followup_request-refund-0001,"Following up on pay-5bc107452660: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+merchant_dashboard-network_error-0014,Merchant alert for pay-5be366da2fe7: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+reconciliation_note-duplicate_payment-0004,Review pay-5c07bf9af3a2: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+reconciliation_note-refund-0006,Review pay-5cc0204ac8ea: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+reconciliation_note-refund-0013,Review pay-5cea039749e7: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+mobile_notification-unknown-0014,Payment pay-5cf8a23a56c9: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+support_email-network_error-0006,"Hello support, we cannot establish a transport connection to the payment service for pay-5d128375a9a0; the TLS handshake failed.",network_error,support_email
+call_transcript-authorization_failure-0008,Agent note on pay-5e10424f27d8: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+support_email-refund-0011,"Hello support, please update me on the refund processing for pay-5e33bae80f86. The original purchase is not the issue I am asking about.",refund,support_email
+followup_request-authorization_failure-0009,Following up on pay-5f179e41fe0a: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+followup_request-unknown-0003,Following up on pay-5f6e66154b72: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+merchant_dashboard-duplicate_payment-0011,Merchant alert for pay-5fc41863ca2c: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+incident_update-provider_timeout-0015,Incident update pay-6050755e9b46: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+reconciliation_note-network_error-0007,"Review pay-607b25d7d12b: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+operator_ticket-insufficient_funds-0002,Ticket pay-60937657790f / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+customer_chat-unknown-0012,I cannot tell what happened to pay-6155bb23cfae. The screen is confusing and I have no error message.,unknown,customer_chat
+merchant_dashboard-authorization_failure-0015,Merchant alert for pay-619db4b1941a: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+mobile_notification-provider_timeout-0006,Payment pay-61a89e08f2e4: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+operator_ticket-unknown-0005,Ticket pay-61f04bd144ca / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+operator_ticket-unknown-0014,Ticket pay-61f70e5a0d72 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+incident_update-authorization_failure-0003,Incident update pay-61f97054fb59: payment credentials failed the authorization check.,authorization_failure,incident_update
+mobile_notification-authorization_failure-0015,Payment pay-62056883dae1: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+support_email-refund-0008,"Hello support, please update me on the refund processing for pay-620fe3bbef54. The original purchase is not the issue I am asking about.",refund,support_email
+call_transcript-duplicate_payment-0011,"Agent note on pay-62103415bf05: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+call_transcript-provider_timeout-0004,"Agent note on pay-62e81c7b611c: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+incident_update-unknown-0003,Incident update pay-6389e0213c38: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+incident_update-authorization_failure-0007,Incident update pay-64678580b2a0: payment credentials failed the authorization check.,authorization_failure,incident_update
+mobile_notification-insufficient_funds-0010,Payment pay-64aa38058cf8: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+mobile_notification-provider_timeout-0012,Payment pay-6541d1ea1e5c: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+incident_update-authorization_failure-0010,Incident update pay-655408d19b6c: payment credentials failed the authorization check.,authorization_failure,incident_update
+support_email-network_error-0010,"Hello support, we cannot establish a transport connection to the payment service for pay-6554a28625b9; the TLS handshake failed.",network_error,support_email
+operator_ticket-insufficient_funds-0014,Ticket pay-6566ff995b2d / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-network_error-0008,Following up on pay-65c5ec4cbb5f: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+followup_request-network_error-0001,Following up on pay-66357ddf3940: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+merchant_dashboard-provider_timeout-0003,Merchant alert for pay-6662619eabc0: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+customer_chat-duplicate_payment-0009,I bought one item using pay-666c8249900e and now see two charges for that single order.,duplicate_payment,customer_chat
+followup_request-refund-0011,"Following up on pay-667b31dc1b6b: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+mobile_notification-refund-0001,Payment pay-673c1a5cf042: refund pending. Please check where the refund has reached.,refund,mobile_notification
+customer_chat-insufficient_funds-0001,"I tried paying with pay-674dbe1abcca, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+checkout_notice-unknown-0010,"Checkout pay-6760a4096983: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+merchant_dashboard-provider_timeout-0015,Merchant alert for pay-6767b6a219ee: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+reconciliation_note-network_error-0004,"Review pay-676a00bfce78: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+checkout_notice-unknown-0012,"Checkout pay-6775af02457f: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+reconciliation_note-insufficient_funds-0006,"Review pay-67f8250cc474: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+incident_update-provider_timeout-0012,Incident update pay-68002f791dd8: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+customer_chat-network_error-0011,"When I send pay-68bff96f3834, I get a connection-refused error from the payment host.",network_error,customer_chat
+call_transcript-insufficient_funds-0013,Agent note on pay-68f93c7bbe72: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+reconciliation_note-unknown-0003,Review pay-692149a26860: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+incident_update-refund-0014,"Incident update pay-692b16f23f81: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+customer_chat-authorization_failure-0008,My payment pay-69586688fdb4 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+checkout_notice-refund-0015,Checkout pay-699a94624b73: customer requests a refund of this completed purchase.,refund,checkout_notice
+call_transcript-authorization_failure-0009,Agent note on pay-69d622414ebd: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+customer_chat-unknown-0008,I cannot tell what happened to pay-6a0f556e3f98. The screen is confusing and I have no error message.,unknown,customer_chat
+mobile_notification-duplicate_payment-0002,Payment pay-6a47c0c367c9: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+mobile_notification-unknown-0011,Payment pay-6a8073b751d3: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+incident_update-provider_timeout-0001,Incident update pay-6abb5d776c37: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+support_email-unknown-0015,"Hello support, please investigate pay-6b39ebb45b7d. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+followup_request-refund-0010,"Following up on pay-6b3a73bd76cc: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+incident_update-refund-0012,"Incident update pay-6b436e5e6d55: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+operator_ticket-network_error-0010,Ticket pay-6bb40b375e0b / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+mobile_notification-refund-0014,Payment pay-6c7987fd15e8: refund pending. Please check where the refund has reached.,refund,mobile_notification
+reconciliation_note-duplicate_payment-0015,Review pay-6c90c1fcdc89: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+customer_chat-unknown-0015,I cannot tell what happened to pay-6cf6afdf737e. The screen is confusing and I have no error message.,unknown,customer_chat
+merchant_dashboard-refund-0010,Merchant alert for pay-6cf7985ea190: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+support_email-unknown-0010,"Hello support, please investigate pay-6d6ab12b2fcf. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+incident_update-insufficient_funds-0002,Incident update pay-6dad2e4978f7: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+support_email-provider_timeout-0009,"Hello support, regarding pay-6dcd639470bf, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+call_transcript-unknown-0015,Agent note on pay-6dcfef1c0bed: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+checkout_notice-unknown-0006,"Checkout pay-6de1d36c2928: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+reconciliation_note-refund-0007,Review pay-6e0fa3c2fec1: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+mobile_notification-insufficient_funds-0004,Payment pay-6e27968cee7c: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+checkout_notice-authorization_failure-0005,Checkout pay-6eac28ef3ba9: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+merchant_dashboard-refund-0009,Merchant alert for pay-6ec558cee238: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+customer_chat-authorization_failure-0003,My payment pay-6ece9b1aeb41 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+mobile_notification-network_error-0008,Payment pay-6efb9683872b: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+merchant_dashboard-authorization_failure-0013,Merchant alert for pay-70192dba8297: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+customer_chat-unknown-0005,I cannot tell what happened to pay-703c4448a450. The screen is confusing and I have no error message.,unknown,customer_chat
+operator_ticket-authorization_failure-0010,Ticket pay-71513521ff30 / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+reconciliation_note-provider_timeout-0008,Review pay-716a6a8d674b: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+customer_chat-duplicate_payment-0013,I bought one item using pay-717c6b759cfb and now see two charges for that single order.,duplicate_payment,customer_chat
+mobile_notification-unknown-0013,Payment pay-71a431b2bcb8: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+followup_request-network_error-0010,Following up on pay-71bf9d0a5009: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+call_transcript-unknown-0005,Agent note on pay-71ce0d16a7bb: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+call_transcript-provider_timeout-0003,"Agent note on pay-71e90823f82d: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+call_transcript-provider_timeout-0001,"Agent note on pay-7288c5f64b8f: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+followup_request-authorization_failure-0006,Following up on pay-72c170376ace: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+reconciliation_note-provider_timeout-0006,Review pay-72df145ac7ae: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+mobile_notification-authorization_failure-0006,Payment pay-732f1128b9b8: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+incident_update-duplicate_payment-0014,Incident update pay-7356cead202b: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+checkout_notice-duplicate_payment-0006,Checkout pay-73b2c2edcc7f: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+merchant_dashboard-unknown-0015,"Merchant alert for pay-73c9f5392c51: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+support_email-provider_timeout-0012,"Hello support, regarding pay-73e122bc6c32, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+call_transcript-authorization_failure-0011,Agent note on pay-741463110867: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+support_email-insufficient_funds-0005,"Hello support, transaction pay-74249b7563c8 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+mobile_notification-unknown-0015,Payment pay-74936764e031: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+merchant_dashboard-insufficient_funds-0009,Merchant alert for pay-7499e66e6d1a: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+checkout_notice-provider_timeout-0012,Checkout pay-74a85af5503e: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+mobile_notification-unknown-0010,Payment pay-74e6637e5133: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+checkout_notice-network_error-0013,Checkout pay-751eef17f70f: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+support_email-authorization_failure-0012,"Hello support, the credentials used for pay-752fe1ea16c3 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+incident_update-duplicate_payment-0015,Incident update pay-758d18664f4f: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+checkout_notice-authorization_failure-0003,Checkout pay-75a76516d3a5: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+operator_ticket-unknown-0001,Ticket pay-75c2a5d4f24c / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+support_email-provider_timeout-0005,"Hello support, regarding pay-762b24b16e09, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+mobile_notification-network_error-0002,Payment pay-7642359dd2ca: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+customer_chat-refund-0004,I would like the money from purchase pay-76558093ef5a returned. Can you start a refund support enquiry?,refund,customer_chat
+customer_chat-authorization_failure-0007,My payment pay-765b28495b28 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+reconciliation_note-authorization_failure-0006,Review pay-765d9c52b91d: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+checkout_notice-duplicate_payment-0007,Checkout pay-76649cc85712: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+mobile_notification-refund-0004,Payment pay-77528d03779e: refund pending. Please check where the refund has reached.,refund,mobile_notification
+call_transcript-network_error-0002,Agent note on pay-779e17bd4e6b: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+incident_update-unknown-0012,Incident update pay-77c347cbe6f8: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+merchant_dashboard-authorization_failure-0009,Merchant alert for pay-77dbfee26d33: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+followup_request-refund-0009,"Following up on pay-77e3fb83e98e: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+call_transcript-unknown-0006,Agent note on pay-7827dbe5a11a: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+merchant_dashboard-authorization_failure-0002,Merchant alert for pay-7839e5159f0e: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+support_email-authorization_failure-0009,"Hello support, the credentials used for pay-788ee7fe51ea were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+operator_ticket-authorization_failure-0004,Ticket pay-78d6190cbf42 / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+checkout_notice-network_error-0005,Checkout pay-793d96033f37: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+mobile_notification-unknown-0009,Payment pay-79580c342218: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+mobile_notification-insufficient_funds-0015,Payment pay-797bc57fef78: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+customer_chat-authorization_failure-0015,My payment pay-7a6d10fb3f77 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+checkout_notice-unknown-0013,"Checkout pay-7a701aeca3f9: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+checkout_notice-provider_timeout-0009,Checkout pay-7aa6de02dad8: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+operator_ticket-unknown-0003,Ticket pay-7ab867553832 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+checkout_notice-insufficient_funds-0001,Checkout pay-7b22b292b961: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+merchant_dashboard-provider_timeout-0002,Merchant alert for pay-7b8f36070030: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+customer_chat-authorization_failure-0004,My payment pay-7bb084892d9e was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+mobile_notification-network_error-0011,Payment pay-7bf1c1a5fb35: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+merchant_dashboard-refund-0011,Merchant alert for pay-7bf74471d3cf: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+merchant_dashboard-refund-0003,Merchant alert for pay-7c479833503d: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+checkout_notice-insufficient_funds-0012,Checkout pay-7c70631f3d93: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+call_transcript-authorization_failure-0003,Agent note on pay-7c7401d30c1d: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+mobile_notification-duplicate_payment-0014,Payment pay-7c7f2a623592: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+operator_ticket-insufficient_funds-0006,Ticket pay-7c9955bde3d1 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+operator_ticket-provider_timeout-0005,Ticket pay-7d0c5601de0a / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+reconciliation_note-refund-0009,Review pay-7d1d52befed4: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+merchant_dashboard-unknown-0008,"Merchant alert for pay-7d37aea22bda: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+customer_chat-network_error-0012,"When I send pay-7ded1384fbcf, I get a connection-refused error from the payment host.",network_error,customer_chat
+checkout_notice-refund-0006,Checkout pay-7e06869684cf: customer requests a refund of this completed purchase.,refund,checkout_notice
+incident_update-insufficient_funds-0001,Incident update pay-7ece6703d581: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+support_email-refund-0003,"Hello support, please update me on the refund processing for pay-7f12f8f1941e. The original purchase is not the issue I am asking about.",refund,support_email
+mobile_notification-authorization_failure-0005,Payment pay-7f22ff55b48e: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+merchant_dashboard-insufficient_funds-0001,Merchant alert for pay-7f3a97bdd9aa: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+checkout_notice-refund-0008,Checkout pay-7f6d59f21eaa: customer requests a refund of this completed purchase.,refund,checkout_notice
+merchant_dashboard-unknown-0007,"Merchant alert for pay-7f824f270cf9: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+merchant_dashboard-network_error-0006,Merchant alert for pay-80027f28f922: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+customer_chat-authorization_failure-0014,My payment pay-807e2823c07d was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+followup_request-unknown-0013,Following up on pay-808c9710afd5: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+operator_ticket-refund-0012,Ticket pay-8092240ec1ae / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+customer_chat-authorization_failure-0011,My payment pay-80b3c16a9927 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+checkout_notice-insufficient_funds-0006,Checkout pay-80f177244f05: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+checkout_notice-insufficient_funds-0010,Checkout pay-819cea7857e6: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+call_transcript-refund-0013,Agent note on pay-81c62d8776b1: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+merchant_dashboard-authorization_failure-0001,Merchant alert for pay-81f2f7009508: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+incident_update-authorization_failure-0008,Incident update pay-81f4b3fd182b: payment credentials failed the authorization check.,authorization_failure,incident_update
+merchant_dashboard-unknown-0005,"Merchant alert for pay-82047c5d6e29: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+reconciliation_note-authorization_failure-0010,Review pay-827765814acb: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+checkout_notice-provider_timeout-0013,Checkout pay-82d8a759aa1e: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+call_transcript-provider_timeout-0010,"Agent note on pay-82fe3ffc9039: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+support_email-duplicate_payment-0014,"Hello support, our customer was billed repeatedly for one purchase associated with pay-8320104ae61a. Please investigate the duplicate billing.",duplicate_payment,support_email
+reconciliation_note-insufficient_funds-0003,"Review pay-835de9fbc412: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+merchant_dashboard-insufficient_funds-0015,Merchant alert for pay-838a8dea2349: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+merchant_dashboard-refund-0013,Merchant alert for pay-83f9f5afe163: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+operator_ticket-unknown-0008,Ticket pay-843b56a0e74f / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+call_transcript-authorization_failure-0013,Agent note on pay-844fcf65af9b: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+mobile_notification-duplicate_payment-0005,Payment pay-8477f9c5eadf: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+call_transcript-authorization_failure-0010,Agent note on pay-84ac50b39f2d: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+customer_chat-refund-0009,I would like the money from purchase pay-84ace12419d6 returned. Can you start a refund support enquiry?,refund,customer_chat
+merchant_dashboard-duplicate_payment-0004,Merchant alert for pay-84d7fb6d0d48: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+operator_ticket-network_error-0003,Ticket pay-850d5c25f3f2 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+customer_chat-unknown-0013,I cannot tell what happened to pay-854b91737307. The screen is confusing and I have no error message.,unknown,customer_chat
+customer_chat-refund-0007,I would like the money from purchase pay-85517fdcf5b4 returned. Can you start a refund support enquiry?,refund,customer_chat
+merchant_dashboard-duplicate_payment-0014,Merchant alert for pay-8582c3e2aae2: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+customer_chat-insufficient_funds-0012,"I tried paying with pay-85924cfc4893, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+followup_request-unknown-0012,Following up on pay-863f910d755f: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+call_transcript-refund-0002,Agent note on pay-8801ce3dbe13: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+merchant_dashboard-unknown-0012,"Merchant alert for pay-884abaf480de: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+checkout_notice-duplicate_payment-0011,Checkout pay-88d1659da77d: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+followup_request-unknown-0004,Following up on pay-88eedf9597d9: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+customer_chat-network_error-0015,"When I send pay-8935362faf03, I get a connection-refused error from the payment host.",network_error,customer_chat
+mobile_notification-insufficient_funds-0007,Payment pay-89608fad1a23: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+incident_update-refund-0010,"Incident update pay-896753dbc1e5: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+checkout_notice-unknown-0015,"Checkout pay-89725682396c: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+followup_request-authorization_failure-0008,Following up on pay-89a7eb6df9b0: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+operator_ticket-refund-0006,Ticket pay-89bfa23d246d / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+incident_update-refund-0013,"Incident update pay-89e48be39fd5: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+incident_update-unknown-0013,Incident update pay-89e4b8abed0b: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+support_email-insufficient_funds-0015,"Hello support, transaction pay-8a6164c182f4 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+merchant_dashboard-network_error-0001,Merchant alert for pay-8a68a1ff9953: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+support_email-unknown-0012,"Hello support, please investigate pay-8adeed07fbe6. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+merchant_dashboard-refund-0001,Merchant alert for pay-8b5bbf91854e: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+operator_ticket-unknown-0002,Ticket pay-8cb13af5ca7c / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+operator_ticket-unknown-0004,Ticket pay-8cd11bf0179e / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+checkout_notice-unknown-0011,"Checkout pay-8d0408951959: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+operator_ticket-network_error-0011,Ticket pay-8da2e6796822 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+incident_update-network_error-0005,Incident update pay-8e0e020f2426: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+reconciliation_note-refund-0011,Review pay-8eddde10c9d1: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+support_email-insufficient_funds-0004,"Hello support, transaction pay-8f825f1ce79a was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+call_transcript-provider_timeout-0005,"Agent note on pay-8f9dad6a7519: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+operator_ticket-network_error-0013,Ticket pay-90222a9aa515 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+incident_update-refund-0006,"Incident update pay-902b7da47c91: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+customer_chat-network_error-0009,"When I send pay-9041703f146e, I get a connection-refused error from the payment host.",network_error,customer_chat
+checkout_notice-network_error-0014,Checkout pay-90d99e031aa7: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+followup_request-insufficient_funds-0015,Following up on pay-90e4a867b4ab: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+mobile_notification-provider_timeout-0008,Payment pay-90e661312674: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+support_email-refund-0014,"Hello support, please update me on the refund processing for pay-91386bddce51. The original purchase is not the issue I am asking about.",refund,support_email
+incident_update-authorization_failure-0011,Incident update pay-9152717cf149: payment credentials failed the authorization check.,authorization_failure,incident_update
+reconciliation_note-duplicate_payment-0005,Review pay-917678f692ac: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+call_transcript-unknown-0007,Agent note on pay-91fcf50e6789: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+call_transcript-unknown-0013,Agent note on pay-921116227521: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+reconciliation_note-unknown-0014,Review pay-9281b30d557c: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+support_email-authorization_failure-0001,"Hello support, the credentials used for pay-9281bfb57cbb were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+checkout_notice-insufficient_funds-0003,Checkout pay-92852b1643ae: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+followup_request-refund-0008,"Following up on pay-9318aec7e103: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+operator_ticket-provider_timeout-0006,Ticket pay-931dfbb36842 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+incident_update-authorization_failure-0013,Incident update pay-934942061710: payment credentials failed the authorization check.,authorization_failure,incident_update
+merchant_dashboard-provider_timeout-0009,Merchant alert for pay-93659d6263f1: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+support_email-unknown-0006,"Hello support, please investigate pay-936ecb65b764. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+followup_request-refund-0003,"Following up on pay-93be0a0843c5: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+checkout_notice-insufficient_funds-0013,Checkout pay-93c45ccbeb28: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+followup_request-network_error-0011,Following up on pay-947567054344: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+checkout_notice-duplicate_payment-0003,Checkout pay-94996c09921e: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+operator_ticket-authorization_failure-0013,Ticket pay-949e4c89f37c / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+call_transcript-duplicate_payment-0007,"Agent note on pay-94f6c624c052: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+checkout_notice-provider_timeout-0010,Checkout pay-954abc2dec56: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+customer_chat-refund-0012,I would like the money from purchase pay-95518a404359 returned. Can you start a refund support enquiry?,refund,customer_chat
+customer_chat-unknown-0011,I cannot tell what happened to pay-956c140b7459. The screen is confusing and I have no error message.,unknown,customer_chat
+checkout_notice-insufficient_funds-0011,Checkout pay-95bcc881d1e7: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+customer_chat-unknown-0014,I cannot tell what happened to pay-95f3be748b05. The screen is confusing and I have no error message.,unknown,customer_chat
+reconciliation_note-authorization_failure-0002,Review pay-96665cae46cf: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+followup_request-network_error-0004,Following up on pay-96d15b4c5abe: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+customer_chat-authorization_failure-0010,My payment pay-96f0ab43e3fe was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+operator_ticket-insufficient_funds-0009,Ticket pay-96f7e908d724 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-authorization_failure-0003,Following up on pay-974ad293588c: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+incident_update-network_error-0007,Incident update pay-98f5aae4cd8d: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+support_email-provider_timeout-0013,"Hello support, regarding pay-9911f092a74e, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+merchant_dashboard-network_error-0015,Merchant alert for pay-99823603d51a: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+incident_update-network_error-0010,Incident update pay-99ad4dbd6a2b: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+checkout_notice-network_error-0002,Checkout pay-99e67e291b0d: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+reconciliation_note-network_error-0010,"Review pay-9a1f02110fec: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+checkout_notice-refund-0012,Checkout pay-9a3757919e59: customer requests a refund of this completed purchase.,refund,checkout_notice
+incident_update-insufficient_funds-0012,Incident update pay-9a6eb1988308: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+customer_chat-duplicate_payment-0002,I bought one item using pay-9a8ba1e136ec and now see two charges for that single order.,duplicate_payment,customer_chat
+reconciliation_note-unknown-0015,Review pay-9b38eeefb5f2: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+merchant_dashboard-unknown-0001,"Merchant alert for pay-9b6e3c38ec8a: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+checkout_notice-refund-0004,Checkout pay-9b9cdcea1950: customer requests a refund of this completed purchase.,refund,checkout_notice
+mobile_notification-unknown-0004,Payment pay-9c591dfd5ce4: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+operator_ticket-refund-0010,Ticket pay-9c7461b78eef / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+checkout_notice-provider_timeout-0004,Checkout pay-9c770c80ee62: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+operator_ticket-insufficient_funds-0007,Ticket pay-9c830dd79b54 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+checkout_notice-network_error-0012,Checkout pay-9c84abe7b834: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+followup_request-authorization_failure-0014,Following up on pay-9caf322961ab: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+checkout_notice-insufficient_funds-0007,Checkout pay-9d12e314878f: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+reconciliation_note-duplicate_payment-0013,Review pay-9da512d82de8: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+incident_update-unknown-0007,Incident update pay-9e34339e4dc2: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+followup_request-insufficient_funds-0009,Following up on pay-9e8f1046ad5f: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+incident_update-network_error-0008,Incident update pay-9fd3e1ff220d: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+followup_request-duplicate_payment-0014,Following up on pay-a0200bb96d63: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+customer_chat-insufficient_funds-0004,"I tried paying with pay-a05ed31799ce, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+checkout_notice-unknown-0005,"Checkout pay-a0b033598b84: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+call_transcript-refund-0015,Agent note on pay-a0f48523d367: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+call_transcript-network_error-0007,Agent note on pay-a0ff6f622bb9: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+incident_update-authorization_failure-0005,Incident update pay-a129054c2bff: payment credentials failed the authorization check.,authorization_failure,incident_update
+checkout_notice-refund-0007,Checkout pay-a14f3b1c0a5e: customer requests a refund of this completed purchase.,refund,checkout_notice
+mobile_notification-network_error-0003,Payment pay-a152db566fc5: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+operator_ticket-duplicate_payment-0002,Ticket pay-a167de480df2 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+followup_request-authorization_failure-0001,Following up on pay-a1fd1b237840: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+support_email-network_error-0012,"Hello support, we cannot establish a transport connection to the payment service for pay-a2130a6ab0e7; the TLS handshake failed.",network_error,support_email
+incident_update-provider_timeout-0004,Incident update pay-a2374d910dd9: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+mobile_notification-insufficient_funds-0001,Payment pay-a248c026d1b4: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+mobile_notification-authorization_failure-0013,Payment pay-a255cf3b0a1f: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+support_email-network_error-0011,"Hello support, we cannot establish a transport connection to the payment service for pay-a2c3e5423253; the TLS handshake failed.",network_error,support_email
+operator_ticket-network_error-0007,Ticket pay-a2d3a5448e4c / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+merchant_dashboard-network_error-0009,Merchant alert for pay-a2e83e8aca47: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+reconciliation_note-provider_timeout-0015,Review pay-a331a763297c: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+support_email-refund-0007,"Hello support, please update me on the refund processing for pay-a389d1646891. The original purchase is not the issue I am asking about.",refund,support_email
+checkout_notice-provider_timeout-0011,Checkout pay-a3bb88cf4be0: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+call_transcript-authorization_failure-0001,Agent note on pay-a44394871fc4: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+operator_ticket-authorization_failure-0011,Ticket pay-a4624153d1ca / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+incident_update-insufficient_funds-0008,Incident update pay-a468633879dc: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+checkout_notice-authorization_failure-0014,Checkout pay-a46fd4ca98b8: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+operator_ticket-provider_timeout-0014,Ticket pay-a4701a083402 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+customer_chat-network_error-0013,"When I send pay-a48fc58ffaa9, I get a connection-refused error from the payment host.",network_error,customer_chat
+checkout_notice-network_error-0010,Checkout pay-a4c883343434: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+followup_request-unknown-0009,Following up on pay-a525ef8a5784: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+reconciliation_note-unknown-0011,Review pay-a564ce62b880: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+checkout_notice-network_error-0008,Checkout pay-a56eff0b4785: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+customer_chat-insufficient_funds-0008,"I tried paying with pay-a57a62923182, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+call_transcript-duplicate_payment-0005,"Agent note on pay-a596e261e014: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+checkout_notice-authorization_failure-0011,Checkout pay-a59bb9326500: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+reconciliation_note-unknown-0010,Review pay-a5a2311d9abb: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+checkout_notice-insufficient_funds-0009,Checkout pay-a5bb0467629e: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+operator_ticket-unknown-0013,Ticket pay-a5bef6425139 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+mobile_notification-insufficient_funds-0009,Payment pay-a5ebf6ed9545: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+customer_chat-provider_timeout-0005,Can you help with pay-a60fbeaabbfb? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+reconciliation_note-network_error-0008,"Review pay-a627931c1e85: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+mobile_notification-network_error-0006,Payment pay-a64a7008b4b4: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+mobile_notification-duplicate_payment-0004,Payment pay-a68f4527acbd: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+operator_ticket-insufficient_funds-0013,Ticket pay-a6af220991e0 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-unknown-0005,Following up on pay-a73ae8ffbdba: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+call_transcript-insufficient_funds-0008,Agent note on pay-a757ee4c4508: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+reconciliation_note-provider_timeout-0009,Review pay-a758186733d6: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+operator_ticket-duplicate_payment-0008,Ticket pay-a7686fcc9b38 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+checkout_notice-refund-0001,Checkout pay-a79fdccabe89: customer requests a refund of this completed purchase.,refund,checkout_notice
+support_email-network_error-0015,"Hello support, we cannot establish a transport connection to the payment service for pay-a7a0c5129b28; the TLS handshake failed.",network_error,support_email
+operator_ticket-refund-0002,Ticket pay-a7b6f02df54e / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+support_email-insufficient_funds-0007,"Hello support, transaction pay-a855633e1e34 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+followup_request-duplicate_payment-0012,Following up on pay-a855abf02955: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+mobile_notification-provider_timeout-0005,Payment pay-a8aaa3c073c8: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+reconciliation_note-unknown-0001,Review pay-a957273e57dc: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+customer_chat-network_error-0002,"When I send pay-a9673b0e19c2, I get a connection-refused error from the payment host.",network_error,customer_chat
+operator_ticket-insufficient_funds-0004,Ticket pay-a9f3b95b4523 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+reconciliation_note-insufficient_funds-0010,"Review pay-a9fdcfae3d81: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+mobile_notification-network_error-0013,Payment pay-aa25c1dd6e0e: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+operator_ticket-provider_timeout-0012,Ticket pay-aa724b40490c / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+merchant_dashboard-network_error-0002,Merchant alert for pay-aa72ae616e44: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+reconciliation_note-provider_timeout-0004,Review pay-aa97f0eb0149: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+mobile_notification-duplicate_payment-0007,Payment pay-aabff3a86bac: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+incident_update-authorization_failure-0006,Incident update pay-aad2e6a7f5d8: payment credentials failed the authorization check.,authorization_failure,incident_update
+checkout_notice-unknown-0007,"Checkout pay-aaf418835e4f: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+mobile_notification-insufficient_funds-0011,Payment pay-ab5ed9411d63: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+merchant_dashboard-authorization_failure-0008,Merchant alert for pay-ab7c424a8ff5: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+call_transcript-refund-0005,Agent note on pay-ab8129ea4344: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+customer_chat-duplicate_payment-0010,I bought one item using pay-abb8b1f71753 and now see two charges for that single order.,duplicate_payment,customer_chat
+customer_chat-unknown-0006,I cannot tell what happened to pay-abe70ac44f2f. The screen is confusing and I have no error message.,unknown,customer_chat
+followup_request-refund-0005,"Following up on pay-abf6c75df178: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+mobile_notification-authorization_failure-0002,Payment pay-ac0acf8e2cf0: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+checkout_notice-refund-0009,Checkout pay-ac3439562b70: customer requests a refund of this completed purchase.,refund,checkout_notice
+call_transcript-provider_timeout-0008,"Agent note on pay-ac430f5bd05e: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+operator_ticket-network_error-0012,Ticket pay-ac65b09f5af5 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+reconciliation_note-duplicate_payment-0010,Review pay-ac988318bb10: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+merchant_dashboard-insufficient_funds-0008,Merchant alert for pay-acf422eaef49: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+checkout_notice-authorization_failure-0012,Checkout pay-ad2aa3bc2c02: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+followup_request-duplicate_payment-0010,Following up on pay-ad50844a0bb2: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+mobile_notification-duplicate_payment-0011,Payment pay-adaf2a276991: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+support_email-duplicate_payment-0012,"Hello support, our customer was billed repeatedly for one purchase associated with pay-ae45ac86535d. Please investigate the duplicate billing.",duplicate_payment,support_email
+reconciliation_note-network_error-0006,"Review pay-ae586c87dc49: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+checkout_notice-insufficient_funds-0005,Checkout pay-ae5b5e6cff06: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+operator_ticket-duplicate_payment-0015,Ticket pay-aed09dd852c9 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+call_transcript-insufficient_funds-0012,Agent note on pay-aee7cb46c84c: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+support_email-unknown-0007,"Hello support, please investigate pay-af05ed6990af. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+reconciliation_note-authorization_failure-0012,Review pay-af25c9364fd3: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+merchant_dashboard-network_error-0013,Merchant alert for pay-af5cfbd90329: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+call_transcript-unknown-0012,Agent note on pay-afae3593cea2: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+call_transcript-insufficient_funds-0011,Agent note on pay-afdd88b8ff02: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+support_email-authorization_failure-0014,"Hello support, the credentials used for pay-afe7459d0cf2 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+merchant_dashboard-duplicate_payment-0003,Merchant alert for pay-b02819a176e5: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+support_email-duplicate_payment-0015,"Hello support, our customer was billed repeatedly for one purchase associated with pay-b047bd162d54. Please investigate the duplicate billing.",duplicate_payment,support_email
+call_transcript-insufficient_funds-0002,Agent note on pay-b04e27000cf4: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+mobile_notification-network_error-0004,Payment pay-b06b19deb2e3: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+incident_update-network_error-0002,Incident update pay-b082aa92e790: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+incident_update-duplicate_payment-0001,Incident update pay-b09ee09b0a09: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+call_transcript-refund-0003,Agent note on pay-b0a461f56000: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+support_email-unknown-0008,"Hello support, please investigate pay-b0a8f8f20744. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+followup_request-network_error-0002,Following up on pay-b131517f021b: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+customer_chat-refund-0014,I would like the money from purchase pay-b15c9dddb77a returned. Can you start a refund support enquiry?,refund,customer_chat
+operator_ticket-provider_timeout-0015,Ticket pay-b189891fe28a / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+customer_chat-duplicate_payment-0011,I bought one item using pay-b1d5f89fb522 and now see two charges for that single order.,duplicate_payment,customer_chat
+operator_ticket-network_error-0014,Ticket pay-b2fc792eb3fe / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+operator_ticket-insufficient_funds-0008,Ticket pay-b355d4e99b51 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+call_transcript-refund-0007,Agent note on pay-b368ed1ff963: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+call_transcript-duplicate_payment-0012,"Agent note on pay-b3a9a0988d0b: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+incident_update-unknown-0010,Incident update pay-b50b823c57d8: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+reconciliation_note-refund-0001,Review pay-b5ac6ecaf69d: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+followup_request-insufficient_funds-0007,Following up on pay-b5ba139a57d9: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+reconciliation_note-authorization_failure-0001,Review pay-b5f519b12d85: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+mobile_notification-refund-0010,Payment pay-b5fe227c40aa: refund pending. Please check where the refund has reached.,refund,mobile_notification
+followup_request-network_error-0007,Following up on pay-b61b07cb066d: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+merchant_dashboard-network_error-0003,Merchant alert for pay-b6498127474a: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+incident_update-unknown-0004,Incident update pay-b794213577cc: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+call_transcript-duplicate_payment-0015,"Agent note on pay-b822d9066d49: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+customer_chat-network_error-0006,"When I send pay-b8278a7303dc, I get a connection-refused error from the payment host.",network_error,customer_chat
+followup_request-provider_timeout-0001,Following up on pay-b8480dfafae7: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+merchant_dashboard-duplicate_payment-0009,Merchant alert for pay-b98163982de1: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+reconciliation_note-duplicate_payment-0008,Review pay-b98dcdd295ee: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+checkout_notice-refund-0011,Checkout pay-b9c99a05267f: customer requests a refund of this completed purchase.,refund,checkout_notice
+checkout_notice-refund-0005,Checkout pay-ba137bedc8de: customer requests a refund of this completed purchase.,refund,checkout_notice
+customer_chat-duplicate_payment-0015,I bought one item using pay-ba2b8ecca214 and now see two charges for that single order.,duplicate_payment,customer_chat
+support_email-provider_timeout-0010,"Hello support, regarding pay-ba5fa30aee20, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+incident_update-unknown-0008,Incident update pay-ba6cc02a7518: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+merchant_dashboard-network_error-0010,Merchant alert for pay-ba77ccbfd102: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+mobile_notification-duplicate_payment-0013,Payment pay-ba972c4b2b96: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+mobile_notification-authorization_failure-0003,Payment pay-bae5d56851d0: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+operator_ticket-provider_timeout-0010,Ticket pay-bb1516563cc4 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+incident_update-provider_timeout-0009,Incident update pay-bb39327c114d: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+followup_request-provider_timeout-0006,Following up on pay-bb5c4db42b6f: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+mobile_notification-provider_timeout-0007,Payment pay-bb97201ccb95: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+incident_update-duplicate_payment-0003,Incident update pay-bb99fe69269c: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+support_email-network_error-0009,"Hello support, we cannot establish a transport connection to the payment service for pay-bbadeeded421; the TLS handshake failed.",network_error,support_email
+mobile_notification-duplicate_payment-0003,Payment pay-bc5893023de0: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+operator_ticket-duplicate_payment-0005,Ticket pay-bca30a23b0ae / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+merchant_dashboard-insufficient_funds-0011,Merchant alert for pay-bcded99b5aac: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+incident_update-unknown-0001,Incident update pay-bce9a281d039: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+operator_ticket-refund-0003,Ticket pay-bcea95ce2c5e / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+checkout_notice-provider_timeout-0006,Checkout pay-bd454dbf4e5f: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+followup_request-duplicate_payment-0011,Following up on pay-bd95306a4be4: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+mobile_notification-duplicate_payment-0001,Payment pay-bddded39b019: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+support_email-authorization_failure-0013,"Hello support, the credentials used for pay-bdde2706866f were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+reconciliation_note-network_error-0001,"Review pay-be117db8e238: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+support_email-duplicate_payment-0004,"Hello support, our customer was billed repeatedly for one purchase associated with pay-beb33e7205ad. Please investigate the duplicate billing.",duplicate_payment,support_email
+customer_chat-unknown-0004,I cannot tell what happened to pay-bef569118e99. The screen is confusing and I have no error message.,unknown,customer_chat
+call_transcript-duplicate_payment-0010,"Agent note on pay-bf2c54b41e2c: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+incident_update-provider_timeout-0002,Incident update pay-bf37cf3a8069: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+incident_update-unknown-0009,Incident update pay-bf38135d8b69: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+support_email-unknown-0005,"Hello support, please investigate pay-bf5681d5255d. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+incident_update-unknown-0002,Incident update pay-bf89996fd32d: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+checkout_notice-network_error-0015,Checkout pay-bf966231ed6c: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+customer_chat-unknown-0002,I cannot tell what happened to pay-bfd8bb46ac84. The screen is confusing and I have no error message.,unknown,customer_chat
+merchant_dashboard-provider_timeout-0007,Merchant alert for pay-c07601cddcc3: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+followup_request-provider_timeout-0009,Following up on pay-c077f00ee698: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+operator_ticket-refund-0008,Ticket pay-c090f0853fde / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+merchant_dashboard-authorization_failure-0003,Merchant alert for pay-c0dba9ecd5ed: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+operator_ticket-insufficient_funds-0012,Ticket pay-c12502ee7661 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+reconciliation_note-authorization_failure-0011,Review pay-c17fd0c429b8: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+mobile_notification-refund-0007,Payment pay-c1a8b385faa6: refund pending. Please check where the refund has reached.,refund,mobile_notification
+customer_chat-authorization_failure-0009,My payment pay-c1e29f1b42f0 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+customer_chat-provider_timeout-0010,Can you help with pay-c208200f80ea? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+followup_request-network_error-0006,Following up on pay-c20942a28e6e: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+customer_chat-provider_timeout-0011,Can you help with pay-c276e0546d1d? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+customer_chat-network_error-0010,"When I send pay-c2c3ebe15d73, I get a connection-refused error from the payment host.",network_error,customer_chat
+checkout_notice-provider_timeout-0001,Checkout pay-c3027d7544c2: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+mobile_notification-insufficient_funds-0005,Payment pay-c31ad28bd680: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+customer_chat-authorization_failure-0012,My payment pay-c3da1e371ad4 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+customer_chat-insufficient_funds-0009,"I tried paying with pay-c3dc55407893, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+checkout_notice-refund-0002,Checkout pay-c3e24db906c4: customer requests a refund of this completed purchase.,refund,checkout_notice
+customer_chat-insufficient_funds-0010,"I tried paying with pay-c402b6289faf, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+customer_chat-provider_timeout-0015,Can you help with pay-c4753df868dd? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+operator_ticket-refund-0004,Ticket pay-c49e3daef281 / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+mobile_notification-provider_timeout-0002,Payment pay-c4abe51c9ff8: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+reconciliation_note-duplicate_payment-0007,Review pay-c4b5c35a58fe: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+checkout_notice-authorization_failure-0010,Checkout pay-c4c294085678: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+operator_ticket-network_error-0006,Ticket pay-c4e40f3fae3e / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+checkout_notice-duplicate_payment-0012,Checkout pay-c53e6b0aadc5: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+incident_update-refund-0015,"Incident update pay-c5678b500e7d: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+customer_chat-provider_timeout-0003,Can you help with pay-c5c62db7e744? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+operator_ticket-refund-0011,Ticket pay-c5d2692217ff / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+mobile_notification-authorization_failure-0001,Payment pay-c600f2f374c8: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+merchant_dashboard-insufficient_funds-0006,Merchant alert for pay-c6589ba9e70d: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+followup_request-refund-0004,"Following up on pay-c66eba2647a1: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+mobile_notification-duplicate_payment-0008,Payment pay-c715aa3c81e2: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+followup_request-duplicate_payment-0009,Following up on pay-c74f75717b96: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+merchant_dashboard-insufficient_funds-0002,Merchant alert for pay-c7c9582a7249: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+reconciliation_note-network_error-0003,"Review pay-c817f33511ee: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+reconciliation_note-provider_timeout-0002,Review pay-c82218b74336: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+operator_ticket-unknown-0015,Ticket pay-c83048f4061f / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+mobile_notification-provider_timeout-0015,Payment pay-c83acaa3f616: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+reconciliation_note-provider_timeout-0005,Review pay-c88f696c9730: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+operator_ticket-duplicate_payment-0009,Ticket pay-c8d3b70851a3 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+mobile_notification-insufficient_funds-0003,Payment pay-c91be728849e: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+merchant_dashboard-network_error-0012,Merchant alert for pay-c928fd63bf07: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+reconciliation_note-insufficient_funds-0014,"Review pay-c96aefb7ae6c: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+checkout_notice-authorization_failure-0001,Checkout pay-c9d7bb6e8a51: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+support_email-insufficient_funds-0002,"Hello support, transaction pay-c9f2512e689b was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+merchant_dashboard-refund-0012,Merchant alert for pay-ca0de32bce86: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+mobile_notification-duplicate_payment-0006,Payment pay-cbcd7eeb8b13: charged twice for one purchase. Please investigate the extra charge.,duplicate_payment,mobile_notification
+call_transcript-unknown-0002,Agent note on pay-cbd2e0fc38e7: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+operator_ticket-refund-0007,Ticket pay-cbdd931c5d19 / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+call_transcript-network_error-0013,Agent note on pay-cc37c67a3969: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+incident_update-refund-0007,"Incident update pay-cc7bab295580: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+support_email-network_error-0014,"Hello support, we cannot establish a transport connection to the payment service for pay-ccc1800de971; the TLS handshake failed.",network_error,support_email
+support_email-insufficient_funds-0013,"Hello support, transaction pay-ccd305d2f42f was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+customer_chat-provider_timeout-0009,Can you help with pay-cd07c1ff9f3b? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+checkout_notice-insufficient_funds-0002,Checkout pay-cd55c5e988a0: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+operator_ticket-duplicate_payment-0007,Ticket pay-cd7c41b243a6 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+incident_update-provider_timeout-0005,Incident update pay-cddb086e9758: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+call_transcript-authorization_failure-0002,Agent note on pay-ceff8e1ca112: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+followup_request-unknown-0002,Following up on pay-cf405a5c9fb1: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+incident_update-network_error-0013,Incident update pay-cf55055e07ce: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+reconciliation_note-refund-0015,Review pay-cf5d75014bcd: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+call_transcript-refund-0011,Agent note on pay-cf93b80905ce: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+customer_chat-provider_timeout-0012,Can you help with pay-cfd90b0a8198? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+incident_update-insufficient_funds-0006,Incident update pay-d00b1c34357a: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+followup_request-refund-0014,"Following up on pay-d0276ee64786: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+support_email-insufficient_funds-0009,"Hello support, transaction pay-d06f81d8e831 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+support_email-duplicate_payment-0010,"Hello support, our customer was billed repeatedly for one purchase associated with pay-d0a34c40f981. Please investigate the duplicate billing.",duplicate_payment,support_email
+merchant_dashboard-unknown-0009,"Merchant alert for pay-d0cbd5aad09d: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+reconciliation_note-insufficient_funds-0008,"Review pay-d14f7ddcaba1: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+call_transcript-unknown-0001,Agent note on pay-d172560e1ac9: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+checkout_notice-authorization_failure-0013,Checkout pay-d1ace1058aeb: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+support_email-authorization_failure-0005,"Hello support, the credentials used for pay-d1b5f7af48c5 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+followup_request-network_error-0003,Following up on pay-d1f2dffc7e4e: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+customer_chat-network_error-0005,"When I send pay-d22b2acad53d, I get a connection-refused error from the payment host.",network_error,customer_chat
+reconciliation_note-duplicate_payment-0002,Review pay-d277bc4cfa91: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+customer_chat-duplicate_payment-0006,I bought one item using pay-d28bdfd7fe6f and now see two charges for that single order.,duplicate_payment,customer_chat
+followup_request-duplicate_payment-0005,Following up on pay-d3242b3b2dcd: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+followup_request-provider_timeout-0011,Following up on pay-d37e8425cbc8: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+customer_chat-duplicate_payment-0012,I bought one item using pay-d3a6da71669a and now see two charges for that single order.,duplicate_payment,customer_chat
+support_email-authorization_failure-0011,"Hello support, the credentials used for pay-d3e0dd3c7ed5 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+merchant_dashboard-duplicate_payment-0006,Merchant alert for pay-d4226298a0e5: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+checkout_notice-insufficient_funds-0008,Checkout pay-d435018dc677: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+support_email-authorization_failure-0006,"Hello support, the credentials used for pay-d4732e888600 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+support_email-unknown-0004,"Hello support, please investigate pay-d4e7cc061d85. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+operator_ticket-insufficient_funds-0001,Ticket pay-d4f2d2832f31 / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-duplicate_payment-0004,Following up on pay-d523c0e2880b: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+support_email-authorization_failure-0002,"Hello support, the credentials used for pay-d58a03da090d were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+merchant_dashboard-insufficient_funds-0007,Merchant alert for pay-d5deea2891ab: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+followup_request-unknown-0010,Following up on pay-d679544ae285: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+mobile_notification-network_error-0007,Payment pay-d67cddbe8f7e: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+reconciliation_note-authorization_failure-0014,Review pay-d6e7021f702f: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+support_email-insufficient_funds-0001,"Hello support, transaction pay-d6fd4325f27f was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+merchant_dashboard-unknown-0011,"Merchant alert for pay-d6ff6c16bc4c: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+support_email-insufficient_funds-0014,"Hello support, transaction pay-d7431fbc48a7 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+reconciliation_note-refund-0005,Review pay-d743eee26c6d: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+customer_chat-provider_timeout-0001,Can you help with pay-d790dd2c4bad? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+mobile_notification-network_error-0010,Payment pay-d7d71ddc265a: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+reconciliation_note-refund-0012,Review pay-d7e0c20c9b8c: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+incident_update-provider_timeout-0011,Incident update pay-d8ec106c6dd7: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+followup_request-network_error-0014,Following up on pay-d999db56d094: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+support_email-provider_timeout-0003,"Hello support, regarding pay-d9c159f83d0a, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+checkout_notice-duplicate_payment-0005,Checkout pay-d9d606bccd81: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+support_email-insufficient_funds-0011,"Hello support, transaction pay-d9e5c89fee30 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+mobile_notification-provider_timeout-0009,Payment pay-da3ef9657038: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+merchant_dashboard-duplicate_payment-0002,Merchant alert for pay-da6dccdfab9a: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+call_transcript-authorization_failure-0006,Agent note on pay-db663cc4da72: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+reconciliation_note-insufficient_funds-0015,"Review pay-db6a0049b4dc: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+checkout_notice-unknown-0014,"Checkout pay-db8c124797d6: something went wrong, but no reason or diagnostic details are shown.",unknown,checkout_notice
+mobile_notification-insufficient_funds-0008,Payment pay-db93910517d8: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+merchant_dashboard-insufficient_funds-0003,Merchant alert for pay-dbdfca8ab0e6: payer balance shortfall prevented the debit.,insufficient_funds,merchant_dashboard
+reconciliation_note-unknown-0006,Review pay-dc0d1dde81b4: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+mobile_notification-network_error-0001,Payment pay-dc282384f558: unable to open the network connection. The destination server refused the socket.,network_error,mobile_notification
+reconciliation_note-authorization_failure-0003,Review pay-dc4801517666: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+customer_chat-duplicate_payment-0001,I bought one item using pay-dc57eba46d9d and now see two charges for that single order.,duplicate_payment,customer_chat
+mobile_notification-insufficient_funds-0013,Payment pay-dc69ffb2c76a: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+followup_request-authorization_failure-0005,Following up on pay-dcb2c6687553: we still need to understand why the submitted identity was refused permission to pay.,authorization_failure,followup_request
+call_transcript-insufficient_funds-0005,Agent note on pay-dcc39fe5e509: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+operator_ticket-insufficient_funds-0010,Ticket pay-dcf26c114b7c / rejection reason: funds available are lower than the requested debit.,insufficient_funds,operator_ticket
+followup_request-provider_timeout-0012,Following up on pay-ddc936ff8fc5: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+incident_update-refund-0003,"Incident update pay-ddfe8a1dc919: the reported issue concerns a refund still being processed, and support requests its progress.",refund,incident_update
+followup_request-network_error-0009,Following up on pay-de03198c634f: the outstanding technical issue is failure to establish a socket with the destination service.,network_error,followup_request
+reconciliation_note-unknown-0002,Review pay-de39cbf8989a: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+incident_update-unknown-0015,Incident update pay-de7d3c49cd96: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+operator_ticket-provider_timeout-0013,Ticket pay-debe9b9f7822 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+merchant_dashboard-network_error-0004,Merchant alert for pay-dedfbe976ef9: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+call_transcript-refund-0014,Agent note on pay-df62a5ba94ef: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+reconciliation_note-authorization_failure-0009,Review pay-df6f010a2e96: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+support_email-network_error-0001,"Hello support, we cannot establish a transport connection to the payment service for pay-df9320acbc06; the TLS handshake failed.",network_error,support_email
+support_email-provider_timeout-0004,"Hello support, regarding pay-dfb858eca55f, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+incident_update-authorization_failure-0009,Incident update pay-dfc854c524f4: payment credentials failed the authorization check.,authorization_failure,incident_update
+mobile_notification-refund-0009,Payment pay-e00de3018f5b: refund pending. Please check where the refund has reached.,refund,mobile_notification
+mobile_notification-authorization_failure-0009,Payment pay-e06655412771: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+call_transcript-unknown-0009,Agent note on pay-e104cdafa35e: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+mobile_notification-insufficient_funds-0014,Payment pay-e19815d4b39b: not enough available funds. How much balance is needed?,insufficient_funds,mobile_notification
+customer_chat-provider_timeout-0004,Can you help with pay-e1f3d3e486a4? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+incident_update-network_error-0011,Incident update pay-e24113315664: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+operator_ticket-refund-0009,Ticket pay-e260f862927d / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+mobile_notification-unknown-0007,Payment pay-e29084e5f183: help needed. No explanatory code or specific symptom is available.,unknown,mobile_notification
+checkout_notice-provider_timeout-0005,Checkout pay-e50fb28ea6d2: the provider response deadline expired before confirmation arrived.,provider_timeout,checkout_notice
+call_transcript-duplicate_payment-0004,"Agent note on pay-e532a41e3068: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+merchant_dashboard-network_error-0007,Merchant alert for pay-e543f5092962: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+support_email-network_error-0013,"Hello support, we cannot establish a transport connection to the payment service for pay-e550d980086c; the TLS handshake failed.",network_error,support_email
+checkout_notice-authorization_failure-0006,Checkout pay-e558c54c202f: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+merchant_dashboard-refund-0004,Merchant alert for pay-e561cac31f75: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+followup_request-insufficient_funds-0002,Following up on pay-e58f6b49a458: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+support_email-duplicate_payment-0009,"Hello support, our customer was billed repeatedly for one purchase associated with pay-e5b56f6d8a7f. Please investigate the duplicate billing.",duplicate_payment,support_email
+reconciliation_note-refund-0014,Review pay-e5cf8d489186: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+reconciliation_note-provider_timeout-0013,Review pay-e5e58a7341ea: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+support_email-insufficient_funds-0008,"Hello support, transaction pay-e605427e3df6 was rejected with an explicit insufficient-funds notice. Please explain the balance requirement.",insufficient_funds,support_email
+operator_ticket-authorization_failure-0012,Ticket pay-e63a14deac5d / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+support_email-provider_timeout-0002,"Hello support, regarding pay-e6a7ad0479f9, our provider request exceeded the confirmation time limit. Please investigate the unanswered request.",provider_timeout,support_email
+incident_update-duplicate_payment-0011,Incident update pay-e74745065e67: a repeated payment instruction created a duplicate charge for the same order.,duplicate_payment,incident_update
+merchant_dashboard-unknown-0014,"Merchant alert for pay-e773daf4a07c: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+call_transcript-unknown-0014,Agent note on pay-e7e5fc07626d: caller cannot describe a reason or a clear request beyond asking us to look into the payment.,unknown,call_transcript
+reconciliation_note-authorization_failure-0007,Review pay-e7eae2ff90b6: processing is prohibited for this principal; the recorded decision is an authorization refusal.,authorization_failure,reconciliation_note
+incident_update-unknown-0014,Incident update pay-e84b3bd9497f: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+followup_request-unknown-0011,Following up on pay-e8a897a2fecb: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+reconciliation_note-insufficient_funds-0009,"Review pay-e8f273a93ba7: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+mobile_notification-provider_timeout-0010,Payment pay-e929224aa9eb: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+call_transcript-provider_timeout-0006,"Agent note on pay-e93794ac2446: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+incident_update-insufficient_funds-0005,Incident update pay-e94d1eb08c13: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+call_transcript-insufficient_funds-0014,Agent note on pay-e98d10360e3e: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+merchant_dashboard-provider_timeout-0001,Merchant alert for pay-e9961d4e9062: awaiting an answer from the provider after the response timer expired.,provider_timeout,merchant_dashboard
+customer_chat-refund-0001,I would like the money from purchase pay-e9f5e610396b returned. Can you start a refund support enquiry?,refund,customer_chat
+customer_chat-duplicate_payment-0008,I bought one item using pay-e9fc3773a125 and now see two charges for that single order.,duplicate_payment,customer_chat
+operator_ticket-network_error-0005,Ticket pay-ea407e78a1f2 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+merchant_dashboard-refund-0006,Merchant alert for pay-ea46d70c5044: customer is asking when the requested refund will reach them.,refund,merchant_dashboard
+customer_chat-network_error-0014,"When I send pay-ea5d767939fd, I get a connection-refused error from the payment host.",network_error,customer_chat
+mobile_notification-refund-0002,Payment pay-ea9a7718328a: refund pending. Please check where the refund has reached.,refund,mobile_notification
+reconciliation_note-network_error-0009,"Review pay-eb5f6105ed4e: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+followup_request-refund-0012,"Following up on pay-eb7498eacd45: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+followup_request-duplicate_payment-0002,Following up on pay-ec04d0b556ca: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+followup_request-provider_timeout-0003,Following up on pay-ec5427a7d174: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+checkout_notice-refund-0014,Checkout pay-ec77786a37d4: customer requests a refund of this completed purchase.,refund,checkout_notice
+customer_chat-insufficient_funds-0014,"I tried paying with pay-ec7f21e64090, but my wallet says I do not have enough money for it.",insufficient_funds,customer_chat
+incident_update-unknown-0011,Incident update pay-ecca2e14a3e9: reports disagree about what failed and there is not enough information to choose one primary issue.,unknown,incident_update
+followup_request-unknown-0014,Following up on pay-ecf37dee919a: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+mobile_notification-authorization_failure-0004,Payment pay-ed2a5873338a: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+operator_ticket-authorization_failure-0007,Ticket pay-ed746beb9cc5 / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+customer_chat-provider_timeout-0014,Can you help with pay-edaa5eda71a1? The provider took longer than its allowed response time and I still have no confirmation.,provider_timeout,customer_chat
+checkout_notice-duplicate_payment-0001,Checkout pay-edced37b89a1: duplicate submission detected for the same purchase.,duplicate_payment,checkout_notice
+call_transcript-authorization_failure-0007,Agent note on pay-ede6396b2916: caller read out an explicit message saying they were not authorized to perform this transaction.,authorization_failure,call_transcript
+mobile_notification-authorization_failure-0014,Payment pay-edff20373399: permission refused. Why is this account barred from submitting it?,authorization_failure,mobile_notification
+call_transcript-provider_timeout-0014,"Agent note on pay-ee525db1f0e0: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received.",provider_timeout,call_transcript
+incident_update-provider_timeout-0010,Incident update pay-efb275969eba: the provider did not acknowledge within the configured confirmation window; that window has now expired.,provider_timeout,incident_update
+reconciliation_note-network_error-0014,"Review pay-efb831437ced: host-name lookup could not resolve the payment destination, preventing a connection.",network_error,reconciliation_note
+checkout_notice-network_error-0006,Checkout pay-f01fc96b668f: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+reconciliation_note-refund-0004,Review pay-f049e796448a: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+call_transcript-insufficient_funds-0009,Agent note on pay-f054a11970a3: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+merchant_dashboard-authorization_failure-0004,Merchant alert for pay-f06f81ffc553: the merchant identity lacks permission to initiate this payment.,authorization_failure,merchant_dashboard
+incident_update-insufficient_funds-0009,Incident update pay-f0cf4a4e1679: the funding source explicitly reports that spendable funds are insufficient.,insufficient_funds,incident_update
+customer_chat-duplicate_payment-0005,I bought one item using pay-f13d14ba04f5 and now see two charges for that single order.,duplicate_payment,customer_chat
+incident_update-network_error-0006,Incident update pay-f1c2ba2a0337: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+reconciliation_note-provider_timeout-0012,Review pay-f26825f24a09: the processor has exceeded its allotted acknowledgement interval and a response has not arrived.,provider_timeout,reconciliation_note
+support_email-refund-0012,"Hello support, please update me on the refund processing for pay-f2d731587040. The original purchase is not the issue I am asking about.",refund,support_email
+support_email-authorization_failure-0010,"Hello support, the credentials used for pay-f2e46e637dfe were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+operator_ticket-provider_timeout-0009,Ticket pay-f31fbeac6c88 / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+followup_request-unknown-0008,Following up on pay-f3794a36b05c: I have no further diagnostic information and still cannot identify which part of the payment has a problem.,unknown,followup_request
+support_email-authorization_failure-0003,"Hello support, the credentials used for pay-f43620682815 were rejected as unauthorized. We need help with payment access.",authorization_failure,support_email
+checkout_notice-insufficient_funds-0004,Checkout pay-f4bb678fcbac: the available balance cannot cover this purchase.,insufficient_funds,checkout_notice
+merchant_dashboard-network_error-0005,Merchant alert for pay-f4c36cf64a7d: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+call_transcript-refund-0004,Agent note on pay-f4e0787d853a: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+followup_request-duplicate_payment-0001,Following up on pay-f4ef483057ab: please resolve the report of multiple deductions belonging to a single sale.,duplicate_payment,followup_request
+call_transcript-network_error-0010,Agent note on pay-f55c1bfbf885: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+operator_ticket-provider_timeout-0001,Ticket pay-f64e473948db / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer.,provider_timeout,operator_ticket
+call_transcript-network_error-0008,Agent note on pay-f6a93aacff47: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+reconciliation_note-insufficient_funds-0002,"Review pay-f78fa7296d7e: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+customer_chat-authorization_failure-0001,My payment pay-f7a9c57aa084 was refused because the account is not permitted to make this transaction.,authorization_failure,customer_chat
+call_transcript-insufficient_funds-0006,Agent note on pay-f7bc44fa8832: caller was told the amount in their account was smaller than the debit they attempted.,insufficient_funds,call_transcript
+merchant_dashboard-duplicate_payment-0008,Merchant alert for pay-f7bdb228877e: two captures appear against one customer order.,duplicate_payment,merchant_dashboard
+operator_ticket-refund-0001,Ticket pay-f7d59cb6206b / customer intent: obtain a refund status update for an existing refund request.,refund,operator_ticket
+reconciliation_note-duplicate_payment-0014,Review pay-f831de4f94fb: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+operator_ticket-authorization_failure-0014,Ticket pay-f84b2186795b / access outcome: authorization denied by the payment endpoint.,authorization_failure,operator_ticket
+customer_chat-network_error-0001,"When I send pay-f8e0ce5b0ad7, I get a connection-refused error from the payment host.",network_error,customer_chat
+followup_request-insufficient_funds-0014,Following up on pay-f90df3eaa23d: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request
+checkout_notice-network_error-0004,Checkout pay-f96a6474cdb4: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+followup_request-provider_timeout-0002,Following up on pay-f9d94c8ad2ba: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+reconciliation_note-insufficient_funds-0005,"Review pay-f9f26570ad43: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+operator_ticket-duplicate_payment-0003,Ticket pay-fa258625408e / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+call_transcript-duplicate_payment-0013,"Agent note on pay-fa2833a70fb6: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+followup_request-provider_timeout-0010,Following up on pay-fa36d173e18d: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+merchant_dashboard-network_error-0008,Merchant alert for pay-fa80384c4ee9: socket connection was reset while contacting the payment host.,network_error,merchant_dashboard
+checkout_notice-network_error-0001,Checkout pay-fa9f70f2c7cd: DNS resolution for the payment endpoint failed.,network_error,checkout_notice
+followup_request-refund-0006,"Following up on pay-fac59c1b9879: I am asking again for the progress of my refund request, rather than an investigation of the original purchase.",refund,followup_request
+merchant_dashboard-unknown-0013,"Merchant alert for pay-faca66101a1d: customer reports a problem, but no supporting reason or distinguishing symptom is available.",unknown,merchant_dashboard
+support_email-unknown-0001,"Hello support, please investigate pay-fb02631ee76f. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+reconciliation_note-unknown-0008,Review pay-fb84dca3c7e8: available notes do not establish a single issue; no causal label is supported by the information provided.,unknown,reconciliation_note
+reconciliation_note-duplicate_payment-0003,Review pay-fb936be9d3d5: matching purchase references reveal a second debit for the very same customer order.,duplicate_payment,reconciliation_note
+reconciliation_note-refund-0003,Review pay-fc689d518ad0: the pending work item is to locate the requested refund and report its current processing stage.,refund,reconciliation_note
+operator_ticket-network_error-0008,Ticket pay-fc93a34fdf80 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+support_email-unknown-0013,"Hello support, please investigate pay-fd0c1573b5c1. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+reconciliation_note-insufficient_funds-0011,"Review pay-fd13bb17461c: the source account contains less spendable money than the debit requires, according to the explicit rejection.",insufficient_funds,reconciliation_note
+incident_update-network_error-0001,Incident update pay-fd7459628d71: name lookup for the upstream payment host returned a DNS error.,network_error,incident_update
+call_transcript-network_error-0014,Agent note on pay-fd7fa45655c8: caller reports a technical message that the server connection was forcibly reset.,network_error,call_transcript
+operator_ticket-network_error-0002,Ticket pay-fda257811687 / transport evidence: the route to the payment host is unreachable.,network_error,operator_ticket
+call_transcript-refund-0001,Agent note on pay-fdb4814f4701: caller only wants to know whether the money-return request has progressed; this is a refund enquiry.,refund,call_transcript
+checkout_notice-authorization_failure-0007,Checkout pay-fdd06b4742bd: access to submit this payment was explicitly denied.,authorization_failure,checkout_notice
+support_email-unknown-0011,"Hello support, please investigate pay-fddc337ba030. We know only that the customer needs help and have no specific failure evidence.",unknown,support_email
+support_email-network_error-0007,"Hello support, we cannot establish a transport connection to the payment service for pay-fe11358d5c4c; the TLS handshake failed.",network_error,support_email
+operator_ticket-duplicate_payment-0006,Ticket pay-fe4c7c9ac659 / anomaly: the identical purchase was submitted twice and recorded as duplicated.,duplicate_payment,operator_ticket
+mobile_notification-provider_timeout-0014,Payment pay-fe72a8331128: provider confirmation timed out. Tap for help with the unanswered confirmation.,provider_timeout,mobile_notification
+call_transcript-duplicate_payment-0002,"Agent note on pay-ff8408799842: caller insists there was just one order, yet money was taken on two occasions for it.",duplicate_payment,call_transcript
+mobile_notification-refund-0008,Payment pay-ff8f15af703d: refund pending. Please check where the refund has reached.,refund,mobile_notification
+operator_ticket-unknown-0009,Ticket pay-ffb82a130216 / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied.,unknown,operator_ticket
+followup_request-provider_timeout-0004,Following up on pay-ffc31f685abd: our outstanding concern remains that the processing partner never answered before its response allowance elapsed.,provider_timeout,followup_request
+followup_request-insufficient_funds-0008,Following up on pay-ffd9ab340862: please address the reported shortage of spendable balance relative to the amount being collected.,insufficient_funds,followup_request

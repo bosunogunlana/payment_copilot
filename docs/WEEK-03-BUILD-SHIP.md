@@ -80,7 +80,11 @@ Create roughly 1,000 messages without train/test template overlap.
 - [ ] Generate roughly 1,000 labelled synthetic messages into payment_issues.csv.
 - [ ] Validate counts, labels and template-family provenance.
 - [ ] Assert related templates never span train and test.
-- [ ] Reserve one common held-out subset for both classifiers within the model budget.
+- [ ] Reserve one common held-out subset for both classifiers.
+
+This phase freezes data, not paid execution. Set the spending allowance and
+request limits in Phase 4 before live LLM calls; dataset validation and the
+classical baseline require no API allowance.
 
 ### Primary files
 

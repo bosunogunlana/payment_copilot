@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "provenance": "Hand-authored synthetic base templates; each family owns its wording and all identifier variants. No shared cross-family symptom-fragment pool.",
+  "variants_per_template": 15,
+  "templates": [
+    {
+      "template_id": "checkout_notice-provider_timeout-v1",
+      "family_id": "checkout_notice",
+      "label": "provider_timeout",
+      "text": "Checkout {payment_id}: the provider response deadline expired before confirmation arrived."
+    },
+    {
+      "template_id": "checkout_notice-insufficient_funds-v1",
+      "family_id": "checkout_notice",
+      "label": "insufficient_funds",
+      "text": "Checkout {payment_id}: the available balance cannot cover this purchase."
+    },
+    {
+      "template_id": "checkout_notice-authorization_failure-v1",
+      "family_id": "checkout_notice",
+      "label": "authorization_failure",
+      "text": "Checkout {payment_id}: access to submit this payment was explicitly denied."
+    },
+    {
+      "template_id": "checkout_notice-duplicate_payment-v1",
+      "family_id": "checkout_notice",
+      "label": "duplicate_payment",
+      "text": "Checkout {payment_id}: duplicate submission detected for the same purchase."
+    },
+    {
+      "template_id": "checkout_notice-network_error-v1",
+      "family_id": "checkout_notice",
+      "label": "network_error",
+      "text": "Checkout {payment_id}: DNS resolution for the payment endpoint failed."
+    },
+    {
+      "template_id": "checkout_notice-refund-v1",
+      "family_id": "checkout_notice",
+      "label": "refund",
+      "text": "Checkout {payment_id}: customer requests a refund of this completed purchase."
+    },
+    {
+      "template_id": "checkout_notice-unknown-v1",
+      "family_id": "checkout_notice",
+      "label": "unknown",
+      "text": "Checkout {payment_id}: something went wrong, but no reason or diagnostic details are shown."
+    },
+    {
+      "template_id": "customer_chat-provider_timeout-v1",
+      "family_id": "customer_chat",
+      "label": "provider_timeout",
+      "text": "Can you help with {payment_id}? The provider took longer than its allowed response time and I still have no confirmation."
+    },
+    {
+      "template_id": "customer_chat-insufficient_funds-v1",
+      "family_id": "customer_chat",
+      "label": "insufficient_funds",
+      "text": "I tried paying with {payment_id}, but my wallet says I do not have enough money for it."
+    },
+    {
+      "template_id": "customer_chat-authorization_failure-v1",
+      "family_id": "customer_chat",
+      "label": "authorization_failure",
+      "text": "My payment {payment_id} was refused because the account is not permitted to make this transaction."
+    },
+    {
+      "template_id": "customer_chat-duplicate_payment-v1",
+      "family_id": "customer_chat",
+      "label": "duplicate_payment",
+      "text": "I bought one item using {payment_id} and now see two charges for that single order."
+    },
+    {
+      "template_id": "customer_chat-network_error-v1",
+      "family_id": "customer_chat",
+      "label": "network_error",
+      "text": "When I send {payment_id}, I get a connection-refused error from the payment host."
+    },
+    {
+      "template_id": "customer_chat-refund-v1",
+      "family_id": "customer_chat",
+      "label": "refund",
+      "text": "I would like the money from purchase {payment_id} returned. Can you start a refund support enquiry?"
+    },
+    {
+      "template_id": "customer_chat-unknown-v1",
+      "family_id": "customer_chat",
+      "label": "unknown",
+      "text": "I cannot tell what happened to {payment_id}. The screen is confusing and I have no error message."
+    },
+    {
+      "template_id": "support_email-provider_timeout-v1",
+      "family_id": "support_email",
+      "label": "provider_timeout",
+      "text": "Hello support, regarding {payment_id}, our provider request exceeded the confirmation time limit. Please investigate the unanswered request."
+    },
+    {
+      "template_id": "support_email-insufficient_funds-v1",
+      "family_id": "support_email",
+      "label": "insufficient_funds",
+      "text": "Hello support, transaction {payment_id} was rejected with an explicit insufficient-funds notice. Please explain the balance requirement."
+    },
+    {
+      "template_id": "support_email-authorization_failure-v1",
+      "family_id": "support_email",
+      "label": "authorization_failure",
+      "text": "Hello support, the credentials used for {payment_id} were rejected as unauthorized. We need help with payment access."
+    },
+    {
+      "template_id": "support_email-duplicate_payment-v1",
+      "family_id": "support_email",
+      "label": "duplicate_payment",
+      "text": "Hello support, our customer was billed repeatedly for one purchase associated with {payment_id}. Please investigate the duplicate billing."
+    },
+    {
+      "template_id": "support_email-network_error-v1",
+      "family_id": "support_email",
+      "label": "network_error",
+      "text": "Hello support, we cannot establish a transport connection to the payment service for {payment_id}; the TLS handshake failed."
+    },
+    {
+      "template_id": "support_email-refund-v1",
+      "family_id": "support_email",
+      "label": "refund",
+      "text": "Hello support, please update me on the refund processing for {payment_id}. The original purchase is not the issue I am asking about."
+    },
+    {
+      "template_id": "support_email-unknown-v1",
+      "family_id": "support_email",
+      "label": "unknown",
+      "text": "Hello support, please investigate {payment_id}. We know only that the customer needs help and have no specific failure evidence."
+    },
+    {
+      "template_id": "operator_ticket-provider_timeout-v1",
+      "family_id": "operator_ticket",
+      "label": "provider_timeout",
+      "text": "Ticket {payment_id} / symptom: provider confirmation timeout. The configured wait interval elapsed without a provider answer."
+    },
+    {
+      "template_id": "operator_ticket-insufficient_funds-v1",
+      "family_id": "operator_ticket",
+      "label": "insufficient_funds",
+      "text": "Ticket {payment_id} / rejection reason: funds available are lower than the requested debit."
+    },
+    {
+      "template_id": "operator_ticket-authorization_failure-v1",
+      "family_id": "operator_ticket",
+      "label": "authorization_failure",
+      "text": "Ticket {payment_id} / access outcome: authorization denied by the payment endpoint."
+    },
+    {
+      "template_id": "operator_ticket-duplicate_payment-v1",
+      "family_id": "operator_ticket",
+      "label": "duplicate_payment",
+      "text": "Ticket {payment_id} / anomaly: the identical purchase was submitted twice and recorded as duplicated."
+    },
+    {
+      "template_id": "operator_ticket-network_error-v1",
+      "family_id": "operator_ticket",
+      "label": "network_error",
+      "text": "Ticket {payment_id} / transport evidence: the route to the payment host is unreachable."
+    },
+    {
+      "template_id": "operator_ticket-refund-v1",
+      "family_id": "operator_ticket",
+      "label": "refund",
+      "text": "Ticket {payment_id} / customer intent: obtain a refund status update for an existing refund request."
+    },
+    {
+      "template_id": "operator_ticket-unknown-v1",
+      "family_id": "operator_ticket",
+      "label": "unknown",
+      "text": "Ticket {payment_id} / evidence: generic payment complaint; neither a specific error nor a clear primary intent was supplied."
+    },
+    {
+      "template_id": "merchant_dashboard-provider_timeout-v1",
+      "family_id": "merchant_dashboard",
+      "label": "provider_timeout",
+      "text": "Merchant alert for {payment_id}: awaiting an answer from the provider after the response timer expired."
+    },
+    {
+      "template_id": "merchant_dashboard-insufficient_funds-v1",
+      "family_id": "merchant_dashboard",
+      "label": "insufficient_funds",
+      "text": "Merchant alert for {payment_id}: payer balance shortfall prevented the debit."
+    },
+    {
+      "template_id": "merchant_dashboard-authorization_failure-v1",
+      "family_id": "merchant_dashboard",
+      "label": "authorization_failure",
+      "text": "Merchant alert for {payment_id}: the merchant identity lacks permission to initiate this payment."
+    },
+    {
+      "template_id": "merchant_dashboard-duplicate_payment-v1",
+      "family_id": "merchant_dashboard",
+      "label": "duplicate_payment",
+      "text": "Merchant alert for {payment_id}: two captures appear against one customer order."
+    },
+    {
+      "template_id": "merchant_dashboard-network_error-v1",
+      "family_id": "merchant_dashboard",
+      "label": "network_error",
+      "text": "Merchant alert for {payment_id}: socket connection was reset while contacting the payment host."
+    },
+    {
+      "template_id": "merchant_dashboard-refund-v1",
+      "family_id": "merchant_dashboard",
+      "label": "refund",
+      "text": "Merchant alert for {payment_id}: customer is asking when the requested refund will reach them."
+    },
+    {
+      "template_id": "merchant_dashboard-unknown-v1",
+      "family_id": "merchant_dashboard",
+      "label": "unknown",
+      "text": "Merchant alert for {payment_id}: customer reports a problem, but no supporting reason or distinguishing symptom is available."
+    },
+    {
+      "template_id": "incident_update-provider_timeout-v1",
+      "family_id": "incident_update",
+      "label": "provider_timeout",
+      "text": "Incident update {payment_id}: the provider did not acknowledge within the configured confirmation window; that window has now expired."
+    },
+    {
+      "template_id": "incident_update-insufficient_funds-v1",
+      "family_id": "incident_update",
+      "label": "insufficient_funds",
+      "text": "Incident update {payment_id}: the funding source explicitly reports that spendable funds are insufficient."
+    },
+    {
+      "template_id": "incident_update-authorization_failure-v1",
+      "family_id": "incident_update",
+      "label": "authorization_failure",
+      "text": "Incident update {payment_id}: payment credentials failed the authorization check."
+    },
+    {
+      "template_id": "incident_update-duplicate_payment-v1",
+      "family_id": "incident_update",
+      "label": "duplicate_payment",
+      "text": "Incident update {payment_id}: a repeated payment instruction created a duplicate charge for the same order."
+    },
+    {
+      "template_id": "incident_update-network_error-v1",
+      "family_id": "incident_update",
+      "label": "network_error",
+      "text": "Incident update {payment_id}: name lookup for the upstream payment host returned a DNS error."
+    },
+    {
+      "template_id": "incident_update-refund-v1",
+      "family_id": "incident_update",
+      "label": "refund",
+      "text": "Incident update {payment_id}: the reported issue concerns a refund still being processed, and support requests its progress."
+    },
+    {
+      "template_id": "incident_update-unknown-v1",
+      "family_id": "incident_update",
+      "label": "unknown",
+      "text": "Incident update {payment_id}: reports disagree about what failed and there is not enough information to choose one primary issue."
+    },
+    {
+      "template_id": "mobile_notification-provider_timeout-v1",
+      "family_id": "mobile_notification",
+      "label": "provider_timeout",
+      "text": "Payment {payment_id}: provider confirmation timed out. Tap for help with the unanswered confirmation."
+    },
+    {
+      "template_id": "mobile_notification-insufficient_funds-v1",
+      "family_id": "mobile_notification",
+      "label": "insufficient_funds",
+      "text": "Payment {payment_id}: not enough available funds. How much balance is needed?"
+    },
+    {
+      "template_id": "mobile_notification-authorization_failure-v1",
+      "family_id": "mobile_notification",
+      "label": "authorization_failure",
+      "text": "Payment {payment_id}: permission refused. Why is this account barred from submitting it?"
+    },
+    {
+      "template_id": "mobile_notification-duplicate_payment-v1",
+      "family_id": "mobile_notification",
+      "label": "duplicate_payment",
+      "text": "Payment {payment_id}: charged twice for one purchase. Please investigate the extra charge."
+    },
+    {
+      "template_id": "mobile_notification-network_error-v1",
+      "family_id": "mobile_notification",
+      "label": "network_error",
+      "text": "Payment {payment_id}: unable to open the network connection. The destination server refused the socket."
+    },
+    {
+      "template_id": "mobile_notification-refund-v1",
+      "family_id": "mobile_notification",
+      "label": "refund",
+      "text": "Payment {payment_id}: refund pending. Please check where the refund has reached."
+    },
+    {
+      "template_id": "mobile_notification-unknown-v1",
+      "family_id": "mobile_notification",
+      "label": "unknown",
+      "text": "Payment {payment_id}: help needed. No explanatory code or specific symptom is available."
+    },
+    {
+      "template_id": "call_transcript-provider_timeout-v1",
+      "family_id": "call_transcript",
+      "label": "provider_timeout",
+      "text": "Agent note on {payment_id}: caller says the processor kept them waiting until its answer deadline ran out, with no confirmation received."
+    },
+    {
+      "template_id": "call_transcript-insufficient_funds-v1",
+      "family_id": "call_transcript",
+      "label": "insufficient_funds",
+      "text": "Agent note on {payment_id}: caller was told the amount in their account was smaller than the debit they attempted."
+    },
+    {
+      "template_id": "call_transcript-authorization_failure-v1",
+      "family_id": "call_transcript",
+      "label": "authorization_failure",
+      "text": "Agent note on {payment_id}: caller read out an explicit message saying they were not authorized to perform this transaction."
+    },
+    {
+      "template_id": "call_transcript-duplicate_payment-v1",
+      "family_id": "call_transcript",
+      "label": "duplicate_payment",
+      "text": "Agent note on {payment_id}: caller insists there was just one order, yet money was taken on two occasions for it."
+    },
+    {
+      "template_id": "call_transcript-network_error-v1",
+      "family_id": "call_transcript",
+      "label": "network_error",
+      "text": "Agent note on {payment_id}: caller reports a technical message that the server connection was forcibly reset."
+    },
+    {
+      "template_id": "call_transcript-refund-v1",
+      "family_id": "call_transcript",
+      "label": "refund",
+      "text": "Agent note on {payment_id}: caller only wants to know whether the money-return request has progressed; this is a refund enquiry."
+    },
+    {
+      "template_id": "call_transcript-unknown-v1",
+      "family_id": "call_transcript",
+      "label": "unknown",
+      "text": "Agent note on {payment_id}: caller cannot describe a reason or a clear request beyond asking us to look into the payment."
+    },
+    {
+      "template_id": "reconciliation_note-provider_timeout-v1",
+      "family_id": "reconciliation_note",
+      "label": "provider_timeout",
+      "text": "Review {payment_id}: the processor has exceeded its allotted acknowledgement interval and a response has not arrived."
+    },
+    {
+      "template_id": "reconciliation_note-insufficient_funds-v1",
+      "family_id": "reconciliation_note",
+      "label": "insufficient_funds",
+      "text": "Review {payment_id}: the source account contains less spendable money than the debit requires, according to the explicit rejection."
+    },
+    {
+      "template_id": "reconciliation_note-authorization_failure-v1",
+      "family_id": "reconciliation_note",
+      "label": "authorization_failure",
+      "text": "Review {payment_id}: processing is prohibited for this principal; the recorded decision is an authorization refusal."
+    },
+    {
+      "template_id": "reconciliation_note-duplicate_payment-v1",
+      "family_id": "reconciliation_note",
+      "label": "duplicate_payment",
+      "text": "Review {payment_id}: matching purchase references reveal a second debit for the very same customer order."
+    },
+    {
+      "template_id": "reconciliation_note-network_error-v1",
+      "family_id": "reconciliation_note",
+      "label": "network_error",
+      "text": "Review {payment_id}: host-name lookup could not resolve the payment destination, preventing a connection."
+    },
+    {
+      "template_id": "reconciliation_note-refund-v1",
+      "family_id": "reconciliation_note",
+      "label": "refund",
+      "text": "Review {payment_id}: the pending work item is to locate the requested refund and report its current processing stage."
+    },
+    {
+      "template_id": "reconciliation_note-unknown-v1",
+      "family_id": "reconciliation_note",
+      "label": "unknown",
+      "text": "Review {payment_id}: available notes do not establish a single issue; no causal label is supported by the information provided."
+    },
+    {
+      "template_id": "followup_request-provider_timeout-v1",
+      "family_id": "followup_request",
+      "label": "provider_timeout",
+      "text": "Following up on {payment_id}: our outstanding concern remains that the processing partner never answered before its response allowance elapsed."
+    },
+    {
+      "template_id": "followup_request-insufficient_funds-v1",
+      "family_id": "followup_request",
+      "label": "insufficient_funds",
+      "text": "Following up on {payment_id}: please address the reported shortage of spendable balance relative to the amount being collected."
+    },
+    {
+      "template_id": "followup_request-authorization_failure-v1",
+      "family_id": "followup_request",
+      "label": "authorization_failure",
+      "text": "Following up on {payment_id}: we still need to understand why the submitted identity was refused permission to pay."
+    },
+    {
+      "template_id": "followup_request-duplicate_payment-v1",
+      "family_id": "followup_request",
+      "label": "duplicate_payment",
+      "text": "Following up on {payment_id}: please resolve the report of multiple deductions belonging to a single sale."
+    },
+    {
+      "template_id": "followup_request-network_error-v1",
+      "family_id": "followup_request",
+      "label": "network_error",
+      "text": "Following up on {payment_id}: the outstanding technical issue is failure to establish a socket with the destination service."
+    },
+    {
+      "template_id": "followup_request-refund-v1",
+      "family_id": "followup_request",
+      "label": "refund",
+      "text": "Following up on {payment_id}: I am asking again for the progress of my refund request, rather than an investigation of the original purchase."
+    },
+    {
+      "template_id": "followup_request-unknown-v1",
+      "family_id": "followup_request",
+      "label": "unknown",
+      "text": "Following up on {payment_id}: I have no further diagnostic information and still cannot identify which part of the payment has a problem."
+    }
+  ]
+}
