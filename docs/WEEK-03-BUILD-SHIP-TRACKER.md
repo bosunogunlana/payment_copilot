@@ -7,10 +7,10 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 ## Current status
 
 - Overall status: In progress
-- Current phase: Phase 2
-- Last evidence update: 2026-11-01
-- Main blocker: Dataset generation and leakage checks pass; budget fit for the reserved 70-case comparison is not yet established.
-- Next action: Confirm the later LLM experiment allocation covers the reserved 70 test cases, or freeze a smaller common subset before evaluation.
+- Current phase: Phase 3
+- Last evidence update: 2026-11-03
+- Main blocker: None for Phase 2. Live LLM spending controls belong to Phase 4.
+- Next action: Phase 3 — implement the train-only TF-IDF and logistic-regression baseline, tune on validation, then evaluate the frozen model.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -19,7 +19,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | Phase | Focus | Status | Evidence |
 | --- | --- | --- | --- |
 | 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
-| 2 | [Synthetic dataset and leakage checks](#phase-2) | In progress | 1,050 rows; 70 templates; 195 tests pass; shared test subset reserved, budget pending |
+| 2 | [Synthetic dataset and leakage checks](#phase-2) | Done | 1,050 rows; 70 templates; 195 tests pass; 70 shared test IDs frozen; no live calls required |
 | 3 | [Classical baseline](#phase-3) | Not started | — |
 | 4 | [Structured LLM classifier](#phase-4) | Not started | — |
 | 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
@@ -57,20 +57,20 @@ Next action: Phase 2 synthetic dataset, leakage validation and common held-out s
 - [x] Generate roughly 1,000 labelled synthetic messages into payment_issues.csv.
 - [x] Validate counts, labels and template-family provenance.
 - [x] Assert related templates never span train and test.
-- [ ] Reserve one common held-out subset for both classifiers within the model budget.
+- [x] Reserve one common held-out subset for both classifiers.
 
 Evidence / notes:
 
 ```text
-Status: In progress
+Status: Done
 Files or links: data/payment_issues.csv; data/week3/message_templates.json; row_splits.json; comparison_subset.json; dataset_audit.json; data/week3/README.md; evals/generate_payment_issues.py; tests/test_week3_dataset.py
 Command / review procedure: ../.venv/bin/python -m evals.generate_payment_issues; ../.venv/bin/python -m unittest discover -s tests -q; base-wording and source review
 Dataset / prompt / model / policy versions (where relevant): Dataset/template v1; unchanged Phase 1 policy and split manifest; deterministic IDs and byte hashes
 Observed result / metrics: 1,050 rows, 150 per label, 70 base templates; train 735 / validation 105 / test 210; 70 shared test IDs; 195 tests pass; zero cross-split exact-text/base-template duplicates and zero character-similarity candidates >=0.85
 What this proves: Reproducible generation with family provenance, isolated template lineage and stable shared comparison IDs; no classifier training or API requests
-Limitations / unverified behavior: Only 70 independent base wordings; identifier variants do not add linguistic independence; character similarity does not prove semantic isolation; later LLM budget is unallocated
-Open question / blocker: The common subset is reserved but affordability of 70 live classification requests remains unverified
-Next action: Confirm experiment allowance and reserve against bounded requests, or freeze a smaller shared subset before model evaluation
+Limitations / unverified behavior: Only 70 independent base wordings; identifier variants do not add linguistic independence; character similarity does not prove semantic isolation; no paid model behavior measured
+Open question / blocker: None for Phase 2; premature budget gate removed because data validation makes no API requests
+Next action: Phase 3 classical baseline; Phase 4 sets the live LLM allowance and limits
 ```
 
 <a id="phase-3"></a>
@@ -215,6 +215,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-01 | Phase 1 | Review | Label and split contract verified; Phase 1 Done | 189 tests pass; policy hashes and family coverage verified; no model requests | Phase 2 dataset generation and leakage checks |
 
 | 2026-11-01 | Phase 2 | Data generation | Synthetic dataset and leakage evidence generated; phase remains In progress | 1,050 rows, 70 templates, 195 tests; reserved 70 test IDs | Confirm comparison budget fit before closing Phase 2 |
+
+| 2026-11-03 | Phase 2 | Cleanup / verification | Phase 2 Done; removed premature budget planner and funding gate | 195 tests pass; CSV bytes, split assignments and 70 comparison IDs unchanged; hashes refreshed | Phase 3 classical baseline; live spending controls deferred to Phase 4 |
 
 ## Definition of done
 
