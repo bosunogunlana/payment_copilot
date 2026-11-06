@@ -7,10 +7,10 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 ## Current status
 
 - Overall status: In progress
-- Current phase: Phase 3
-- Last evidence update: 2026-11-03
-- Main blocker: None for Phase 2. Live LLM spending controls belong to Phase 4.
-- Next action: Phase 3 — implement the train-only TF-IDF and logistic-regression baseline, tune on validation, then evaluate the frozen model.
+- Current phase: Phase 4
+- Last evidence update: 2026-11-06
+- Main blocker: None for Phase 3. Phase 4 requires explicit live spending controls before paid calls.
+- Next action: Phase 4 — design the structured LLM classifier and its offline acceptance tests; set live allowance before paid evaluation.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -20,7 +20,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | --- | --- | --- | --- |
 | 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
 | 2 | [Synthetic dataset and leakage checks](#phase-2) | Done | 1,050 rows; 70 templates; 195 tests pass; 70 shared test IDs frozen; no live calls required |
-| 3 | [Classical baseline](#phase-3) | Not started | — |
+| 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
 | 4 | [Structured LLM classifier](#phase-4) | Not started | — |
 | 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
 | 6 | [Local ship and learning handoff](#phase-6) | Not started | — |
@@ -77,23 +77,23 @@ Next action: Phase 3 classical baseline; Phase 4 sets the live LLM allowance and
 
 ### Phase 3 — Classical baseline
 
-- [ ] Fit TF-IDF on the training split only.
-- [ ] Train logistic regression and tune using validation data.
-- [ ] Evaluate frozen predictions on held-out test messages.
-- [ ] Record inference cost and latency separately from training work.
+- [x] Fit TF-IDF on the training split only.
+- [x] Train logistic regression and tune using validation data.
+- [x] Evaluate frozen predictions on held-out test messages.
+- [x] Record inference cost and latency separately from training work.
 
 Evidence / notes:
 
 ```text
-Status: Not started
-Files or links:
-Command / review procedure:
-Dataset / prompt / model / policy versions (where relevant):
-Observed result / metrics:
-What this proves:
-Limitations / unverified behavior:
-Open question / blocker:
-Next action:
+Status: Done
+Files or links: experiments/classical_classifier.py; tests/test_classical_classifier.py; evals/reports/week3-classical-01.json
+Command / review procedure: ../.venv/bin/python -m unittest discover -s tests -q; CLI rerun to /private/tmp/week3-classical-review-20261106.json; exact prediction/confusion comparison; overwrite refusal check
+Dataset / prompt / model / policy versions (where relevant): Frozen Phase 2 dataset; scikit-learn 1.9.1; TF-IDF unigrams/bigrams; C candidates 0.1/1/10; seed 42; saved classifier source hash matches reviewed file
+Observed result / metrics: 201 tests pass. Validation macro-F1 1.0 for all candidates; tie-break selects C=0.1. Full test 180/210 correct, accuracy and macro-F1 0.8571428571; shared subset 60/70 correct, same metrics. Saved candidate fitting 94.19ms, validation 11.17ms; full-test prediction 4.71ms total, 0.02244ms/row batch average; subset 1.53ms total. API fee USD 0, excluding local compute.
+What this proves: Train-only vocabulary/weights, validation-only selection, inference-only evaluation, source-linked saved predictions and no report overwrite. CLI rerun reproduced every prediction and confusion entry.
+Limitations / unverified behavior: Synthetic template variants are correlated; 70 shared examples overlap full test. All 30 test misses predict refund: 15 duplicate_payment and 15 insufficient_funds. Batch mean is not isolated-request latency. No production-quality or browser completion claim.
+Open question / blocker: No Phase 3 blockers. Minor annotations/formatting remain optional cleanup; no Pylance diagnostics collected.
+Next action: Phase 4 structured LLM classification; preserve frozen comparison IDs and establish live spending controls before API calls.
 ```
 
 <a id="phase-4"></a>
@@ -171,7 +171,7 @@ Paths below are relative to the project root; they are target artifacts, not cla
 
 | Curriculum deliverable | Primary phase | Status | Evidence |
 | --- | --- | --- | --- |
-| `experiments/classical_classifier.py` | 3 | Not started | — |
+| `experiments/classical_classifier.py` | 3 | Done | 201 tests; CLI and saved report reproduced |
 | `experiments/llm_classifier.py` | 4 | Not started | — |
 | `data/payment_issues.csv` | 2 | Done | 1,050 validated rows; dataset hash and template/row provenance saved |
 | `docs/learning-notes/classifier-comparison.md` | 5 | Not started | — |
@@ -187,7 +187,7 @@ Use the plan’s phase checks to enumerate individual cases. Add one row per fai
 | Template-family train/test leakage | — | — | Define from phase acceptance checks | — | Not started |
 | Invalid or refused LLM classification | — | — | Define from phase acceptance checks | — | Not started |
 | Costly false positive by class | — | — | Define from phase acceptance checks | — | Not started |
-| Overfitting versus held-out performance | — | — | Define from phase acceptance checks | — | Not started |
+| Validation versus held-out performance | Frozen family splits | Classical CLI + 201 tests | Select on validation; report held-out results | Validation macro-F1 1.0; test 0.8571; 30 refund false positives | Done |
 
 ## Curriculum exit criteria evidence
 
@@ -217,6 +217,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-01 | Phase 2 | Data generation | Synthetic dataset and leakage evidence generated; phase remains In progress | 1,050 rows, 70 templates, 195 tests; reserved 70 test IDs | Confirm comparison budget fit before closing Phase 2 |
 
 | 2026-11-03 | Phase 2 | Cleanup / verification | Phase 2 Done; removed premature budget planner and funding gate | 195 tests pass; CSV bytes, split assignments and 70 comparison IDs unchanged; hashes refreshed | Phase 3 classical baseline; live spending controls deferred to Phase 4 |
+
+| 2026-11-06 | Phase 3 | Review / verification | Classical baseline Done; no core code modified | 201 tests; saved source hash matches; CLI predictions reproduced; overwrite refused; full test 180/210 and common subset 60/70 | Phase 4 structured classifier and spending controls |
 
 ## Definition of done
 
