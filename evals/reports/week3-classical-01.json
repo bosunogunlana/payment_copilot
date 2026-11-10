@@ -1,0 +1,1705 @@
+{
+  "version": 1,
+  "provenance": {
+    "dataset_sha256": "d5571e71fae41998939145ab57db47d69a0710bf8c85613c4c0c15870473e621",
+    "split_manifest_sha256": "f88d15dbe1674ccf1376b9a586f3c2b72e80856509bb184cc036f19db0916637",
+    "row_splits_sha256": "13156a7ba04f04f3210cc1b7aefb5778f0b758cb7fa7438f5d4a08986d1e379e",
+    "comparison_subset_sha256": "f60c09fc7fa18db9cbf27cea0e4abb74d829a5720e02c944e4453497de3d0187",
+    "classifier_source_sha256": "6bbc24a07bd83819275c94b01197f986fb91faa8006a664b0bbdab0f1074dc41",
+    "dependency_versions": {
+      "scikit-learn": "1.9.1",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1"
+    }
+  },
+  "configuration": {
+    "random_state": 42,
+    "c_values": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "vectorizer": {
+      "lowercase": true,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 1
+    },
+    "max_iter": 1000
+  },
+  "selection": {
+    "selected_c": 0.1,
+    "validation_scores": [
+      {
+        "C": 0.1,
+        "macro_f1": 1.0
+      },
+      {
+        "C": 1.0,
+        "macro_f1": 1.0
+      },
+      {
+        "C": 10.0,
+        "macro_f1": 1.0
+      }
+    ],
+    "training_ms": 94.18674930930138,
+    "validation_ms": 11.168918572366238
+  },
+  "full_test": {
+    "accuracy": 0.8571428571428571,
+    "macro_f1": 0.8571428571428571,
+    "labels": [
+      "provider_timeout",
+      "insufficient_funds",
+      "authorization_failure",
+      "duplicate_payment",
+      "network_error",
+      "refund",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        30,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        15,
+        0,
+        0,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        15,
+        0,
+        15,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        30
+      ]
+    ],
+    "per_class": {
+      "provider_timeout": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "insufficient_funds": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 30.0
+      },
+      "authorization_failure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "duplicate_payment": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 30.0
+      },
+      "network_error": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      },
+      "refund": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 30.0
+      },
+      "unknown": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 30.0
+      }
+    },
+    "predictions": [
+      {
+        "message_id": "followup_request-duplicate_payment-0007",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0005",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0003",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0004",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-refund-0013",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0012",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0007",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0010",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0011",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0015",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-network_error-0012",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0012",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0010",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0004",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0004",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0007",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0003",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0012",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0013",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0015",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0006",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0007",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0005",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0012",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-refund-0002",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-network_error-0005",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0013",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0011",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0012",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0005",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0014",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0013",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0015",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0007",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0005",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-unknown-0007",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0014",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0010",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0013",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0002",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0005",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0013",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0010",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0001",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0001",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0006",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0001",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0002",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0007",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0012",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0008",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0004",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0008",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0008",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0013",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-unknown-0001",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0013",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0001",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0004",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-network_error-0013",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0007",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-network_error-0015",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0009",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0003",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0011",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0011",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-unknown-0015",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0015",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0002",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0008",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0006",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-refund-0015",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-unknown-0006",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0015",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0013",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0009",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0011",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-refund-0001",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0004",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0006",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0013",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0009",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-unknown-0003",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0007",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-network_error-0008",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-network_error-0001",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-refund-0011",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0004",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0006",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0003",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-refund-0010",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0015",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0007",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0008",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-network_error-0010",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0006",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0006",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0006",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-refund-0009",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0009",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-unknown-0013",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0010",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0003",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-unknown-0012",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-unknown-0004",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0008",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0011",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0015",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0005",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0014",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-refund-0008",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0003",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-network_error-0011",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0002",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-network_error-0004",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0003",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0010",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0015",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0014",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0013",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0009",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0014",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0001",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0015",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-unknown-0009",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0011",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0010",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0008",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-unknown-0005",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0009",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0012",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0001",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0010",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0004",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-refund-0005",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0010",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0010",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0006",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0012",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-network_error-0002",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0001",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0007",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0001",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-network_error-0007",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0001",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0008",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0006",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0011",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0001",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0009",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0011",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-network_error-0006",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0007",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-refund-0004",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0009",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0003",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0002",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0005",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0014",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-unknown-0002",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0015",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0014",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0008",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-network_error-0003",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0002",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0005",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0011",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0004",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-unknown-0010",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0014",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0005",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0012",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-network_error-0014",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0015",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0006",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0003",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0005",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0012",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-network_error-0009",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0002",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0009",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0002",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0014",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0013",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0007",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-unknown-0011",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0009",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0009",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-refund-0012",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0002",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0003",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-unknown-0014",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0014",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0004",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0012",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-unknown-0008",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0001",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0002",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0014",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0014",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0002",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0005",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0010",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-refund-0006",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0008",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0003",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0003",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0011",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0004",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0008",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      }
+    ],
+    "inference_total_ms": 4.713124595582485,
+    "inference_mean_ms": 0.022443450455154692,
+    "api_cost_usd": 0.0
+  },
+  "comparison_subset": {
+    "accuracy": 0.8571428571428571,
+    "macro_f1": 0.8571428571428571,
+    "labels": [
+      "provider_timeout",
+      "insufficient_funds",
+      "authorization_failure",
+      "duplicate_payment",
+      "network_error",
+      "refund",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10
+      ]
+    ],
+    "per_class": {
+      "provider_timeout": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "insufficient_funds": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "authorization_failure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "duplicate_payment": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "network_error": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "refund": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1-score": 0.6666666666666666,
+        "support": 10.0
+      },
+      "unknown": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      }
+    },
+    "predictions": [
+      {
+        "message_id": "followup_request-authorization_failure-0002",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0010",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0012",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0013",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-authorization_failure-0015",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0003",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0006",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0007",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0008",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-duplicate_payment-0015",
+        "expected": "duplicate_payment",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0003",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0004",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0005",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0010",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-insufficient_funds-0011",
+        "expected": "insufficient_funds",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-network_error-0005",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-network_error-0008",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-network_error-0012",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-network_error-0013",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-network_error-0015",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0005",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0007",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0013",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0014",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-provider_timeout-0015",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "followup_request-refund-0001",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0002",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0007",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0013",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-refund-0015",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "followup_request-unknown-0001",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-unknown-0003",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-unknown-0006",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-unknown-0007",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "followup_request-unknown-0015",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0004",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0005",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0008",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0013",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-authorization_failure-0015",
+        "expected": "authorization_failure",
+        "predicted": "authorization_failure"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0001",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0006",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0009",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0011",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-duplicate_payment-0012",
+        "expected": "duplicate_payment",
+        "predicted": "duplicate_payment"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0001",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0004",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0007",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0012",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-insufficient_funds-0013",
+        "expected": "insufficient_funds",
+        "predicted": "insufficient_funds"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0005",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0011",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0012",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0013",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-network_error-0015",
+        "expected": "network_error",
+        "predicted": "network_error"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0003",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0007",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0010",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0011",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-provider_timeout-0014",
+        "expected": "provider_timeout",
+        "predicted": "provider_timeout"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0002",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0006",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0008",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0010",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-refund-0013",
+        "expected": "refund",
+        "predicted": "refund"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0004",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0005",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0007",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0012",
+        "expected": "unknown",
+        "predicted": "unknown"
+      },
+      {
+        "message_id": "reconciliation_note-unknown-0013",
+        "expected": "unknown",
+        "predicted": "unknown"
+      }
+    ],
+    "inference_total_ms": 1.5285834670066833,
+    "inference_mean_ms": 0.021836906671524048,
+    "api_cost_usd": 0.0
+  }
+}
