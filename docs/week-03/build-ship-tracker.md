@@ -9,8 +9,8 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 - Overall status: In progress
 - Current phase: Phase 4
 - Last evidence update: 2026-11-10
-- Main blocker: Offline adapter accepts non-string output_json; provider integration and live spending controls remain pending.
-- Next action: Phase 4 — enforce string-only output_json, pass offline tests, then wire provider and establish live allowance before evaluation.
+- Main blocker: None for the offline adapter. Provider integration and live spending controls remain pending.
+- Next action: Phase 4 — wire the provider, freeze settings and establish live allowance before held-out evaluation.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -21,7 +21,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
 | 2 | [Synthetic dataset and leakage checks](#phase-2) | Done | 1,050 rows; 70 templates; 195 tests pass; 70 shared test IDs frozen; no live calls required |
 | 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
-| 4 | [Structured LLM classifier](#phase-4) | In progress | Offline adapter reviewed; 211 tests initially pass; added two failing non-string output subcases; provider/live evaluation pending |
+| 4 | [Structured LLM classifier](#phase-4) | In progress | Offline adapter passes all 211 tests, including non-string output regression cases; provider/live evaluation pending |
 | 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
 | 6 | [Local ship and learning handoff](#phase-6) | Not started | — |
 
@@ -112,11 +112,11 @@ Status: In progress
 Files or links: experiments/llm_classifier.py; tests/test_llm_classifier.py; docs/week-03/llm-build.md
 Command / review procedure: ../.venv/bin/python -m unittest discover -s tests -q; focused classifier tests and bytes/bytearray response probes
 Dataset / prompt / model / policy versions (where relevant): Label policy v1; fixed seven-label prompt; mocked transport only
-Observed result / metrics: Original 211 tests pass. Added bytes and bytearray output_json subcases expose two failures within one test method: both are accepted, contrary to the documented string-only envelope. Other nine classifier tests pass.
+Observed result / metrics: All 211 tests pass, including all ten classifier test methods and the bytes/bytearray malformed-output subcases. String-only guard preserves usage on failure; UTF-8 JSON encoding is now inline.
 What this proves: Text-only request, usage validation/preservation, refusal/incomplete handling and schema/exclusive-outcome checks work for existing cases. Prompt matches label policy on source review.
 Limitations / unverified behavior: No live semantic evaluation, provider wiring, model/settings freeze or spending allowance; no Pylance run. Mocked tests do not establish prompt-injection resistance.
-Open question / blocker: Require output_json to be str before parsing; retain valid usage on failure.
-Next action: Fix string-only envelope guard and pass the expanded offline suite, then provider wiring and budgeted held-out evaluation within Phase 4.
+Open question / blocker: No offline adapter blockers. Provider wiring and live evaluation remain unverified.
+Next action: Provider wiring and budgeted held-out evaluation within Phase 4; freeze prompt/model/settings before test execution.
 ```
 
 <a id="phase-5"></a>
@@ -221,6 +221,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-06 | Phase 3 | Review / verification | Classical baseline Done; no core code modified | 201 tests; saved source hash matches; CLI predictions reproduced; overwrite refused; full test 180/210 and common subset 60/70 | Phase 4 structured classifier and spending controls |
 
 | 2026-11-10 | Phase 4 | Offline review | Adapter and prompt reviewed; phase In progress | 211 tests initially pass; expanded malformed-output test exposes bytes/bytearray acceptance | Add string guard, then provider wiring and live controls |
+
+| 2026-11-10 | Phase 4 | Follow-up review | Offline adapter passes; phase remains In progress | 211 tests pass including non-string output subcases; git diff --check clean | Provider wiring, frozen settings and spending controls |
 
 ## Definition of done
 
