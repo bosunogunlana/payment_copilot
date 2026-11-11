@@ -1,4 +1,4 @@
-"""OpenAI structured-output transport for the payment diagnosis adapter."""
+"""OpenAI structured-output transport"""
 
 from copy import deepcopy
 from typing import Any
@@ -28,23 +28,22 @@ class OpenAITransport(OpenAIClientBase):
         Raises:
             ValueError: If max_output_tokens is nonpositive.
         """
-        if max_output_tokens <= 0:
-            raise ValueError("max_output_token must be positive.")
+        if type(max_output_tokens) is not int or max_output_tokens <= 0:
+            raise ValueError("max_output_token must be positive integer.")
 
         self.max_output_tokens = max_output_tokens
         super().__init__(client=client)
         self.model = model
 
     def __call__(self, payload: dict[str, Any]) -> object:
-        """Make one SDK request and return the normalized diagnosis envelope.
+        """Make one SDK request and return the normalized response envelope.
 
         Args:
             payload: Application-owned mapping containing system_instruction,
                 input_json and output_schema. The schema must describe the
-                diagnosis object, including its likely_cause property. A deep
-                copy is adapted for strict output without mutating the input:
-                all properties are required, extra properties are forbidden,
-                and likely_cause loses its default while retaining nullability.
+                response object. A deep copy is adapted for strict output
+                without mutating the input: all properties are required,
+                extra properties are forbidden.
 
         Returns:
             A mapping with status, refusal, output_json and usage. output_json
@@ -64,12 +63,14 @@ class OpenAITransport(OpenAIClientBase):
         schema = deepcopy(payload["output_schema"])
         schema["additionalProperties"] = False
         schema["required"] = list(schema["properties"])
-        schema["properties"]["likely_cause"].pop("default", None)
+
+        for property_schema in schema["properties"].values():
+            property_schema.pop("default", None)
 
         text_format = {
             "format": {
                 "type": "json_schema",
-                "name": "payment_diagnosis",
+                "name": "payment_issue_triage",
                 "strict": True,
                 "schema": schema,
             }
@@ -85,9 +86,9 @@ class OpenAITransport(OpenAIClientBase):
                 store=False,
             )
         except APITimeoutError as exc:
-            raise TimeoutError("Diagnosis request timed out.") from exc
+            raise TimeoutError("Request timed out.") from exc
         except APIError as exc:
-            raise ConnectionError("Diagnosis request failed") from exc
+            raise ConnectionError("Request failed") from exc
 
         usage = getattr(response, "usage", None)
         usage_json = {"input_tokens": None, "output_tokens": None}
@@ -106,7 +107,7 @@ class OpenAITransport(OpenAIClientBase):
             }
 
         if response.status != "completed":
-            raise ConnectionError("Diagnosis response did not complete")
+            raise ConnectionError("Response is not complete")
 
         text_parts: list[str] = []
 
