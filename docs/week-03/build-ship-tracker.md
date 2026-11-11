@@ -8,7 +8,7 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 
 - Overall status: In progress
 - Current phase: Phase 4
-- Last evidence update: 2026-11-10
+- Last evidence update: 2026-11-11
 - Main blocker: None for the offline adapter. Provider integration and live spending controls remain pending.
 - Next action: Phase 4 — wire the provider, freeze settings and establish live allowance before held-out evaluation.
 
@@ -223,6 +223,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-10 | Phase 4 | Offline review | Adapter and prompt reviewed; phase In progress | 211 tests initially pass; expanded malformed-output test exposes bytes/bytearray acceptance | Add string guard, then provider wiring and live controls |
 
 | 2026-11-10 | Phase 4 | Follow-up review | Offline adapter passes; phase remains In progress | 211 tests pass including non-string output subcases; git diff --check clean | Provider wiring, frozen settings and spending controls |
+
+| 2026-11-11 | Phase 4 | Collector-only review | Reviewed collect(); CLI explicitly excluded | Original seven collector tests pass; added per-record unknown-cost assertions expose two failures: missing usage emits cost "0" instead of null | Set record cost only when usage exists; CLI remains separate unfinished work |
 
 ## Definition of done
 
