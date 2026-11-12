@@ -9,8 +9,8 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 - Overall status: In progress
 - Current phase: Phase 4
 - Last evidence update: 2026-11-11
-- Main blocker: None for the offline adapter. Provider integration and live spending controls remain pending.
-- Next action: Phase 4 — wire the provider, freeze settings and establish live allowance before held-out evaluation.
+- Main blocker: Live predictions verified, but saved token rates understate standard pricing; cost evidence needs an offline correction.
+- Next action: Correct documented rates and derive corrected cost evidence from existing tokens; no new API calls needed.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -21,7 +21,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
 | 2 | [Synthetic dataset and leakage checks](#phase-2) | Done | 1,050 rows; 70 templates; 195 tests pass; 70 shared test IDs frozen; no live calls required |
 | 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
-| 4 | [Structured LLM classifier](#phase-4) | In progress | Offline adapter passes all 211 tests, including non-string output regression cases; provider/live evaluation pending |
+| 4 | [Structured LLM classifier](#phase-4) | In progress | 224 tests pass; saved 70/70 live predictions and source hashes verified; pricing correction pending |
 | 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
 | 6 | [Local ship and learning handoff](#phase-6) | Not started | — |
 
@@ -100,23 +100,23 @@ Next action: Phase 4 structured LLM classification; preserve frozen comparison I
 
 ### Phase 4 — Structured LLM classifier
 
-- [ ] Request and validate the seven-label structured output.
-- [ ] Handle refusals, invalid outputs and unavailable responses explicitly.
-- [ ] Freeze prompt and settings before held-out evaluation.
+- [x] Request and validate the seven-label structured output.
+- [x] Handle refusals, invalid outputs and unavailable responses explicitly.
+- [x] Freeze prompt and settings before held-out evaluation.
 - [ ] Set a spending allowance and use the same held-out subset as the classical baseline.
 
 Evidence / notes:
 
 ```text
 Status: In progress
-Files or links: experiments/llm_classifier.py; tests/test_llm_classifier.py; docs/week-03/llm-build.md
-Command / review procedure: ../.venv/bin/python -m unittest discover -s tests -q; focused classifier tests and bytes/bytearray response probes
-Dataset / prompt / model / policy versions (where relevant): Label policy v1; fixed seven-label prompt; mocked transport only
-Observed result / metrics: All 211 tests pass, including all ten classifier test methods and the bytes/bytearray malformed-output subcases. String-only guard preserves usage on failure; UTF-8 JSON encoding is now inline.
-What this proves: Text-only request, usage validation/preservation, refusal/incomplete handling and schema/exclusive-outcome checks work for existing cases. Prompt matches label policy on source review.
-Limitations / unverified behavior: No live semantic evaluation, provider wiring, model/settings freeze or spending allowance; no Pylance run. Mocked tests do not establish prompt-injection resistance.
-Open question / blocker: No offline adapter blockers. Provider wiring and live evaluation remain unverified.
-Next action: Provider wiring and budgeted held-out evaluation within Phase 4; freeze prompt/model/settings before test execution.
+Files or links: experiments/llm_classifier.py; app/clients/openai_transport.py; evals/collect_classification.py; tests/test_classification_transport.py; tests/test_collect_classification.py; evals/reports/week3-llm-01.json; evals/reports/week3-llm-01.rows.jsonl
+Command / review procedure: ../.venv/bin/python -m unittest discover -s tests -q; saved row/summary arithmetic and ID/hash checks; mocked no-key dry-run; official pricing verification
+Dataset / prompt / model / policy versions (where relevant): Frozen Phase 2 70-ID subset; model gpt-6-luna; saved prompt/schema/source hashes match current code; saved budget USD 5, reserve USD 0.01; no new requests made during review
+Observed result / metrics: 224 tests pass. Saved run: 70 attempted, 70 schema-valid/correct, zero failures/skips; input 38,375 tokens, output 2,131; mean end-to-end classification 1,092.98ms. All 70 unique IDs match frozen subset order. Dry-run plans 70 with no client or files.
+What this proves: Provider composition, held-out prediction capture, progress/evidence persistence and current-source provenance. Saved counts, tokens, latency and supplied-rate cost arithmetic agree with records.
+Limitations / unverified behavior: Saved rates USD 0.001 input/0.01 output per million differ from verified standard gpt-6-luna pricing USD 0.10/0.50. Saved estimate USD 0.000059685 is not suitable for comparison; corrected uncached standard estimate USD 0.004903, excluding discounts/premiums. Historical invoice not verified. Synthetic template variants limit generalization claims.
+Open question / blocker: Correct docstring rates; preserve original report and create a clearly marked offline cost correction from existing usage. No rerun needed.
+Next action: Finish cost-evidence correction, then close Phase 4 and proceed to Phase 5 error analysis.
 ```
 
 <a id="phase-5"></a>
@@ -225,6 +225,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-10 | Phase 4 | Follow-up review | Offline adapter passes; phase remains In progress | 211 tests pass including non-string output subcases; git diff --check clean | Provider wiring, frozen settings and spending controls |
 
 | 2026-11-11 | Phase 4 | Collector-only review | Reviewed collect(); CLI explicitly excluded | Original seven collector tests pass; added per-record unknown-cost assertions expose two failures: missing usage emits cost "0" instead of null | Set record cost only when usage exists; CLI remains separate unfinished work |
+
+| 2026-11-11 | Phase 4 | CLI / saved-run review | Provider/collector behavior verified; pricing evidence needs correction | 224 tests; 70/70 correct, no skips/errors; hashes and arithmetic verified; standard uncached estimate USD 0.004903 | Correct cost evidence offline; preserve original run |
 
 ## Definition of done
 
