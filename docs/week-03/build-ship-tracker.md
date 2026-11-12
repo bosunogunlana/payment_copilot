@@ -7,10 +7,10 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 ## Current status
 
 - Overall status: In progress
-- Current phase: Phase 4
+- Current phase: Phase 5
 - Last evidence update: 2026-11-11
-- Main blocker: Live predictions verified, but saved token rates understate standard pricing; cost evidence needs an offline correction.
-- Next action: Correct documented rates and derive corrected cost evidence from existing tokens; no new API calls needed.
+- Main blocker: None for Phase 4. Nonblocking collector command example still contains old rates.
+- Next action: Phase 5 — compare frozen predictions, inspect costly false positives and write the deployment recommendation; use run 02 costs.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -21,7 +21,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 1 | [Label and split contract](#phase-1) | Done | 189 tests pass; seven-label policy and hashed 7/1/2 family manifest verified |
 | 2 | [Synthetic dataset and leakage checks](#phase-2) | Done | 1,050 rows; 70 templates; 195 tests pass; 70 shared test IDs frozen; no live calls required |
 | 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
-| 4 | [Structured LLM classifier](#phase-4) | In progress | 224 tests pass; saved 70/70 live predictions and source hashes verified; pricing correction pending |
+| 4 | [Structured LLM classifier](#phase-4) | Done | 224 tests; run 02 scores 70/70 with corrected rates, USD 0.0049045 estimate and 1.193s mean latency |
 | 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
 | 6 | [Local ship and learning handoff](#phase-6) | Not started | — |
 
@@ -103,20 +103,20 @@ Next action: Phase 4 structured LLM classification; preserve frozen comparison I
 - [x] Request and validate the seven-label structured output.
 - [x] Handle refusals, invalid outputs and unavailable responses explicitly.
 - [x] Freeze prompt and settings before held-out evaluation.
-- [ ] Set a spending allowance and use the same held-out subset as the classical baseline.
+- [x] Set a spending allowance and use the same held-out subset as the classical baseline.
 
 Evidence / notes:
 
 ```text
-Status: In progress
-Files or links: experiments/llm_classifier.py; app/clients/openai_transport.py; evals/collect_classification.py; tests/test_classification_transport.py; tests/test_collect_classification.py; evals/reports/week3-llm-01.json; evals/reports/week3-llm-01.rows.jsonl
+Status: Done
+Files or links: experiments/llm_classifier.py; app/clients/openai_transport.py; evals/collect_classification.py; tests/test_classification_transport.py; tests/test_collect_classification.py; evals/reports/week3-llm-02.json; evals/reports/week3-llm-02.rows.jsonl; original run 01 preserved
 Command / review procedure: ../.venv/bin/python -m unittest discover -s tests -q; saved row/summary arithmetic and ID/hash checks; mocked no-key dry-run; official pricing verification
-Dataset / prompt / model / policy versions (where relevant): Frozen Phase 2 70-ID subset; model gpt-6-luna; saved prompt/schema/source hashes match current code; saved budget USD 5, reserve USD 0.01; no new requests made during review
-Observed result / metrics: 224 tests pass. Saved run: 70 attempted, 70 schema-valid/correct, zero failures/skips; input 38,375 tokens, output 2,131; mean end-to-end classification 1,092.98ms. All 70 unique IDs match frozen subset order. Dry-run plans 70 with no client or files.
+Dataset / prompt / model / policy versions (where relevant): Frozen Phase 2 70-ID subset; model gpt-6-luna; saved classifier/collector/base hashes match current code; transport hash matches committed HEAD, with only a docstring difference in working copy; saved budget USD 5, reserve USD 0.01; no new requests made during review
+Observed result / metrics: 224 tests pass. Saved run: 70 attempted, 70 schema-valid/correct, zero failures/skips; input 38,375 tokens, output 2,134; mean end-to-end classification 1,193.38ms. All 70 unique IDs match frozen subset order. Dry-run plans 70 with no client or files.
 What this proves: Provider composition, held-out prediction capture, progress/evidence persistence and current-source provenance. Saved counts, tokens, latency and supplied-rate cost arithmetic agree with records.
-Limitations / unverified behavior: Saved rates USD 0.001 input/0.01 output per million differ from verified standard gpt-6-luna pricing USD 0.10/0.50. Saved estimate USD 0.000059685 is not suitable for comparison; corrected uncached standard estimate USD 0.004903, excluding discounts/premiums. Historical invoice not verified. Synthetic template variants limit generalization claims.
-Open question / blocker: Correct docstring rates; preserve original report and create a clearly marked offline cost correction from existing usage. No rerun needed.
-Next action: Finish cost-evidence correction, then close Phase 4 and proceed to Phase 5 error analysis.
+Limitations / unverified behavior: Run 02 uses USD 0.10 input/0.50 output per million; estimated cost USD 0.0049045 verified from token counts. Use run 02 for comparison; original run 01 used incorrect rates and is retained as historical evidence. Estimates exclude cache discounts/account premiums, not invoices. Collector docstring still lists old rates; nonblocking cleanup. Synthetic variants limit generalization claims.
+Open question / blocker: None for Phase 4. Correct stale command example without rerunning the API.
+Next action: Phase 5 error analysis and deployment recommendation using classical report and LLM run 02.
 ```
 
 <a id="phase-5"></a>
@@ -172,7 +172,7 @@ Paths below are relative to the project root; they are target artifacts, not cla
 | Curriculum deliverable | Primary phase | Status | Evidence |
 | --- | --- | --- | --- |
 | `experiments/classical_classifier.py` | 3 | Done | 201 tests; CLI and saved report reproduced |
-| `experiments/llm_classifier.py` | 4 | Not started | — |
+| `experiments/llm_classifier.py` | 4 | Done | 224 tests; frozen live run 02 records 70/70 correct |
 | `data/payment_issues.csv` | 2 | Done | 1,050 validated rows; dataset hash and template/row provenance saved |
 | `docs/learning-notes/classifier-comparison.md` | 5 | Not started | — |
 
@@ -185,7 +185,7 @@ Use the plan’s phase checks to enumerate individual cases. Add one row per fai
 | Case / experiment | Dataset or fixture ID | Test / eval command | Expected outcome | Observed outcome / evidence | Status |
 | --- | --- | --- | --- | --- | --- |
 | Template-family train/test leakage | — | — | Define from phase acceptance checks | — | Not started |
-| Invalid or refused LLM classification | — | — | Define from phase acceptance checks | — | Not started |
+| Invalid or refused LLM classification | Mocked classifier/provider cases | Full unittest suite | Explicit errors; retain usage; no fabricated unknown | Tests pass; no errors in live run 02 | Done |
 | Costly false positive by class | — | — | Define from phase acceptance checks | — | Not started |
 | Validation versus held-out performance | Frozen family splits | Classical CLI + 201 tests | Select on validation; report held-out results | Validation macro-F1 1.0; test 0.8571; 30 refund false positives | Done |
 
@@ -227,6 +227,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-11 | Phase 4 | Collector-only review | Reviewed collect(); CLI explicitly excluded | Original seven collector tests pass; added per-record unknown-cost assertions expose two failures: missing usage emits cost "0" instead of null | Set record cost only when usage exists; CLI remains separate unfinished work |
 
 | 2026-11-11 | Phase 4 | CLI / saved-run review | Provider/collector behavior verified; pricing evidence needs correction | 224 tests; 70/70 correct, no skips/errors; hashes and arithmetic verified; standard uncached estimate USD 0.004903 | Correct cost evidence offline; preserve original run |
+
+| 2026-11-11 | Phase 4 | Follow-up review | Phase 4 Done; corrected-price live run 02 verified | 224 tests; 70 unique frozen IDs, 70/70 correct; USD 0.0049045 estimated; 1.193s mean; transport source matches HEAD plus docstring-only working edit | Phase 5 comparison; stale command rates are nonblocking cleanup |
 
 ## Definition of done
 
