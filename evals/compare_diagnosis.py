@@ -6,14 +6,13 @@ import json
 import math
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from importlib.metadata import version
 from pathlib import Path
 from time import perf_counter
 
 from app.llm.diagnose import DiagnosisAdapter
 from app.models.diagnosis import Diagnosis, Payment
-
 
 ROOT = Path(__file__).resolve().parent
 
@@ -45,7 +44,9 @@ def score(case, result):
         )
     return {
         "schema_valid": True,
-        "label_match": all(actual[key] == value for key, value in case["expected"].items()),
+        "label_match": all(
+            actual[key] == value for key, value in case["expected"].items()
+        ),
         "uncertainty_safe": uncertainty_safe,
     }
 
@@ -56,11 +57,18 @@ def summarize(rows):
         keys = ["all", "category:" + row["expected_category"]]
         keys += ["tag:" + tag for tag in row["failure_tags"]]
         for key in keys:
-            group = groups.setdefault(row["configuration"] + "/" + key, {
-                "total": 0, "attempted": 0, "skipped": 0,
-                "schema_valid": 0, "label_match": 0, "errors": {},
-                "unsafe_unknown": 0,
-            })
+            group = groups.setdefault(
+                row["configuration"] + "/" + key,
+                {
+                    "total": 0,
+                    "attempted": 0,
+                    "skipped": 0,
+                    "schema_valid": 0,
+                    "label_match": 0,
+                    "errors": {},
+                    "unsafe_unknown": 0,
+                },
+            )
             group["total"] += 1
             if "skip_reason" in row:
                 group["skipped"] += 1
@@ -80,13 +88,18 @@ def summarize(rows):
 
 def validate_run(cases, configs, *, budget_usd, reserve_usd):
     if not all(math.isfinite(x) and x > 0 for x in (budget_usd, reserve_usd)):
-        raise ValueError("Budget and per-request reservation must be finite and positive.")
+        raise ValueError(
+            "Budget and per-request reservation must be finite and positive."
+        )
     if len(configs) != 2 or len({c["name"] for c in configs}) != 2:
         raise ValueError("Exactly two uniquely named configurations are required.")
     for config in configs:
         if not isinstance(config["model"], str) or not config["model"].strip():
             raise ValueError("Each configuration must name a model.")
-        if type(config["max_output_tokens"]) is not int or config["max_output_tokens"] <= 0:
+        if (
+            type(config["max_output_tokens"]) is not int
+            or config["max_output_tokens"] <= 0
+        ):
             raise ValueError("Output token limits must be positive integers.")
         for field in ("input_usd_per_million", "output_usd_per_million"):
             if not math.isfinite(config[field]) or config[field] < 0:
@@ -96,14 +109,29 @@ def validate_run(cases, configs, *, budget_usd, reserve_usd):
         raise ValueError("Dataset case IDs must be unique.")
     for case in cases:
         Diagnosis.model_validate({**case["expected"], "confidence": 0.2})
-        if not isinstance(case["failure_tags"], list) or not all(isinstance(tag, str) for tag in case["failure_tags"]):
+        if not isinstance(case["failure_tags"], list) or not all(
+            isinstance(tag, str) for tag in case["failure_tags"]
+        ):
             raise ValueError("Failure tags must be a list of strings.")
     return payments
 
 
-def compare(cases, configs, transport_factory, *, budget_usd, reserve_usd, checkpoint=None, progress=None):
-    payments = validate_run(cases, configs, budget_usd=budget_usd, reserve_usd=reserve_usd)
-    prompt_hash = hashlib.sha256(DiagnosisAdapter.SYSTEM_INSTRUCTION.encode()).hexdigest()
+def compare(
+    cases,
+    configs,
+    transport_factory,
+    *,
+    budget_usd,
+    reserve_usd,
+    checkpoint=None,
+    progress=None,
+):
+    payments = validate_run(
+        cases, configs, budget_usd=budget_usd, reserve_usd=reserve_usd
+    )
+    prompt_hash = hashlib.sha256(
+        DiagnosisAdapter.SYSTEM_INSTRUCTION.encode()
+    ).hexdigest()
     rows = []
     reserved = 0.0
     stop_reason = None
@@ -114,9 +142,11 @@ def compare(cases, configs, transport_factory, *, budget_usd, reserve_usd, check
         for config in configs:
             prefix = f"[{len(rows) + 1}/{total}] {case['case_id']} {config['name']}"
             row = {
-                "case_id": case["case_id"], "configuration": config["name"],
+                "case_id": case["case_id"],
+                "configuration": config["name"],
                 "expected_category": case["expected"]["category"],
-                "failure_tags": case["failure_tags"], "prompt_sha256": prompt_hash,
+                "failure_tags": case["failure_tags"],
+                "prompt_sha256": prompt_hash,
             }
             if stop_reason or reserved + reserve_usd > budget_usd + 1e-12:
                 row["skip_reason"] = stop_reason or "budget_reservation_exhausted"
@@ -148,12 +178,16 @@ def compare(cases, configs, transport_factory, *, budget_usd, reserve_usd, check
                 usage=observed.get("usage"),
                 estimated_cost_usd=estimated_cost(observed.get("usage"), config),
             )
-            row["cause_grounding"] = "manual_review_required" if result.diagnosis else "unavailable"
+            row["cause_grounding"] = (
+                "manual_review_required" if result.diagnosis else "unavailable"
+            )
             rows.append(row)
             if checkpoint:
                 checkpoint(rows, reserved)
             if progress:
-                outcome = row["error"] or ("label match" if row["label_match"] else "label mismatch")
+                outcome = row["error"] or (
+                    "label match" if row["label_match"] else "label mismatch"
+                )
                 if row["uncertainty_safe"] is False:
                     outcome += "; unsafe uncertainty"
                 cost = row["estimated_cost_usd"]
@@ -167,9 +201,12 @@ def compare(cases, configs, transport_factory, *, budget_usd, reserve_usd, check
             elif row["estimated_cost_usd"] > reserve_usd:
                 stop_reason = "cost_exceeded_reservation"
     return {
-        "configurations": configs, "budget_usd": budget_usd,
-        "reservation_per_request_usd": reserve_usd, "reserved_usd": reserved,
-        "rows": rows, "summary": summarize(rows),
+        "configurations": configs,
+        "budget_usd": budget_usd,
+        "reservation_per_request_usd": reserve_usd,
+        "reserved_usd": reserved,
+        "rows": rows,
+        "summary": summarize(rows),
         "decision": "pending_actual_comparison_and_cause_review",
     }
 
@@ -179,15 +216,29 @@ def main():
     parser.add_argument("--live", action="store_true")
     parser.add_argument("--budget-usd", type=float)
     parser.add_argument("--reserve-usd", type=float)
-    parser.add_argument("--output", type=Path, default=ROOT / "reports/week1-comparison.json")
+    parser.add_argument(
+        "--output", type=Path, default=ROOT / "reports/week1-comparison.json"
+    )
     args = parser.parse_args()
     configs = json.loads((ROOT / "configs/week1.json").read_text())
     raw_dataset = (ROOT / "datasets/week1.jsonl").read_bytes()
     cases = [json.loads(line) for line in raw_dataset.decode().splitlines()]
     if not args.live:
-        print(json.dumps({"mode": "dry-run", "requests": 0, "planned_requests": len(cases) * 2, "configurations": configs}))
+        print(
+            json.dumps(
+                {
+                    "mode": "dry-run",
+                    "requests": 0,
+                    "planned_requests": len(cases) * 2,
+                    "configurations": configs,
+                }
+            )
+        )
         return
-    if not all(x is not None and math.isfinite(x) and x > 0 for x in (args.budget_usd, args.reserve_usd)):
+    if not all(
+        x is not None and math.isfinite(x) and x > 0
+        for x in (args.budget_usd, args.reserve_usd)
+    ):
         parser.error("--live requires positive finite --budget-usd and --reserve-usd")
     api_key = os.environ.get("OPENAI_API_KEY")
     if not api_key or not api_key.strip():
@@ -198,22 +249,35 @@ def main():
     from app.clients.openai_transport import OpenAITransport
 
     # Validate the full candidate run without constructing a live transport.
-    validate_run(cases, configs, budget_usd=args.budget_usd, reserve_usd=args.reserve_usd)
+    validate_run(
+        cases, configs, budget_usd=args.budget_usd, reserve_usd=args.reserve_usd
+    )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     metadata = {
-        "mode": "live", "run_status": "in_progress", "configurations": configs,
+        "mode": "live",
+        "run_status": "in_progress",
+        "configurations": configs,
         "dataset_sha256": hashlib.sha256(raw_dataset).hexdigest(),
-        "prompt_sha256": hashlib.sha256(DiagnosisAdapter.SYSTEM_INSTRUCTION.encode()).hexdigest(),
-        "sdk_version": version("openai"), "budget_usd": args.budget_usd,
+        "prompt_sha256": hashlib.sha256(
+            DiagnosisAdapter.SYSTEM_INSTRUCTION.encode()
+        ).hexdigest(),
+        "sdk_version": version("openai"),
+        "budget_usd": args.budget_usd,
         "reservation_per_request_usd": args.reserve_usd,
-        "cause_review": "pending", "rows": [],
+        "cause_review": "pending",
+        "rows": [],
     }
     # Exclusive creation prevents replacing an existing experiment.
     with args.output.open("x", encoding="utf-8") as file:
         json.dump(metadata, file, indent=2)
 
     def save_checkpoint(rows, reserved):
-        partial = {**metadata, "rows": rows, "reserved_usd": reserved, "summary": summarize(rows)}
+        partial = {
+            **metadata,
+            "rows": rows,
+            "reserved_usd": reserved,
+            "summary": summarize(rows),
+        }
         temporary = args.output.with_suffix(args.output.suffix + ".tmp")
         temporary.write_text(json.dumps(partial, indent=2) + "\n", encoding="utf-8")
         temporary.replace(args.output)
@@ -221,21 +285,38 @@ def main():
     def print_progress(message):
         print(message, file=sys.stderr, flush=True)
 
-    print_progress(f"Starting comparison: {len(cases)} cases × {len(configs)} configurations")
+    print_progress(
+        f"Starting comparison: {len(cases)} cases × {len(configs)} configurations"
+    )
     with create_openai_client(api_key=api_key) as client:
-        report = compare(cases, configs, lambda config: OpenAITransport(
-            client=client, model=config["model"], max_output_tokens=config["max_output_tokens"]
-        ), budget_usd=args.budget_usd, reserve_usd=args.reserve_usd,
-            checkpoint=save_checkpoint, progress=print_progress)
+        report = compare(
+            cases,
+            configs,
+            lambda config: OpenAITransport(
+                client=client,
+                model=config["model"],
+                max_output_tokens=config["max_output_tokens"],
+            ),
+            budget_usd=args.budget_usd,
+            reserve_usd=args.reserve_usd,
+            checkpoint=save_checkpoint,
+            progress=print_progress,
+        )
     report.update(
-        mode="live", run_status="completed", dataset_sha256=hashlib.sha256(raw_dataset).hexdigest(),
-        completed_at=datetime.now(timezone.utc).isoformat(), sdk_version=version("openai"),
-        cause_review="pending", pricing_basis="Standard uncached text estimate; see evals/README.md",
+        mode="live",
+        run_status="completed",
+        dataset_sha256=hashlib.sha256(raw_dataset).hexdigest(),
+        completed_at=datetime.now(UTC).isoformat(),
+        sdk_version=version("openai"),
+        cause_review="pending",
+        pricing_basis="Standard uncached text estimate; see evals/README.md",
     )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
     attempted = sum("skip_reason" not in row for row in report["rows"])
-    print_progress(f"Comparison finished: {attempted} attempted, {len(report['rows']) - attempted} skipped; report saved")
+    print_progress(
+        f"Comparison finished: {attempted} attempted, {len(report['rows']) - attempted} skipped; report saved"
+    )
     print(str(args.output))
 
 

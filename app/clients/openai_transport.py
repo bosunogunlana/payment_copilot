@@ -9,14 +9,14 @@ from app.clients.base import Models, OpenAIClientBase
 
 
 class OpenAITransport(OpenAIClientBase):
-    """Send diagnosis requests and normalize provider responses.
+    """Send diagnosis/classification requests and normalize provider responses.
 
-    DiagnosisAdapter supplies the prompt, payment input and diagnosis schema.
+    Request Adapter supplies the prompt, input and schema.
     This transport prepares the schema and extracts output text; parsing and
-    validating the resulting diagnosis remain the adapter's responsibility.
+    validating the resulting response remain the adapter's responsibility.
 
     The injected SDK client controls network timeouts and SDK retries. This
-    class adds no retry loop and does not close the client. It handles diagnosis
+    class adds no retry loop and does not close the client. It handles response
     structured output; tool-call conversations use OpenAIToolClient instead.
     """
 
