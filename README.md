@@ -16,12 +16,13 @@ has been verified with Python 3.13:
 
 ```sh
 python3.13 -m venv .venv
-.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m pip install -r requirements-classical.txt
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`requirements.txt` pins direct dependencies; transitive dependencies are not
-locked. Keep API credentials in your shell environment, outside source control.
+`requirements.txt` contains the base runtime dependencies;
+`requirements-classical.txt` adds dependencies needed by the current full test
+suite. Both pin direct dependencies; transitive dependencies are not locked. Keep API credentials in your shell environment, outside source control.
 Live model calls require an explicit spending allowance; see the relevant weekly
 guide before running them.
 
@@ -47,6 +48,7 @@ for phased plans and evidence trackers for all 16 weeks.
 | --- | --- | --- | --- |
 | 01 — Models, prompting, and structured output | [Local diagnosis and evaluation](docs/week-01/local-guide.md) | [Plan](docs/week-01/build-ship.md) | [Tracker](docs/week-01/build-ship-tracker.md) |
 | 02 — Function calling and tool design | [Local tools and evaluation](docs/week-02/local-guide.md) | [Plan](docs/week-02/build-ship.md) | [Tracker](docs/week-02/build-ship-tracker.md) |
+| 03 — Practical machine-learning foundations | [Local classification and verification](docs/week-03/local-guide.md) | [Plan](docs/week-03/build-ship.md) | [Tracker](docs/week-03/build-ship-tracker.md) |
 
 Week-specific commands, model settings, results, and learning notes belong in
 the corresponding guide. The [learning assistant instructions](docs/LEARNING-ASSISTANT-PROMPT.md)

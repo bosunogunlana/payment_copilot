@@ -201,14 +201,15 @@ Stay within this phase; advance when its checklist is supported by evidence. Ret
 
 ### Goal
 
-Package the week’s evidence so another learner can reproduce the slice.
+Package the existing implementation and Phase 5 analysis for local reproduction.
+This is a packaging check, not another analysis or writing assignment.
 
 ### Expected outcome and completion checklist
 
 - [ ] Document setup and exact offline/test/eval commands from the project root.
 - [ ] Verify the slice from a clean source checkout and record dependency/environment limitations.
 - [ ] Complete the deliverable inventory and curriculum exit-criteria evidence below.
-- [ ] Write the engineering note with a deliberate failure, measured tradeoff, limitations and next smallest action.
+- [ ] Reuse the accepted Phase 5 comparison note as the engineering explanation; link tested failure behavior and verification evidence from the local guide.
 
 ### Primary files
 
@@ -216,7 +217,10 @@ Use the preceding phases’ artifacts and their acceptance tests; avoid creating
 
 ### Walkthrough needed
 
-Explain the contract and data flow for local ship and learning handoff, which existing boundary to extend, and why each failure or measurement belongs in this phase. Use interfaces and pseudocode; keep implementation learner-owned.
+Use [the local guide](local-guide.md) for commands and evidence. No new core
+code, second essay, retraining or paid evaluation is required. Reuse existing
+acceptance tests and Phase 5 explanations; record the verified commit and
+dependency limitations.
 
 ### Acceptance evidence and exit gate
 

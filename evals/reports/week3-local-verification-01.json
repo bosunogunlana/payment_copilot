@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "status": "passed",
+  "commit": "1232883eb175f1573afdb86112e732ff986805da",
+  "verified_at": "2026-12-01T05:56:45.484461+00:00",
+  "working_tree_status": [
+    "?? evals/verify_week3.py"
+  ],
+  "verification_scope": "Committed HEAD exported via git archive; uncommitted files excluded",
+  "verifier_sha256": "320bb9c2409aec5aba643eb21a20a7df94c01690825627233a2452048a3a29f6",
+  "python": "3.13.2 (main, Feb  4 2025, 14:51:09) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "dependencies": {
+    "openai": "3.5.0",
+    "pydantic": "2.13.4",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "limitations": [
+    "Existing interpreter and dependencies reused; no fresh dependency installation verified.",
+    "Direct dependency pins only; transitive dependencies are not locked.",
+    "Saved LLM evidence checked offline; no new provider requests or live repeatability claim.",
+    "An archived source tree is tested, not a fresh environment or browser curriculum state."
+  ],
+  "checks": [
+    {
+      "name": "full_suite",
+      "command": [
+        "/Users/bosun/Desktop/Projects/ai_engineering/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "usage: python -m unittest [-h] [--live] [--acknowledge-spend] [--model MODEL]\n                          [--output OUTPUT]\n                          [--max-output-tokens MAX_OUTPUT_TOKENS]\n                          [--budget-usd BUDGET_USD]\n                          [--reserve-usd RESERVE_USD]\n                          [--input-usd-per-million INPUT_USD_PER_MILLION]\n                          [--output-usd-per-million OUTPUT_USD_PER_MILLION]\npython -m unittest: error: --live requires --acknowledge-spend\n----------------------------------------------------------------------\nRan 230 tests in 1.506s\n\nOK\n"
+    },
+    {
+      "name": "dataset_generation",
+      "command": [
+        "/Users/bosun/Desktop/Projects/ai_engineering/.venv/bin/python",
+        "-m",
+        "evals.generate_payment_issues",
+        "--output-dir",
+        "/var/folders/12/fl7hpkds7ln6yl9mk20nwvvw0000gn/T/week3-source-htmko60k/generated"
+      ],
+      "exit_code": 0,
+      "stdout": "{\"rows\": 1050, \"templates\": 70, \"split_counts\": {\"train\": 735, \"validation\": 105, \"test\": 210}, \"comparison_rows\": 70, \"dataset_sha256\": \"d5571e71fae41998939145ab57db47d69a0710bf8c85613c4c0c15870473e621\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "frozen_dataset_bytes",
+      "matched_files": 3,
+      "passed": true
+    },
+    {
+      "name": "classical_rerun",
+      "command": [
+        "/Users/bosun/Desktop/Projects/ai_engineering/.venv/bin/python",
+        "-m",
+        "experiments.classical_classifier",
+        "--output",
+        "/var/folders/12/fl7hpkds7ln6yl9mk20nwvvw0000gn/T/week3-source-htmko60k/classical.json"
+      ],
+      "exit_code": 0,
+      "stdout": "Selected C: 0.1\nTest accuracy: 0.857\nTest macro-F1: 0.857\nReport: /var/folders/12/fl7hpkds7ln6yl9mk20nwvvw0000gn/T/week3-source-htmko60k/classical.json\n",
+      "stderr": ""
+    },
+    {
+      "name": "classical_predictions_and_metrics",
+      "passed": true
+    },
+    {
+      "name": "saved_comparison",
+      "command": [
+        "/Users/bosun/Desktop/Projects/ai_engineering/.venv/bin/python",
+        "-m",
+        "evals.compare_classifiers",
+        "--output",
+        "/var/folders/12/fl7hpkds7ln6yl9mk20nwvvw0000gn/T/week3-source-htmko60k/comparison.json"
+      ],
+      "exit_code": 0,
+      "stdout": "classical: 60/70, macro-F1=0.8571\nllm: 70/70, macro-F1=1.0000\nDisagreements: 10; report: /var/folders/12/fl7hpkds7ln6yl9mk20nwvvw0000gn/T/week3-source-htmko60k/comparison.json\n",
+      "stderr": ""
+    },
+    {
+      "name": "comparison_metrics_reproduced",
+      "passed": true
+    },
+    {
+      "name": "collector_dry_run",
+      "command": [
+        "/Users/bosun/Desktop/Projects/ai_engineering/.venv/bin/python",
+        "-m",
+        "evals.collect_classification",
+        "--output",
+        "/var/folders/12/fl7hpkds7ln6yl9mk20nwvvw0000gn/T/week3-source-htmko60k/dry-run.json"
+      ],
+      "exit_code": 0,
+      "stdout": "lassification.py\": \"9e295329fc6042f4cae8c8d8a0a177728a6cdfcb2ec68e41fcb7bf34eb7021cd\",\n      \"experiments/llm_classifier.py\": \"5a773c92289ac97bd04019b0be5cd12bace1e630d01bbd5330358faeed3cac14\",\n      \"app/clients/openai_transport.py\": \"924ecb2a019516614ce75d68151a92549a990bd44a73742db55d84111780efaa\",\n      \"app/clients/base.py\": \"13c41a0cce40e0975560f6e2b2da5029b9e1d53612dad0400b565850b9fea099\"\n    },\n    \"dependency_versions\": {\n      \"openai\": \"3.5.0\",\n      \"pydantic\": \"2.13.4\"\n    },\n    \"message_ids\": [\n      \"followup_request-authorization_failure-0002\",\n      \"followup_request-authorization_failure-0010\",\n      \"followup_request-authorization_failure-0012\",\n      \"followup_request-authorization_failure-0013\",\n      \"followup_request-authorization_failure-0015\",\n      \"followup_request-duplicate_payment-0003\",\n      \"followup_request-duplicate_payment-0006\",\n      \"followup_request-duplicate_payment-0007\",\n      \"followup_request-duplicate_payment-0008\",\n      \"followup_request-duplicate_payment-0015\",\n      \"followup_request-insufficient_funds-0003\",\n      \"followup_request-insufficient_funds-0004\",\n      \"followup_request-insufficient_funds-0005\",\n      \"followup_request-insufficient_funds-0010\",\n      \"followup_request-insufficient_funds-0011\",\n      \"followup_request-network_error-0005\",\n      \"followup_request-network_error-0008\",\n      \"followup_request-network_error-0012\",\n      \"followup_request-network_error-0013\",\n      \"followup_request-network_error-0015\",\n      \"followup_request-provider_timeout-0005\",\n      \"followup_request-provider_timeout-0007\",\n      \"followup_request-provider_timeout-0013\",\n      \"followup_request-provider_timeout-0014\",\n      \"followup_request-provider_timeout-0015\",\n      \"followup_request-refund-0001\",\n      \"followup_request-refund-0002\",\n      \"followup_request-refund-0007\",\n      \"followup_request-refund-0013\",\n      \"followup_request-refund-0015\",\n      \"followup_request-unknown-0001\",\n      \"followup_request-unknown-0003\",\n      \"followup_request-unknown-0006\",\n      \"followup_request-unknown-0007\",\n      \"followup_request-unknown-0015\",\n      \"reconciliation_note-authorization_failure-0004\",\n      \"reconciliation_note-authorization_failure-0005\",\n      \"reconciliation_note-authorization_failure-0008\",\n      \"reconciliation_note-authorization_failure-0013\",\n      \"reconciliation_note-authorization_failure-0015\",\n      \"reconciliation_note-duplicate_payment-0001\",\n      \"reconciliation_note-duplicate_payment-0006\",\n      \"reconciliation_note-duplicate_payment-0009\",\n      \"reconciliation_note-duplicate_payment-0011\",\n      \"reconciliation_note-duplicate_payment-0012\",\n      \"reconciliation_note-insufficient_funds-0001\",\n      \"reconciliation_note-insufficient_funds-0004\",\n      \"reconciliation_note-insufficient_funds-0007\",\n      \"reconciliation_note-insufficient_funds-0012\",\n      \"reconciliation_note-insufficient_funds-0013\",\n      \"reconciliation_note-network_error-0005\",\n      \"reconciliation_note-network_error-0011\",\n      \"reconciliation_note-network_error-0012\",\n      \"reconciliation_note-network_error-0013\",\n      \"reconciliation_note-network_error-0015\",\n      \"reconciliation_note-provider_timeout-0003\",\n      \"reconciliation_note-provider_timeout-0007\",\n      \"reconciliation_note-provider_timeout-0010\",\n      \"reconciliation_note-provider_timeout-0011\",\n      \"reconciliation_note-provider_timeout-0014\",\n      \"reconciliation_note-refund-0002\",\n      \"reconciliation_note-refund-0006\",\n      \"reconciliation_note-refund-0008\",\n      \"reconciliation_note-refund-0010\",\n      \"reconciliation_note-refund-0013\",\n      \"reconciliation_note-unknown-0004\",\n      \"reconciliation_note-unknown-0005\",\n      \"reconciliation_note-unknown-0007\",\n      \"reconciliation_note-unknown-0012\",\n      \"reconciliation_note-unknown-0013\"\n    ],\n    \"money\": {\n      \"budget_usd\": null,\n      \"reserve_usd\": null,\n      \"input_usd_per_million\": null,\n      \"output_usd_per_million\": null\n    }\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "name": "zero_request_dry_run",
+      "passed": true
+    }
+  ]
+}
