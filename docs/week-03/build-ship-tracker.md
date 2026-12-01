@@ -10,7 +10,7 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 - Current phase: Phase 6 — Done
 - Last evidence update: 2026-12-01
 - Main blocker: None. Fresh dependency installation remains unverified and is documented as a limitation.
-- Next action: Commit remaining closeout files when ready, review supported browser checkpoints, then Week 4 orientation.
+- Next action: Review supported browser checkpoints and Required readings, then Week 4 orientation. All Week 3 files committed locally.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -23,7 +23,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
 | 4 | [Structured LLM classifier](#phase-4) | Done | 224 tests; run 02 scores 70/70 with corrected rates, USD 0.0049045 estimate and 1.193s mean latency |
 | 5 | [Error analysis and recommendation](#phase-5) | Done | Both matrices and 14 per-class rows verified; learning and bounded deployment recommendation reviewed |
-| 6 | [Local ship and learning handoff](#phase-6) | Done | Local guide + Phase 5 analysis reused; committed implementation 1232883 verified offline, 230 tests and nine checks |
+| 6 | [Local ship and learning handoff](#phase-6) | Done | Local guide + Phase 5 analysis reused; packaged commit 1c1bb84 verified offline, 230 tests and nine checks |
 
 ## Phase checklist
 
@@ -155,14 +155,14 @@ Evidence / notes:
 
 ```text
 Status: Done
-Files or links: docs/week-03/local-guide.md; docs/learning-notes/classifier-comparison.md; evals/verify_week3.py; evals/reports/week3-local-verification-01.json; README.md
-Command / review procedure: ../.venv/bin/python -m evals.verify_week3 --output /private/tmp/week3-closeout-cleanup-verification.json; JSON result review; relative Markdown link checks; git diff --check
-Dataset / prompt / model / policy versions (where relevant): Implementation commit 1232883eb175f1573afdb86112e732ff986805da exported using git archive; Python 3.13 existing environment; saved classical run 01/LLM run 02/comparison 01
-Observed result / metrics: Nine verification checks pass, including 230 tests, byte-identical CSV/row splits/subset, reproduced classical predictions/metrics, reproduced paired comparison and zero-request dry-run. Initial durable report 01 and fresh cleanup verification agree. Documentation reviewed separately after the implementation snapshot.
+Files or links: docs/week-03/local-guide.md; docs/learning-notes/classifier-comparison.md; evals/verify_week3.py; evals/reports/week3-local-verification-02.json (final); evals/reports/week3-local-verification-01.json (historical); README.md
+Command / review procedure: ../.venv/bin/python -m evals.verify_week3 --output evals/reports/week3-local-verification-02.json; JSON result review; relative Markdown link checks; git diff --check
+Dataset / prompt / model / policy versions (where relevant): Packaged source commit 1c1bb847795e9d0a43b1c66991603c06c024750a exported using git archive; Python 3.13 existing environment; saved classical run 01/LLM run 02/comparison 01
+Observed result / metrics: Nine verification checks pass, including 230 tests, byte-identical CSV/row splits/subset, reproduced classical predictions/metrics, reproduced paired comparison and zero-request dry-run. Final report 02 verifies the packaged commit including the local guide and verifier; report 01 retains earlier implementation-only evidence.
 What this proves: Committed implementation is reproducible using installed dependencies; local commands and evidence inventory are documented. Existing missing-usage tests exercise a deliberate failure. Phase 5 already supplies tradeoff/limitations/recommendation; no second essay required.
-Limitations / unverified behavior: No fresh dependency installation; direct pins do not lock transitive dependencies. New closeout guide/verifier are outside verified source commit and remain separately reviewed files until user commits them. No live provider rerun, deployment or browser-state claim.
+Limitations / unverified behavior: No fresh dependency installation; direct pins do not lock transitive dependencies. Final evidence/tracker additions follow the verified packaged commit; no implementation changes afterward. No live provider rerun, deployment or browser-state claim.
 Open question / blocker: None for the local slice. Retain environment/source-scope limitations.
-Next action: Commit closeout files when ready and orient to Week 4. User controls browser Required readings and checkpoint completion.
+Next action: Orient to Week 4; closeout files are committed locally. User controls browser Required readings and checkpoint completion.
 ```
 
 ## Deliverable inventory
@@ -237,6 +237,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-12-01 | Phase 5 | Closeout review | Phase 5 Done; no blocking findings | 98 matrix cells, 14 per-class rows and four links verified; interview-backed learning and recommendation accepted | Phase 6 setup, clean-source verification and handoff |
 
 | 2026-12-01 | Phase 6 | Packaging cleanup / verification | Local Week 3 slice Done; removed duplicate essay requirement and redundant handoff brief | 230 tests + nine archived-source checks pass for 1232883; local guide links resolve; Phase 5 analysis reused | User commit/browser checks, then Week 4 orientation |
+
+| 2026-12-01 | Phase 6 | Final commit / verification | Week 3 closed locally; packaged source and closeout docs committed | Commit 1c1bb84 passes 230 tests and all nine checks; final verification report 02 | Browser checks remain user-controlled; Week 4 orientation |
 
 ## Definition of done
 

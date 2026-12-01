@@ -73,6 +73,10 @@ include them in its source snapshot. A documentation-only cleanup does not
 require repeating model experiments. No fresh environment, deployment or live
 LLM repeatability is claimed.
 
+Final [verification report 02](../../evals/reports/week3-local-verification-02.json)
+verifies packaged commit `1c1bb84`, including this guide and the verifier. It
+passes 230 tests and all nine checks using the existing dependency environment.
+
 ## Closeout
 
 Phase 5's [comparison note](../learning-notes/classifier-comparison.md) is the
@@ -89,9 +93,8 @@ provider failure was induced. All implementation deliverables and learning
 explanations are linked below and tracked in the build tracker.
 
 The next curriculum action is Week 4 orientation. The proposed real-message
-shadow pilot remains future validation, not an executed experiment. Commit the
-remaining closeout files when ready; browser course completion and Required
-readings are still user-controlled.
+shadow pilot remains future validation, not an executed experiment. Week 3 is closed locally; browser course completion and Required readings
+are still user-controlled.
 
 ## Evidence map
 
