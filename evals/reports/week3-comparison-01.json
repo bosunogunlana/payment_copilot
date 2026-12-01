@@ -1,0 +1,1001 @@
+{
+  "version": 1,
+  "input_sha256": {
+    "evals/reports/week3-classical-01.json": "801bd4a7db5c3d92255f5d9a57d10d9e9e784fef1ce206a48d2ed5e2fdb057be",
+    "evals/reports/week3-llm-02.json": "91ed0aeafcc36bbf7017b049ba595556f3f813c2460a277b50c5b9b63d4e2e3c",
+    "evals/reports/week3-llm-02.rows.jsonl": "10113d2112862a754a89c882f0a094d3da7c16e1f55aca09379fe46ed7e54ddf",
+    "data/payment_issues.csv": "d5571e71fae41998939145ab57db47d69a0710bf8c85613c4c0c15870473e621",
+    "data/week3/comparison_subset.json": "f60c09fc7fa18db9cbf27cea0e4abb74d829a5720e02c944e4453497de3d0187"
+  },
+  "scorer_sha256": "421991cf606d9f81b74c6f4219eccf04e0e0d9a898ca1dc58fa13e53907d09a6",
+  "classical": {
+    "total": 70,
+    "correct": 60,
+    "accuracy": 0.8571428571428571,
+    "macro_f1": 0.8571428571428571,
+    "row_labels": [
+      "provider_timeout",
+      "insufficient_funds",
+      "authorization_failure",
+      "duplicate_payment",
+      "network_error",
+      "refund",
+      "unknown"
+    ],
+    "column_labels": [
+      "provider_timeout",
+      "insufficient_funds",
+      "authorization_failure",
+      "duplicate_payment",
+      "network_error",
+      "refund",
+      "unknown",
+      "__no_prediction__"
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ]
+    ],
+    "per_class": {
+      "provider_timeout": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "insufficient_funds": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 5
+      },
+      "authorization_failure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "duplicate_payment": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 5
+      },
+      "network_error": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "refund": {
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "support": 10,
+        "false_positives": 10,
+        "false_negatives": 0
+      },
+      "unknown": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      }
+    },
+    "no_prediction": 0
+  },
+  "llm": {
+    "total": 70,
+    "correct": 70,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "row_labels": [
+      "provider_timeout",
+      "insufficient_funds",
+      "authorization_failure",
+      "duplicate_payment",
+      "network_error",
+      "refund",
+      "unknown"
+    ],
+    "column_labels": [
+      "provider_timeout",
+      "insufficient_funds",
+      "authorization_failure",
+      "duplicate_payment",
+      "network_error",
+      "refund",
+      "unknown",
+      "__no_prediction__"
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ]
+    ],
+    "per_class": {
+      "provider_timeout": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "insufficient_funds": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "authorization_failure": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "duplicate_payment": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "network_error": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "refund": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      },
+      "unknown": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 10,
+        "false_positives": 0,
+        "false_negatives": 0
+      }
+    },
+    "no_prediction": 0
+  },
+  "paired_predictions": [
+    {
+      "message_id": "followup_request-authorization_failure-0002",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-authorization_failure-0010",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-authorization_failure-0012",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-authorization_failure-0013",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-authorization_failure-0015",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0003",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0006",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0007",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0008",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0015",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0003",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0004",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0005",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0010",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0011",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-network_error-0005",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-network_error-0008",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-network_error-0012",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-network_error-0013",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-network_error-0015",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-provider_timeout-0005",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-provider_timeout-0007",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-provider_timeout-0013",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-provider_timeout-0014",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-provider_timeout-0015",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-refund-0001",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-refund-0002",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-refund-0007",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-refund-0013",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-refund-0015",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-unknown-0001",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-unknown-0003",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-unknown-0006",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-unknown-0007",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-unknown-0015",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-authorization_failure-0004",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-authorization_failure-0005",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-authorization_failure-0008",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-authorization_failure-0013",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-authorization_failure-0015",
+      "expected": "authorization_failure",
+      "classical": "authorization_failure",
+      "llm": "authorization_failure",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-duplicate_payment-0001",
+      "expected": "duplicate_payment",
+      "classical": "duplicate_payment",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-duplicate_payment-0006",
+      "expected": "duplicate_payment",
+      "classical": "duplicate_payment",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-duplicate_payment-0009",
+      "expected": "duplicate_payment",
+      "classical": "duplicate_payment",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-duplicate_payment-0011",
+      "expected": "duplicate_payment",
+      "classical": "duplicate_payment",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-duplicate_payment-0012",
+      "expected": "duplicate_payment",
+      "classical": "duplicate_payment",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-insufficient_funds-0001",
+      "expected": "insufficient_funds",
+      "classical": "insufficient_funds",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-insufficient_funds-0004",
+      "expected": "insufficient_funds",
+      "classical": "insufficient_funds",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-insufficient_funds-0007",
+      "expected": "insufficient_funds",
+      "classical": "insufficient_funds",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-insufficient_funds-0012",
+      "expected": "insufficient_funds",
+      "classical": "insufficient_funds",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-insufficient_funds-0013",
+      "expected": "insufficient_funds",
+      "classical": "insufficient_funds",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-network_error-0005",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-network_error-0011",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-network_error-0012",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-network_error-0013",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-network_error-0015",
+      "expected": "network_error",
+      "classical": "network_error",
+      "llm": "network_error",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-provider_timeout-0003",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-provider_timeout-0007",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-provider_timeout-0010",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-provider_timeout-0011",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-provider_timeout-0014",
+      "expected": "provider_timeout",
+      "classical": "provider_timeout",
+      "llm": "provider_timeout",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-refund-0002",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-refund-0006",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-refund-0008",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-refund-0010",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-refund-0013",
+      "expected": "refund",
+      "classical": "refund",
+      "llm": "refund",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-unknown-0004",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-unknown-0005",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-unknown-0007",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-unknown-0012",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "reconciliation_note-unknown-0013",
+      "expected": "unknown",
+      "classical": "unknown",
+      "llm": "unknown",
+      "llm_error": null,
+      "llm_skip_reason": null
+    }
+  ],
+  "disagreements": [
+    {
+      "message_id": "followup_request-duplicate_payment-0003",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0006",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0007",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0008",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-duplicate_payment-0015",
+      "expected": "duplicate_payment",
+      "classical": "refund",
+      "llm": "duplicate_payment",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0003",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0004",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0005",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0010",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    },
+    {
+      "message_id": "followup_request-insufficient_funds-0011",
+      "expected": "insufficient_funds",
+      "classical": "refund",
+      "llm": "insufficient_funds",
+      "llm_error": null,
+      "llm_skip_reason": null
+    }
+  ],
+  "operational_evidence": {
+    "classical": {
+      "inference_total_ms": 1.5285834670066833,
+      "inference_mean_ms": 0.021836906671524048,
+      "api_cost_usd": 0.0
+    },
+    "llm": {
+      "model": "gpt-6-luna",
+      "money": {
+        "budget_usd": "5",
+        "reserve_usd": "0.01",
+        "input_usd_per_million": "0.1",
+        "output_usd_per_million": "0.5"
+      },
+      "saved_summary": {
+        "total": 70,
+        "attempted": 70,
+        "schema_valid": 70,
+        "correct": 70,
+        "skipped": 0,
+        "accuracy": 1.0,
+        "reserved_usd": "0.70",
+        "known_cost_usd": "0.0049045",
+        "estimated_cost_usd": "0.0049045",
+        "input_tokens": 38375,
+        "output_tokens": 2134,
+        "latency_total_ms": 83536.48053575307,
+        "latency_mean_ms": 1193.378293367901,
+        "stop_reason": null
+      }
+    },
+    "latency_caveat": "Classical: one local batch predict; LLM: sequential classifier calls including provider round trips. Means are workload-specific, not a controlled serving benchmark.",
+    "cost_caveat": "API fee estimate only; local hardware/training/operations excluded. Rates are copied from the saved run, not newly verified here."
+  }
+}
