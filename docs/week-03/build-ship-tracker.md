@@ -8,9 +8,9 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 
 - Overall status: In progress
 - Current phase: Phase 5
-- Last evidence update: 2026-11-11
-- Main blocker: None for Phase 4. Nonblocking collector command example still contains old rates.
-- Next action: Phase 5 — compare frozen predictions, inspect costly false positives and write the deployment recommendation; use run 02 costs.
+- Last evidence update: 2026-12-01
+- Main blocker: Phase 5 note still lacks the explicit LLM confusion matrix and complete per-class table.
+- Next action: Finish LLM metric presentation and repair the manifest link in the comparison note, then review Phase 5 closeout.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -22,7 +22,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 2 | [Synthetic dataset and leakage checks](#phase-2) | Done | 1,050 rows; 70 templates; 195 tests pass; 70 shared test IDs frozen; no live calls required |
 | 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
 | 4 | [Structured LLM classifier](#phase-4) | Done | 224 tests; run 02 scores 70/70 with corrected rates, USD 0.0049045 estimate and 1.193s mean latency |
-| 5 | [Error analysis and recommendation](#phase-5) | Not started | — |
+| 5 | [Error analysis and recommendation](#phase-5) | In progress | Learning, operational consequences and bounded recommendation reviewed; LLM matrix/table presentation pending |
 | 6 | [Local ship and learning handoff](#phase-6) | Not started | — |
 
 ## Phase checklist
@@ -124,22 +124,22 @@ Next action: Phase 5 error analysis and deployment recommendation using classica
 ### Phase 5 — Error analysis and recommendation
 
 - [ ] Report confusion matrices, accuracy, precision, recall and F1 for both classifiers.
-- [ ] Inspect the class where false positives are most costly.
-- [ ] Explain training versus inference, overfitting and split roles.
-- [ ] Write classifier-comparison.md with a deployment recommendation and a task where a $0 deterministic classifier wins.
+- [x] Inspect the class where false positives are most costly.
+- [x] Explain training versus inference, overfitting and split roles.
+- [x] Write classifier-comparison.md with a deployment recommendation and a task where a $0 deterministic classifier wins.
 
 Evidence / notes:
 
 ```text
-Status: Not started
-Files or links:
-Command / review procedure:
-Dataset / prompt / model / policy versions (where relevant):
-Observed result / metrics:
-What this proves:
-Limitations / unverified behavior:
-Open question / blocker:
-Next action:
+Status: In progress
+Files or links: docs/learning-notes/classifier-comparison.md; evals/reports/week3-comparison-01.json; interview explanations from 2026-11-30
+Command / review procedure: Read whole note against Phase 5 checklist; verify reported counts/per-class metrics against saved paired JSON; resolve Markdown links; git diff --check
+Dataset / prompt / model / policy versions (where relevant): Frozen 70-ID comparison; classical run 01 and LLM run 02
+Observed result / metrics: Note accurately reports 60/70 vs 70/70, macro-F1 0.8571 vs 1.0, classical refund precision 0.5/recall 1.0; learning and shadow-mode recommendation supported by interview refinements. One of four evidence links is broken (split manifest).
+What this proves: Learner understands training/inference, split roles, leakage, metric consequences, repeated-wording limits, prompt tuning vs fine-tuning and bounded pilot safeguards.
+Limitations / unverified behavior: LLM matrix and complete per-class table/support omitted; summary prose alone does not meet the explicit both-classifiers presentation requirement. Source excerpts for representative disagreements would strengthen traceability. No code tests rerun for this documentation-only review.
+Open question / blocker: Add LLM confusion matrix and seven-label table with support; fix manifest link to ../../data/week3/split_manifest.json.
+Next action: Complete those presentation fixes, then Phase 5 closeout review. Phase 6 not started.
 ```
 
 <a id="phase-6"></a>
@@ -174,7 +174,7 @@ Paths below are relative to the project root; they are target artifacts, not cla
 | `experiments/classical_classifier.py` | 3 | Done | 201 tests; CLI and saved report reproduced |
 | `experiments/llm_classifier.py` | 4 | Done | 224 tests; frozen live run 02 records 70/70 correct |
 | `data/payment_issues.csv` | 2 | Done | 1,050 validated rows; dataset hash and template/row provenance saved |
-| `docs/learning-notes/classifier-comparison.md` | 5 | Not started | — |
+| `docs/learning-notes/classifier-comparison.md` | 5 | In progress | Learning and recommendation reviewed; LLM metric presentation pending |
 
 ## Failure and experiment coverage
 
@@ -229,6 +229,8 @@ Append verified work without rewriting earlier evidence.
 | 2026-11-11 | Phase 4 | CLI / saved-run review | Provider/collector behavior verified; pricing evidence needs correction | 224 tests; 70/70 correct, no skips/errors; hashes and arithmetic verified; standard uncached estimate USD 0.004903 | Correct cost evidence offline; preserve original run |
 
 | 2026-11-11 | Phase 4 | Follow-up review | Phase 4 Done; corrected-price live run 02 verified | 224 tests; 70 unique frozen IDs, 70/70 correct; USD 0.0049045 estimated; 1.193s mean; transport source matches HEAD plus docstring-only working edit | Phase 5 comparison; stale command rates are nonblocking cleanup |
+
+| 2026-12-01 | Phase 5 | Note review | Learning and recommendation accepted; phase remains In progress | Counts/metrics verified; LLM matrix/table absent; manifest link broken | Add LLM metrics and repair link, then closeout review |
 
 ## Definition of done
 
