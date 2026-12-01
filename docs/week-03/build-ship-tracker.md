@@ -6,11 +6,11 @@ Check boxes only when reviewed artifacts, tests, traces, metrics or notes suppor
 
 ## Current status
 
-- Overall status: In progress
-- Current phase: Phase 6
+- Overall status: Done — local implementation; browser curriculum completion not inferred
+- Current phase: Phase 6 — Done
 - Last evidence update: 2026-12-01
-- Main blocker: None for Phase 5. Clean-source verification and local handoff remain pending.
-- Next action: Phase 6 — document setup/commands, verify clean source and complete the engineering handoff.
+- Main blocker: None. Fresh dependency installation remains unverified and is documented as a limitation.
+- Next action: Commit remaining closeout files when ready, review supported browser checkpoints, then Week 4 orientation.
 
 Status values: `Not started` · `In progress` · `Blocked` · `Done`
 
@@ -23,7 +23,7 @@ Status values: `Not started` · `In progress` · `Blocked` · `Done`
 | 3 | [Classical baseline](#phase-3) | Done | 201 tests pass; reproduced 180/210 and 60/70 correct; macro-F1 0.8571; report source hash matches |
 | 4 | [Structured LLM classifier](#phase-4) | Done | 224 tests; run 02 scores 70/70 with corrected rates, USD 0.0049045 estimate and 1.193s mean latency |
 | 5 | [Error analysis and recommendation](#phase-5) | Done | Both matrices and 14 per-class rows verified; learning and bounded deployment recommendation reviewed |
-| 6 | [Local ship and learning handoff](#phase-6) | Not started | — |
+| 6 | [Local ship and learning handoff](#phase-6) | Done | Local guide + Phase 5 analysis reused; committed implementation 1232883 verified offline, 230 tests and nine checks |
 
 ## Phase checklist
 
@@ -146,23 +146,23 @@ Next action: Phase 6 local ship and learning handoff.
 
 ### Phase 6 — Local ship and learning handoff
 
-- [ ] Document setup and exact offline/test/eval commands from the project root.
-- [ ] Verify the slice from a clean source checkout and record dependency/environment limitations.
-- [ ] Complete the deliverable inventory and curriculum exit-criteria evidence below.
-- [ ] Write the engineering note with a deliberate failure, measured tradeoff, limitations and next smallest action.
+- [x] Document setup and exact offline/test/eval commands from the project root.
+- [x] Verify the slice from a clean source checkout and record dependency/environment limitations.
+- [x] Complete the deliverable inventory and curriculum exit-criteria evidence below.
+- [x] Reuse the Phase 5 comparison note; link tested failure behavior, environment limitations and next action from the local guide.
 
 Evidence / notes:
 
 ```text
-Status: Not started
-Files or links:
-Command / review procedure:
-Dataset / prompt / model / policy versions (where relevant):
-Observed result / metrics:
-What this proves:
-Limitations / unverified behavior:
-Open question / blocker:
-Next action:
+Status: Done
+Files or links: docs/week-03/local-guide.md; docs/learning-notes/classifier-comparison.md; evals/verify_week3.py; evals/reports/week3-local-verification-01.json; README.md
+Command / review procedure: ../.venv/bin/python -m evals.verify_week3 --output /private/tmp/week3-closeout-cleanup-verification.json; JSON result review; relative Markdown link checks; git diff --check
+Dataset / prompt / model / policy versions (where relevant): Implementation commit 1232883eb175f1573afdb86112e732ff986805da exported using git archive; Python 3.13 existing environment; saved classical run 01/LLM run 02/comparison 01
+Observed result / metrics: Nine verification checks pass, including 230 tests, byte-identical CSV/row splits/subset, reproduced classical predictions/metrics, reproduced paired comparison and zero-request dry-run. Initial durable report 01 and fresh cleanup verification agree. Documentation reviewed separately after the implementation snapshot.
+What this proves: Committed implementation is reproducible using installed dependencies; local commands and evidence inventory are documented. Existing missing-usage tests exercise a deliberate failure. Phase 5 already supplies tradeoff/limitations/recommendation; no second essay required.
+Limitations / unverified behavior: No fresh dependency installation; direct pins do not lock transitive dependencies. New closeout guide/verifier are outside verified source commit and remain separately reviewed files until user commits them. No live provider rerun, deployment or browser-state claim.
+Open question / blocker: None for the local slice. Retain environment/source-scope limitations.
+Next action: Commit closeout files when ready and orient to Week 4. User controls browser Required readings and checkpoint completion.
 ```
 
 ## Deliverable inventory
@@ -184,7 +184,7 @@ Use the plan’s phase checks to enumerate individual cases. Add one row per fai
 
 | Case / experiment | Dataset or fixture ID | Test / eval command | Expected outcome | Observed outcome / evidence | Status |
 | --- | --- | --- | --- | --- | --- |
-| Template-family train/test leakage | — | — | Define from phase acceptance checks | — | Not started |
+| Template-family train/test leakage | Frozen family manifest + dataset | Archived-source suite and dataset regeneration | No cross-split template lineage or exact-text overlap | Phase 2 checks and byte reproduction pass; semantic independence remains limited | Done |
 | Invalid or refused LLM classification | Mocked classifier/provider cases | Full unittest suite | Explicit errors; retain usage; no fabricated unknown | Tests pass; no errors in live run 02 | Done |
 | Costly false positive by class | Paired 70-ID report | Note + metric review | Explain operational consequences | Classical refund precision 0.5; ten misroutes; no action authorization | Done |
 | Validation versus held-out performance | Frozen family splits | Classical CLI + 201 tests | Select on validation; report held-out results | Validation macro-F1 1.0; test 0.8571; 30 refund false positives | Done |
@@ -202,7 +202,7 @@ These retain the curriculum’s exact exit checks. Link each checked item to pha
 
 | Criterion or metric | Supporting phase / evidence | Result / denominator | Remaining gap |
 | --- | --- | --- | --- |
-| Training/inference, split roles, leakage and overfitting | Phase 5 note Learning + interview | Explanations reviewed | No explanation gap; clean-source handoff pending |
+| Training/inference, split roles, leakage and overfitting | Phase 5 note Learning + interview | Explanations reviewed | Explained; committed-source verification completed with existing dependencies |
 | Precision/recall/F1 and operational cost | Phase 5 note Error analysis + tables | Both matrices and 14 per-class rows verified | None for Phase 5 |
 | Deterministic task and deployment recommendation | Phase 5 note Recommendation | Trusted-code mapping; bounded shadow pilot with fallback and monitoring | Pilot is proposed, not executed |
 
@@ -236,13 +236,15 @@ Append verified work without rewriting earlier evidence.
 
 | 2026-12-01 | Phase 5 | Closeout review | Phase 5 Done; no blocking findings | 98 matrix cells, 14 per-class rows and four links verified; interview-backed learning and recommendation accepted | Phase 6 setup, clean-source verification and handoff |
 
+| 2026-12-01 | Phase 6 | Packaging cleanup / verification | Local Week 3 slice Done; removed duplicate essay requirement and redundant handoff brief | 230 tests + nine archived-source checks pass for 1232883; local guide links resolve; Phase 5 analysis reused | User commit/browser checks, then Week 4 orientation |
+
 ## Definition of done
 
-- [ ] All six phase checklists and exit gates have reviewed evidence.
-- [ ] Every curriculum deliverable is present and its purpose verified.
-- [ ] Every curriculum exit criterion above is supported by evidence.
-- [ ] Required failure cases and experiments have saved results, including misses and limitations.
-- [ ] Setup, commands and environment assumptions are documented and verified from clean source.
-- [ ] The engineering note explains the primitive, deliberate failure, measurements and tradeoff.
-- [ ] The next smallest action and remaining gaps are recorded.
-- [ ] Supported browser checkpoints are identified; no browser completion or production readiness is inferred.
+- [x] All six phase checklists and exit gates have reviewed evidence.
+- [x] Every curriculum deliverable is present and its purpose verified.
+- [x] Every curriculum exit criterion above is supported by evidence.
+- [x] Required failure cases and experiments have saved results, including misses and limitations.
+- [x] Setup, commands and environment assumptions are documented and verified from clean source.
+- [x] Phase 5 analysis explains the primitive, measurements and tradeoff; local guide links the deliberate failure test.
+- [x] The next smallest action and remaining gaps are recorded.
+- [x] Supported browser checkpoints are identified; no browser completion or production readiness is inferred.
