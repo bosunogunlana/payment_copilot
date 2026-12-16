@@ -1,55 +1,79 @@
-# Payment Reliability Copilot
+# PaymentCopilot
 
-A simulator-first AI engineering project for investigating payment failures.
-The project develops typed diagnosis, evidence retrieval, tool execution,
-evaluation, and reliability controls through a 16-week curriculum. Features are
-introduced incrementally; weekly documents describe their implementation status
-and supporting evidence.
+A simulator-first payment reliability copilot with typed diagnosis, authorized
+read-only tools, bounded model/tool execution, and reproducible evaluations.
 
-Payment data and actions remain synthetic or simulated. Paqet integration is a
-future adapter boundary.
+The current implementation investigates synthetic payment evidence and classifies
+payment-support messages. It does not move money or execute real refunds/retries.
 
-## Local setup
+## Capabilities
 
-Run commands from the project root (`payment_copilot/`). The current environment
-has been verified with Python 3.13:
+- Deterministic diagnosis and a separate structured-output LLM adapter.
+- Strict tool arguments, trusted identity, tenant authorization and evidence reads.
+- A bounded tool-calling loop with provider continuation state.
+- Explicit failures, bounded retry/backoff and simulated idempotency controls.
+- TF-IDF/logistic-regression and LLM support-message classification.
+- Saved prediction traces, paired metrics, token-cost estimates and offline checks.
+
+## Setup
+
+Use Python 3.13 from this repository root:
 
 ```sh
 python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements-classical.txt
-.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m unittest discover -s tests -q
 ```
 
-`requirements.txt` contains the base runtime dependencies;
-`requirements-classical.txt` adds dependencies needed by the current full test
-suite. Both pin direct dependencies; transitive dependencies are not locked. Keep API credentials in your shell environment, outside source control.
-Live model calls require an explicit spending allowance; see the relevant weekly
-guide before running them.
+The base runtime dependencies are in `requirements.txt`; the full current test
+suite also needs `requirements-classical.txt`. Direct dependencies are pinned;
+transitive dependencies are not locked. A fresh dependency installation has not
+been verified by the saved local source-verification runs.
 
-## Project layout
+API credentials belong in your shell environment, never source control. Offline
+commands require no API key. Live collectors require explicit spending controls;
+reservations are local accounting, not provider billing caps.
 
-- `app/` — core application models and adapters.
-- `app/clients/` — provider adapters and shared OpenAI SDK construction.
-- `app/llm/` — diagnosis and tool orchestration, separate from provider clients.
-- `tests/` — contract, behavior, and failure checks.
-- `evals/` — synthetic datasets, evaluation runners, and reports.
-- `docs/` — weekly guides, build plans, evidence trackers, and learning notes.
-- `docs/payment-reliability-copilot/` — curriculum and browser progress tracker.
+## Run offline
 
-## Guides and progress
+```sh
+.venv/bin/python -m evals.smoke_diagnosis
+.venv/bin/python -m evals.collect_classification --output /tmp/copilot-plan.json
+.venv/bin/python -m evals.compare_classifiers --output /tmp/copilot-comparison.json
+```
 
-Start with the [curriculum](docs/payment-reliability-copilot/CURRICULUM.md) for the
-learning sequence and the [course tracker instructions](docs/payment-reliability-copilot/README.md)
-for browser-based progress. Weekly build trackers record implementation evidence
-separately from curriculum completion. Open the [build/ship learning map](docs/BUILD-SHIP-INDEX.md)
-for phased plans and evidence trackers for all 16 weeks.
+Use new output paths to preserve evidence. See [running and evaluation](docs/running.md)
+for further commands and [evaluation evidence](evals/README.md) for datasets and
+saved results. None of the commands above calls a model provider.
 
-| Week | Guide | Build plan | Evidence tracker |
-| --- | --- | --- | --- |
-| 01 — Models, prompting, and structured output | [Local diagnosis and evaluation](docs/week-01/local-guide.md) | [Plan](docs/week-01/build-ship.md) | [Tracker](docs/week-01/build-ship-tracker.md) |
-| 02 — Function calling and tool design | [Local tools and evaluation](docs/week-02/local-guide.md) | [Plan](docs/week-02/build-ship.md) | [Tracker](docs/week-02/build-ship-tracker.md) |
-| 03 — Practical machine-learning foundations | [Local classification and verification](docs/week-03/local-guide.md) | [Plan](docs/week-03/build-ship.md) | [Tracker](docs/week-03/build-ship-tracker.md) |
+## Structure
 
-Week-specific commands, model settings, results, and learning notes belong in
-the corresponding guide. The [learning assistant instructions](docs/LEARNING-ASSISTANT-PROMPT.md)
-define the learner-owned implementation and review workflow.
+| Path | Responsibility |
+| --- | --- |
+| `app/` | Models, provider clients, diagnosis and tool execution boundaries |
+| `simulator/` | Synthetic payment evidence and fake effect handling |
+| `experiments/` | Classical and LLM support-message classifiers |
+| `data/` | Synthetic dataset, label policy and frozen split provenance |
+| `evals/` | Collectors, scoring, saved reports and reproduction tools |
+| `tests/` | Offline acceptance and regression coverage |
+| `docs/` | Product architecture, operating commands and engineering decisions |
+| `scripts/` | Manual tool-conversation demonstrations |
+
+## Evidence and limits
+
+The saved 70-message classification comparison records 60/70 correct for the
+classical classifier and 70/70 for the LLM. These are synthetic messages derived
+from a small number of base wordings, not evidence of production reliability.
+Local batch latency and sequential API latency measure different workloads.
+Recorded costs are supplied-rate API estimates, not invoices or total operating
+cost. Inspect [the paired report](evals/reports/week3-comparison-01.json).
+
+Read [architecture and safety boundaries](docs/architecture.md) before extending
+the system. Recovery and idempotency are prototype mechanisms; the fake effect
+store is serial and in memory. No production payment-provider integration or
+broad deployment claim is made.
+
+This repository is independently cloneable. Curriculum, personal learning notes
+and progress trackers are maintained in a separate learning repository and are
+not needed to run or test PaymentCopilot. Existing `weekN` dataset/report names
+are stable experiment identifiers retained for provenance.

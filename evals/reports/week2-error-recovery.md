@@ -108,7 +108,7 @@ These observations do not establish live-provider or full multi-turn model behav
 
 ## Lifecycle drawing from memory
 
-Reviewed 2026-10-18: [Week 2 learning note](../../docs/learning-notes/week2.md) contains the lifecycle diagram and explanation of model/tool limits, correlated results, provider authentication, application authorization with trusted identity, and the separate bounded-recovery path.
+Reviewed 2026-10-18: [Product architecture](../../docs/architecture.md) contains the lifecycle diagram and explanation of model/tool limits, correlated results, provider authentication, application authorization with trusted identity, and the separate bounded-recovery path.
 
 ## Engineering note
 

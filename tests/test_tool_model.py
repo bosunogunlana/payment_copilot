@@ -1,6 +1,6 @@
 """Learner-owned ToolModel acceptance using a synthetic provider contract.
 
-No SDK or network dependency. See week-02/evaluation-contract.md for the
+No SDK or network dependency. See docs/architecture.md for the
 request/response seam. Tests intentionally fail while ToolModel is a Protocol.
 """
 

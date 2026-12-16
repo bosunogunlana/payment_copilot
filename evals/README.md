@@ -9,13 +9,13 @@ Use your installed Python environment. For the existing workspace:
 export COPILOT_PYTHON="$PWD/../.venv/bin/python"
 ```
 
-For a project-local environment, use `$PWD/.venv/bin/python` instead. Setup and
-dependency limitations are in the [Week 1 guide](../docs/week-01/local-guide.md)
-and [Week 2 guide](../docs/week-02/local-guide.md).
+For a project-local environment, use `$PWD/.venv/bin/python` instead. See
+[local commands and verification](../docs/running.md) for setup and dependency
+limitations.
 
-## Week 1 — Payment diagnosis
+## Payment diagnosis
 
-Week 1 includes a deterministic diagnosis baseline, an independent LLM diagnosis
+The diagnosis evaluation includes a deterministic diagnosis baseline, an independent LLM diagnosis
 adapter, a 30-case labelled dataset and a paired Luna/Sol comparison. The
 baseline is a reference for behavior validation; it does not run inside the LLM
 adapter. Both paths return validated diagnosis data without executing payments.
@@ -57,9 +57,9 @@ Reports include per-case outcomes, skipped cases, category/tag summaries, usage,
 latency and provenance. Compare paired attempted cases; unmatched budget-stop
 results are coverage information, not a fair model comparison.
 
-## Week 2 — Tool selection and recovery
+## Tool selection and recovery
 
-Week 2 measures first-tool selection over 40 frozen synthetic questions and
+The tool evaluation measures first-tool selection over 40 frozen synthetic questions and
 exercises application recovery separately with scripted failures. The collector
 uses ToolModel and OpenAIToolClient for one model turn per question. It does not
 execute tools or evaluate final answers. Expected labels are hidden from the model.
@@ -101,8 +101,8 @@ Evidence:
 - [Complete predictions](reports/week2-selection-predictions-02.jsonl), [manifest](reports/week2-selection-predictions-02.jsonl.run.json) and [scores](reports/week2-selection-results-02.json)
 - [Selection and recovery report](reports/week2-error-recovery.md)
 - [Recovery traces](reports/week2-recovery-traces-02.json)
-- [Lifecycle learning note](../docs/learning-notes/week2.md)
-- [Local handoff and source verification](../docs/week-02/local-guide.md)
+- [Product architecture](../docs/architecture.md)
+- [Local commands and verification](../docs/running.md)
 
 The first selection run attempted one case and skipped 39 because its per-request
 reservation equaled its total budget. It remains saved as budget-control evidence;

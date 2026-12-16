@@ -1,7 +1,7 @@
 """Week 2 Phase 3 acceptance: manual loop with a scripted, offline model.
 
 Learner-owned implementation: app.llm.tool_loop.ToolLoop.
-See docs/week-02/tool-loop-guide.md for the normalized model interface.
+See docs/architecture.md for the normalized model interface.
 """
 
 import json
