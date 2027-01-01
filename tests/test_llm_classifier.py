@@ -1,4 +1,4 @@
-"""Week 3 Phase 4 offline contract; learner owns the classifier implementation."""
+"""Structured support classifier contracts using an offline transport."""
 
 import json
 import unittest

@@ -36,7 +36,7 @@ def tools_for_model() -> list[dict[str, object]]:
 
 def validate_cases(cases: list[dict]) -> None:
     if len(cases) != 40:
-        raise ValueError("Phase 5 requires exactly 40 frozen cases")
+        raise ValueError("Tool-selection evaluation requires exactly 40 frozen cases")
     ids = [case.get("case_id") for case in cases]
     if any(not isinstance(value, str) or not value.strip() for value in ids):
         raise ValueError("Every case needs a nonblank case ID")

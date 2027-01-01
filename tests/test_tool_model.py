@@ -1,7 +1,7 @@
-"""Learner-owned ToolModel acceptance using a synthetic provider contract.
+"""ToolModel validation using a synthetic provider contract.
 
 No SDK or network dependency. See docs/architecture.md for the
-request/response seam. Tests intentionally fail while ToolModel is a Protocol.
+request/response seam. Tests cover normalized responses and malformed provider output.
 """
 
 import json

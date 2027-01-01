@@ -17,7 +17,7 @@ from app.tools.gateway import ToolGateway
 ROOT = Path(__file__).resolve().parents[1]
 SEQUENCE = ["get_payment", "get_payment_events", "get_ledger_entries", "get_provider_status"]
 INSTRUCTIONS = """You are a synthetic payment evidence assistant.
-This exercise tests continuation across separate tool rounds.
+This demonstration verifies continuation across separate tool rounds.
 For the requested payment, request exactly one tool per model response, in order:
 1. get_payment
 2. After receiving its result, get_payment_events

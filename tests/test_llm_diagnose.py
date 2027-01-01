@@ -1,4 +1,4 @@
-"""Offline acceptance contract; learner implements app.llm.diagnose.
+"""Structured diagnosis adapter validation and failure handling.
 
 Transport is callable(request: dict) -> dict. Response envelope:
 {status: completed|incomplete, refusal: str|None, output_json: str|None}.

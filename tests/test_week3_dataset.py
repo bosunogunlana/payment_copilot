@@ -1,4 +1,4 @@
-"""Offline provenance, leakage and shared-held-out checks for Phase 2."""
+"""Offline dataset provenance, leakage and shared-held-out checks."""
 
 import csv
 import hashlib

@@ -1,6 +1,6 @@
-# Week 3 synthetic support-classification dataset
+# Synthetic support-classification dataset
 
-Phase 2 generation is offline and deterministic. No provider requests or payment
+Dataset generation is offline and deterministic. No provider requests or payment
 actions occur. The dataset classifies reported support issues, not verified payment
 truth and never authorization to retry, transfer or refund.
 
@@ -11,10 +11,10 @@ truth and never authorization to retry, transfer or refund.
   must not be included in TF-IDF input or LLM question text.
 - `message_templates.json`: 70 independently authored base wordings, seven per
   family; each has 15 deterministic synthetic payment-ID substitutions.
-- `split_manifest.json`: unchanged Phase 1 family assignments and policy hashes.
+- `split_manifest.json`: frozen family assignments and policy hashes.
 - `row_splits.json`: explicit row-to-split mapping tied to the CSV hash.
 - `comparison_subset.json`: 70 frozen test IDs, five per test family/label,
-  shared by both future classifiers. This freezes evaluation data; it does not
+  shared by both classifiers. This freezes evaluation data; it does not
   execute either classifier.
 - `dataset_audit.json`: counts, source hashes, provenance and leakage checks.
 
@@ -32,11 +32,11 @@ its family/label template, variant index and deterministic payment-ID hash.
 
 ## Reproduce and validate
 
-From payment_copilot/ with the existing environment:
+From the project root with the project-local environment:
 
 ```sh
-../.venv/bin/python -m evals.generate_payment_issues --output-dir /tmp/week3-generated
-../.venv/bin/python -m unittest discover -s tests -p test_week3_dataset.py -v
+.venv/bin/python -m evals.generate_payment_issues --output-dir /tmp/week3-generated
+.venv/bin/python -m unittest discover -s tests -p test_week3_dataset.py -v
 ```
 
 The generator refuses to overwrite its outputs. Choose a new output directory on
@@ -66,10 +66,14 @@ as 1,050 independent human-authored examples. Keep test labels and wording out o
 prompt tuning. Fit TF-IDF only on train, choose settings on validation, and freeze
 both classifiers before evaluating the common test IDs.
 
-Phase 2 is complete once the dataset, provenance, leakage checks and common
-held-out IDs are verified. No API key or spending decision is required.
+## Evaluation workflow
 
-Next is Phase 3: fit TF-IDF and logistic regression on train, select settings on
-validation, freeze the configuration, then evaluate on the held-out data. Keep the
-70 comparison IDs identical for the later LLM classifier. Phase 4 will establish
-model request limits and the spending allowance before paid execution.
+Dataset generation and validation are offline and require no API key. The
+classical classifier fits TF-IDF and logistic regression on train, selects settings
+on validation, then evaluates the frozen configuration on held-out data. Both
+classifiers use the same 70 comparison IDs. Live LLM collection requires explicit
+request limits and a spending allowance; saved predictions can be scored offline.
+
+The frozen policy and generated metadata retain historical phase labels to
+preserve their recorded hashes and byte-for-byte reproduction. Those labels do
+not describe pending implementation work.

@@ -1,4 +1,4 @@
-# Week 2 tool fixtures
+# Tenant-scoped tool fixtures
 
 `week2_tools.json` contains synthetic evidence only. Version 1 stores records
 keyed by `(organization_id, payment_id)`, with separate `payment`, `events`,
@@ -15,8 +15,8 @@ raise `ToolReadError` carrying `EMPTY_RESPONSE`. Invalid shapes or inconsistent 
 raise `ToolReadError` carrying `MALFORMED_RESPONSE`. Provider IDs other than `simulator` raise
 `ToolReadError` carrying `INVALID_PROVIDER` for an existing scoped payment.
 
-These Phase 2 errors are nonretryable and use fixed safe messages. Timeouts,
-transient server errors, backoff and replay belong to the recovery phase.
+These fixture-reader errors are nonretryable and use fixed safe messages. Timeouts,
+transient server errors, backoff and replay are handled by the recovery layer.
 
 The reader returns evidence on success and raises `ToolReadError(error)` for
 expected failures. The gateway catches only that exception around the reader

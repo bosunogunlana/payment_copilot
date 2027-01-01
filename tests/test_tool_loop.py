@@ -1,6 +1,6 @@
-"""Week 2 Phase 3 acceptance: manual loop with a scripted, offline model.
+"""Bounded tool-loop execution with a scripted, offline model.
 
-Learner-owned implementation: app.llm.tool_loop.ToolLoop.
+Covers app.llm.tool_loop.ToolLoop execution and trace behavior.
 See docs/architecture.md for the normalized model interface.
 """
 

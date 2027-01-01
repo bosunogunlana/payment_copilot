@@ -1,4 +1,4 @@
-"""Generate the frozen Week 3 synthetic dataset offline; no model calls."""
+"""Generate the frozen synthetic support-classification dataset offline; no model calls."""
 
 import argparse
 import csv

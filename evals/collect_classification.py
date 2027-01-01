@@ -1,14 +1,14 @@
-r"""Collect predictions for the frozen Week 3 comparison set.
+r"""Collect predictions for the frozen support-classification comparison set.
 
 Run from the payment_copilot project root.
 
 Dry-run (no API key, requests or output files):
-    ../.venv/bin/python -m evals.collect_classification \
+    .venv/bin/python -m evals.collect_classification \
         --output evals/reports/week3-llm-01.json
 
 The rates are USD per million tokens for the selected model.
 
-    ../.venv/bin/python -m evals.collect_classification \
+    .venv/bin/python -m evals.collect_classification \
         --live \
         --acknowledge-spend \
         --output evals/reports/week3-llm-01.json \

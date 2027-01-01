@@ -73,7 +73,7 @@ the system. Recovery and idempotency are prototype mechanisms; the fake effect
 store is serial and in memory. No production payment-provider integration or
 broad deployment claim is made.
 
-This repository is independently cloneable. Curriculum, personal learning notes
-and progress trackers are maintained in a separate learning repository and are
-not needed to run or test PaymentCopilot. Existing `weekN` dataset/report names
-are stable experiment identifiers retained for provenance.
+This repository is independently cloneable and contains the code, fixtures,
+documentation and evaluation tools needed to run and test PaymentCopilot.
+Existing `weekN` dataset/report names are stable experiment identifiers retained
+for provenance.

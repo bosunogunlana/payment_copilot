@@ -1,4 +1,4 @@
-"""Mocked-SDK acceptance for the learner-owned tool provider wrapper."""
+"""Mocked-SDK validation of the tool provider wrapper."""
 
 import unittest
 from copy import deepcopy

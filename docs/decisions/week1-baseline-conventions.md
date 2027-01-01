@@ -1,4 +1,4 @@
-# Week 1 deterministic baseline conventions
+# Deterministic diagnosis baseline conventions
 
 Verified on 2026-10-01 against `app/models/diagnosis.py` and 17 passing unittest cases.
 
@@ -33,9 +33,9 @@ The current baseline does not use exactly 0.5. The difference between uncertain 
 From the project root, run:
 
 ```bash
-../.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m unittest discover -s tests -v
 ```
 
 The persistent fixture test loads the five labelled JSONL scenarios, checks expected labels, serializes each result to JSON, and validates it back through `Diagnosis`.
 
-This baseline implements the bounded Week 1 simulator cases. It does not resolve all possible conflicts, event ordering, freshness, or multiple-attempt histories. It does not perform payment actions or establish production readiness.
+This baseline implements the bounded simulator diagnosis cases. It does not resolve all possible conflicts, event ordering, freshness, or multiple-attempt histories. It does not perform payment actions or establish production readiness.

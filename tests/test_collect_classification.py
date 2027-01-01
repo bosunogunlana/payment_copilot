@@ -1,4 +1,4 @@
-"""Offline acceptance for the Week 3 collector; no SDK calls or credentials."""
+"""Classification collector contracts; no SDK calls or credentials."""
 
 import io
 import json

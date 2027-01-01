@@ -3,13 +3,13 @@
 Synthetic datasets, offline checks and saved model experiments for the Payment
 Reliability Copilot. Run commands from the project root (`payment_copilot/`).
 
-Use your installed Python environment. For the existing workspace:
+Use the project-local Python environment configured in the root README:
 
 ```sh
-export COPILOT_PYTHON="$PWD/../.venv/bin/python"
+export COPILOT_PYTHON="$PWD/.venv/bin/python"
 ```
 
-For a project-local environment, use `$PWD/.venv/bin/python` instead. See
+See
 [local commands and verification](../docs/running.md) for setup and dependency
 limitations.
 
@@ -48,7 +48,7 @@ statistical significance or production reliability.
 Evidence:
 
 - [Dataset and labeling policy](datasets/README.md)
-- [Week 1 summary](reports/week1-summary.md)
+- [Diagnosis comparison summary](reports/week1-summary.md)
 - [Comparison 02](reports/week1-comparison-02.json) and [review](reports/week1-comparison-02-review.md)
 - [Configuration and recorded rates](configs/week1.json)
 
@@ -114,8 +114,8 @@ idempotency is serial and in-memory. The saved live walkthrough completes four
 tool rounds and a final answer across five model turns. Exact reasoning-item
 replay is covered offline. All 176 tests and 17 recovery scenarios pass from the
 complete committed snapshot; see the [final verification](reports/week2-final-verification.json).
-Week 2 implementation is locally complete. Fresh dependency installation remains
-unverified, and these results do not establish production readiness.
+Fresh dependency installation remains unverified, and these results do not
+establish production readiness.
 
 ## New live experiments
 
@@ -136,3 +136,10 @@ Comparison and collection reserve funds before each request and never reclaim
 unused reservations. Missing usage is unknown spend, not zero cost; it stops
 subsequent requests. Reservations are local accounting, not a provider billing
 cap. A prior smoke allowance does not automatically authorize a new experiment.
+
+## Historical artifact conventions
+
+Existing `weekN` paths identify recorded experiments. Historical reports and source
+manifests may mention curriculum phases or the original workspace layout; they
+are preserved as recorded evidence, rather than current operating instructions.
+Use the commands above and the product documentation for the supported workflow.

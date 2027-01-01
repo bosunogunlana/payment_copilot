@@ -1,4 +1,4 @@
-"""Phase 1 policy scaffolding, independent of learner implementation."""
+"""Classification label policy and frozen split-manifest checks."""
 
 import hashlib
 import json

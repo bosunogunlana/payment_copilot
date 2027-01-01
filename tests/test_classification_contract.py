@@ -1,4 +1,4 @@
-"""Learner-owned Phase 1 contract; import is red until implementation exists."""
+"""Support-message schemas, split validation and classification contracts."""
 
 import json
 import unittest

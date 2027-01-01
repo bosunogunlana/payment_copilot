@@ -1,4 +1,4 @@
-# Week 1 diagnosis cases
+# Synthetic diagnosis cases
 
 `week1.jsonl` contains 30 manually specified synthetic cases. No customer data,
 credentials, or provider captures were used. The first five case IDs, payment
@@ -10,7 +10,7 @@ exact prose matches. Unknown diagnoses should escalate and avoid unsupported
 causes; the existing baseline fixture test also checks JSON round-trips and
 low confidence for unknown cases.
 
-Labels follow the bounded Week 1 evidence policy. Unsupported reason codes,
+Labels follow the bounded diagnosis evidence policy. Unsupported reason codes,
 including INSUFFICIENT_FUNDS, escalate under that policy; this is not a claim
 that funding failures are unknowable in a broader payment system. Repeated
 event observations do not establish duplicate money movement. Event messages
@@ -27,8 +27,8 @@ than payment truth labels.
 From the project root:
 
 ```sh
-../.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python -m unittest discover -s tests -v
 ```
 
-Review the cases and rationales before comparing configurations in Phase 5.
+Review the cases and rationales before comparing model configurations.
 No model calls or spending are required to validate this dataset.

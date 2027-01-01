@@ -1,4 +1,4 @@
-"""Phase 3 acceptance; learner implements experiments.classical_classifier."""
+"""Classical classifier training, selection and evaluation contracts."""
 
 import json
 import math

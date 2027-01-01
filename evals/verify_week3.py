@@ -1,4 +1,4 @@
-"""Verify a committed Week 3 snapshot offline using the current interpreter.
+"""Verify a committed product snapshot offline using the current interpreter.
 
 This exports git HEAD into a temporary directory; it does not install dependencies
 or contact a model provider. The caller's checkout and saved reports stay intact.
@@ -40,7 +40,7 @@ def main(argv=None):
             "Existing interpreter and dependencies reused; no fresh dependency installation verified.",
             "Direct dependency pins only; transitive dependencies are not locked.",
             "Saved LLM evidence checked offline; no new provider requests or live repeatability claim.",
-            "An archived source tree is tested, not a fresh environment or browser curriculum state.",
+            "An archived source tree is tested using existing dependencies; a fresh installation is not verified.",
         ],
         "checks": [],
     }

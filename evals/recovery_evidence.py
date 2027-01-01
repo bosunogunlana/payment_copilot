@@ -1,4 +1,4 @@
-"""Offline Phase 5 evidence: real boundaries, scripted failures, no API calls."""
+"""Offline recovery evidence: real boundaries, scripted failures, no API calls."""
 
 import argparse
 import hashlib

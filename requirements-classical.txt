@@ -1,3 +1,3 @@
-# Optional Week 3 classical-ML dependencies; direct pins, not a transitive lock.
+# Classical-ML dependencies; direct pins, not a transitive lock.
 -r requirements.txt
 scikit-learn==1.9.1

@@ -1,4 +1,4 @@
-"""Compare saved Week 3 predictions offline; never invoke either classifier."""
+"""Compare saved support-classification predictions offline; never invoke either classifier."""
 
 import argparse
 import csv

@@ -1,4 +1,4 @@
-"""Phase 4: deterministic recovery; no wall-clock sleeps or external effects."""
+"""Deterministic recovery; no wall-clock sleeps or external effects."""
 
 import unittest
 from copy import deepcopy

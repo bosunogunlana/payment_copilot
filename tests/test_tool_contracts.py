@@ -1,6 +1,6 @@
-"""Week 2 Phase 1 acceptance contract; no fixtures or model calls.
+"""Tool argument, authorization and gateway contracts; no model calls.
 
-The learner implements app.tools. Imports intentionally fail until it exists.
+Validates trusted identity, strict arguments and safe failure results.
 """
 
 import unittest

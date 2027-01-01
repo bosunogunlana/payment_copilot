@@ -35,5 +35,5 @@ Historical report filenames are stable experiment IDs. Old reports describe the
 exact recorded source/layout; later reorganisations do not invalidate that
 historical evidence or turn it into a claim about the current tree.
 
-The product repository needs neither the learning repository nor its browser
-tracker to execute these commands.
+All commands run independently from this repository; no external workspace or
+progress tracker is required.

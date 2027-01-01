@@ -1,4 +1,4 @@
-"""Week 2 Phase 2 contracts: typed evidence and tenant-scoped fixture access."""
+"""Typed evidence and tenant-scoped fixture access contracts."""
 
 import json
 import tempfile
